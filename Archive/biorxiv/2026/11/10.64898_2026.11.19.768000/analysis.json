@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.19.768000",
+  "title": "Sequence-Derived Geometric Priors Enable Controllable Generation of Intrinsically Disordered Protein Ensembles",
+  "authors": "Wonkyeong Jang; Woong-Hee Shin",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-20",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 7,
+  "one_liner_zh": "该文提出MANTA框架，用语言模型编码器与图拉普拉斯解码器从序列生成无序蛋白构象系综，虽未直接研究PPI，但聚焦IDP构象系综的机制建模与可控生成，其几何先验与解码器思路对IDP介导互作的构象基础研究有可迁移启发。",
+  "abstract": "Predicting heterogeneous conformational ensembles from sequence remains a central challenge for intrinsically disordered proteins (IDPs). Sequence-to-ensemble models often entangle geometric inference with coordinate generation, obscuring error sources and limiting control over ensemble properties. Here we introduce MANTA, a Cα-level framework that separates these stages. An encoder derives geometric priors from protein language-model representations, and a graph-Laplacian decoder converts these priors into conformational ensembles. On a homology-held-out test set, replacing predicted priors with reference-derived priors under the same decoder reduces the median absolute relative radius-of-gyration error from 8.78% to 1.89%, identifying geometric-prior estimation as the dominant bottleneck in MANTA. Across an external benchmark of 27 IDPs, MANTA generates broad, locally valid ensembles. Decoder controls modulate mean compactness and conformational breadth along partially separable axes, while compactness modulation alters motif exposure in tau and amyloid-β. Meanwhile, α-synuclein variants shift local exposure populations at nearly unchanged global size. MANTA provides a diagnostic and controllable framework for ensemble generation that captures both global dimensions and local conformational organization.",
+  "abstract_zh": "从序列预测异质构象系综对于固有无序蛋白（IDPs）而言仍是一项核心挑战。序列到系综模型常将几何推断与坐标生成纠缠在一起，模糊了误差来源并限制了对系综性质的控制。在此，我们引入MANTA，一个Cα级框架，将这两个阶段分离。编码器从蛋白质语言模型表示中推导几何先验，而图拉普拉斯解码器将这些先验转换为构象系综。在同源序列保留的测试集上，在同一解码器下用参考推导的先验替换预测先验，可将半径回旋误差的中位绝对相对值从8.78%降至1.89%，从而确定几何先验估计为MANTA中的主要瓶颈。在包含27个IDPs的外部基准测试中，MANTA生成了广泛且局部有效的系综。解码器控制沿部分可分离的轴调节平均紧密度和构象广度，而紧密度调节改变了tau和淀粉样β中的基序暴露。同时，α-突触核蛋白变体在几乎不变的全局尺寸下改变了局部暴露群体。MANTA提供了一个可诊断且可控的系综生成框架，能够捕捉全局维度和局部构象组织。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.768000",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.768000",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.19.768000/index.html"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43063772",
+  "title": "Structural flexibility of Histatin 5 in urea and thiocyanate solutions: Insights from MD simulations.",
+  "authors": "Franco, Jorge; Jabbari, Parnia; Vitagliano, Luigi; Graziano, Giuseppe; Paladino, Antonella",
+  "journal": "Computational biology and chemistry",
+  "published_date": "2026-11-20",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 6,
+  "one_liner_zh": "该文用微秒级全原子MD模拟研究无序蛋白Histatin 5在尿素和硫氰酸盐溶液中的构象动态，揭示共溶剂对IDP结构的影响，虽聚焦单蛋白构象而非PPI，但MD方法对无序蛋白构象建模有可迁移启发。",
+  "abstract": "Intrinsically disordered proteins (IDPs) execute diverse physiological functions through highly dynamic structural ensembles rather than stable three-dimensional folds. Because the conformational landscape of an IDP is exquisitely sensitive to its environment, we used microsecond-scale all-atom molecular dynamics (MD) simulations to investigate the structural response of Histatin 5 (HST-5), a well-studied IDP model, to agents known to destabilize or unfold globular proteins. We show that urea and thiocyanate (SCN(-)) modulate the conformational dynamics of HST-5 through distinct chemical mechanisms: urea stabilizes expanded, solvent-exposed states, whereas thiocyanate promotes the persistence of compact conformations. Although these denaturants affect solvation and electrostatic interactions similarly to globular protein unfolding, they induce markedly different structural responses in HST-5. Our findings provide key molecular insights into cosolvent-IDP interactions and highlight that IDPs have distinct physico-chemical properties compared to the unfolded states of globular proteins, with significant implications for their use as surrogate models in folding studies.",
+  "abstract_zh": "固有无序蛋白（IDPs）通过高度动态的结构集合体而非稳定的三维折叠来执行多种生理功能。由于IDP的构象景观对其环境极为敏感，我们使用微秒尺度的全原子分子动力学（MD）模拟，研究了组蛋白5（HST-5）——一个被广泛研究的IDP模型——对已知能去稳定或解折叠球状蛋白的试剂的结构响应。我们表明，尿素和硫氰酸盐（SCN(-)）通过不同的化学机制调节HST-5的构象动力学：尿素稳定扩展的、溶剂暴露的状态，而硫氰酸盐促进紧凑构象的持续存在。尽管这些变性剂对溶剂化和静电相互作用的影响与球状蛋白去折叠相似，但它们在HST-5中诱导了显著不同的结构响应。我们的发现为共溶剂-IDP相互作用提供了关键的分子见解，并强调IDP具有与球状蛋白去折叠状态不同的独特物理化学性质，这对它们在折叠研究中作为替代模型的使用具有重要意义。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43063772/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43063772/",
+  "paper_page_path": "papers/pubmed/43063772/index.html"
+}

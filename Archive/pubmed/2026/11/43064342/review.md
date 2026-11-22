@@ -1,0 +1,80 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no full manuscript, figures, tables, or supplementary materials provided
+- **Shared manuscript claim summary** The authors introduce LINKER-Pred, a web server with two CNN-based predictors for disordered flexible linkers (DFLs). LINKER-Pred2 uses ProtTrans and MSA-Transformer embeddings in an ensemble CNN, achieving state-of-the-art performance on CAID2 and CAID3 benchmarks. LINKER-Pred-Lite omits MSA features for speed with competitive accuracy. Both provide residue-level predictions from sequence, and the server is freely available.
+- **Visible evidence base** Abstract text only; no performance metrics, dataset descriptions, benchmark details, or web server functionality documentation provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, benchmark methodology, dataset construction details, statistical analyses, web server implementation and validation, and comparison protocols
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful tool for a niche but biologically important problem. The methodological distinction between the two predictors is clear, and the claim of state-of-the-art performance is testable. However, the abstract provides no quantitative evidence, no benchmark details, and no dataset characterization, making the central performance claims unverifiable from the supplied material. The work may be of interest to the protein disorder and structural biology communities, but the case is not established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers studying intrinsically disordered proteins, protein domain architecture, and linker-mediated interactions. Computational biologists developing or benchmarking disorder prediction tools would also be interested, as would experimentalists seeking to annotate flexible linkers in their proteins of interest. The web server aspect broadens accessibility for non-specialist users.
+- **Major strengths** The problem is well-defined and biologically relevant. The two-tier approach (full and lite versions) addresses a practical trade-off between accuracy and speed. The use of established benchmark datasets (CAID2 and CAID3) provides a framework for objective comparison. Public availability of the web server is a clear asset for the community.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "achieving state-of-the-art performance on CAID2 and CAID3 benchmarks"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims state-of-the-art performance but provides no numerical results, no comparison metrics, no baseline methods, and no statistical significance testing. Without these, the claim is unsubstantiated.
+  - **Why it matters** State-of-the-art is a strong, comparative claim. In the prediction field, such claims require rigorous benchmarking against multiple existing tools with appropriate metrics (e.g., AUC, MCC, F1) and statistical tests. The absence of any quantitative support prevents assessment of whether the claim is justified.
+  - **Resolution test** Provide performance metrics on CAID2 and CAID3 with clear comparison to at least the top existing predictors, including confidence intervals or significance tests.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Dataset validity
+  - **Claim pointer** "trained on a novel large-scale dataset of linkers connecting folded domains (DLD dataset) and DisProt linkers"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The DLD dataset is described as novel and large-scale, but no details are given on its size, construction criteria, curation process, or how it relates to existing datasets. The use of DisProt linkers is mentioned but not characterized.
+  - **Why it matters** Dataset quality and composition directly affect model performance and generalizability. Without details on how linkers were defined, how domain boundaries were determined, and how redundancy was handled, the validity of the training data cannot be assessed. A novel dataset requires transparent description to be credible.
+  - **Resolution test** Describe DLD dataset size, annotation criteria, source proteins, redundancy reduction, and any manual curation steps. Clarify the overlap and differences with DisProt linkers.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological clarity
+  - **Claim pointer** "LINKER-Pred2 combines ProtTrans and MSA-Transformer embeddings within an ensemble CNN framework"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states the architecture but provides no details on the CNN design, ensemble strategy, training procedure, hyperparameters, or how the two embedding types are integrated. The distinction between LINKER-Pred2 and LINKER-Pred-Lite is only described in terms of MSA feature inclusion.
+  - **Why it matters** Reproducibility is a core requirement for computational tools. Without architectural and training details, other groups cannot replicate or build upon the method. The claim of "robust residue-level DFL predictions" cannot be evaluated without understanding the model's capacity and potential overfitting.
+  - **Resolution test** Provide full architectural details, training and validation splits, hyperparameter choices, and an ablation study showing the contribution of each embedding type.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Generalizability
+  - **Claim pointer** "providing a scalable solution for DFL annotation across proteomes"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of proteome-scale applicability is made without any demonstration of runtime, memory usage, or performance on large-scale datasets. The lite version is said to improve speed, but no quantitative speed comparison is given.
+  - **Why it matters** Scalability is a practical claim that affects usability. If the tool cannot process typical proteomes in reasonable time, the claim is misleading. The trade-off between accuracy and speed in the lite version needs quantitative characterization.
+  - **Resolution test** Provide runtime benchmarks on representative proteomes, memory requirements, and a direct accuracy-speed comparison between LINKER-Pred2 and LINKER-Pred-Lite.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Definition of DFLs
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract defines DFLs as "unstructured regions" but does not clarify the relationship to other disorder categories (e.g., fully disordered proteins, disordered binding regions). The distinction between linkers and other disordered segments is not explicit.
+  - **Required correction** Provide a clear operational definition of DFLs, including length thresholds and positional criteria relative to folded domains.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Accessibility
+  - **Affected element** Web server description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The web server is described as "publicly available" and "freely available," but no details on input formats, output visualization, or usage limits are given.
+  - **Required correction** Briefly describe the user interface, accepted input types, and output formats in the manuscript.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Benchmark scope
+  - **Affected element** CAID2 and CAID3 usage
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions CAID2 and CAID3 benchmarks but does not specify which linker-related tasks were evaluated or whether the benchmarks include dedicated linker annotations.
+  - **Required correction** Clarify the specific benchmark tasks and how linker predictions were scored within these frameworks.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no quantitative performance evidence), R1-M2 (dataset not described), R1-M3 (architecture not reproducible), R1-M4 (scalability not demonstrated)
+- **Assessment against Nature-style criteria** Originality: The problem is relevant but not novel in itself; the contribution appears to be in the specific dataset and architecture combination, which cannot be assessed from the abstract. Scientific importance: DFL prediction is a niche but growing area; the tool could be useful if validated. Interdisciplinary readership: The abstract is accessible to computational and structural biologists, but the lack of quantitative results limits broader appeal. Technical soundness: Cannot be evaluated without methodological details and performance data. Readability for nonspecialists: The abstract is clear and well-structured, but the claims are too strong relative to the evidence provided.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible tool, but the central claims of state-of-the-art performance, dataset novelty, and scalability are unsupported. A full manuscript with quantitative benchmarking, dataset description, and architectural details would be required to assess the work properly.
+
+## Risk / unsupported claims
+- "State-of-the-art performance on CAID2 and CAID3 benchmarks" is unsupported; no metrics or comparisons provided.
+- "Novel large-scale dataset" is unverifiable; no dataset size or construction details given.
+- "Robust residue-level DFL predictions" is unsubstantiated; no accuracy measures or error analysis provided.
+- "Scalable solution for DFL annotation across proteomes" is unsupported; no runtime or throughput data given.
+- "Maintaining competitive predictive accuracy" for LINKER-Pred-Lite is unquantified; no accuracy-speed trade-off data provided.

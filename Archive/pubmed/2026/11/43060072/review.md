@@ -1,0 +1,91 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no figures, methods, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors report that salmon protamine, an arginine-rich intrinsically disordered protein, binds DNA with nucleobase specificity, preferring GC over AT at the major groove (2.6:1) and AT over GC at the minor groove (2.1:1), with a net moderate GC bias. They support this with all-atom molecular dynamics simulations, free-energy calculations, and experimental aggregation assays using DNA sequences of varying GC content.
+- **Visible evidence base** Abstract text only; no simulation details, force-field parameters, statistical analyses, or experimental protocols are visible
+- **Missing materials affecting confidence** Full methods, simulation trajectories, convergence criteria, free-energy calculation details, experimental aggregation data, error bars, replicate information, and any control experiments
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting claim that an intrinsically disordered protein can achieve nucleobase-specific DNA recognition, which would extend current understanding of IDP-DNA interactions. However, the evidence as summarized is insufficient to establish the central claims. The simulation-based selectivity ratios are presented without statistical context, the experimental validation appears indirect (aggregation propensity as a proxy for binding specificity), and key controls are not described. The work is conceptually novel but currently not established from the provided material.
+- **Who would be interested in the results, and why** Researchers studying protein-DNA recognition mechanisms, particularly those focused on intrinsically disordered proteins and chromatin biology. The work could also interest investigators working on sperm chromatin packaging, protamine function, and the biophysics of arginine-rich peptides. The claim that IDPs can exhibit sequence-specific DNA binding would be of broad interest to the molecular recognition community.
+- **Major strengths** The question is well-posed and addresses a genuine gap in understanding whether IDPs can achieve sequence-specific DNA recognition. The combination of simulation and experimental approaches is appropriate in principle. The observation of groove-dependent selectivity reversal is an interesting and potentially mechanistically informative finding.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors claim that protamine prefers GC over AT at the major groove by a 2.6-to-1 ratio and AT over GC at the minor groove by a 2.1-to-1 ratio.  
+  - **Evidence pointer** Abstract, simulation results section (location not provided)  
+  - **Concern** The selectivity ratios are presented as single point estimates with no indication of variance, number of independent simulations, or statistical significance. It is unclear whether these ratios reflect robust ensemble averages or arise from a limited number of trajectories.  
+  - **Why it matters** Without statistical context, the reader cannot assess whether the reported selectivity is a reproducible property of the system or a fluctuation. The central claim of nucleobase specificity rests entirely on these ratios.  
+  - **Resolution test** Provide mean and standard error or confidence intervals for the selectivity ratios across multiple independent simulations, along with a statistical test comparing GC versus AT interaction frequencies.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The authors state that free-energy calculations reinforce the simulation observations.  
+  - **Evidence pointer** Abstract, free-energy calculations (location not provided)  
+  - **Concern** No details are given on the free-energy method used, the reaction coordinate, the system setup, or the convergence criteria. Without this information, the claim that free-energy calculations reinforce the observations cannot be evaluated.  
+  - **Why it matters** Free-energy calculations are notoriously sensitive to method choice and convergence. If the calculations are not well-converged or use an inappropriate method, they could either overstate or contradict the binding preferences inferred from the simulations.  
+  - **Resolution test** Describe the free-energy method, provide convergence metrics, and show that the calculated free-energy differences are consistent with the interaction-frequency analysis.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Experimental validation  
+  - **Claim pointer** The authors claim that protamine-DNA mixtures form aggregates with increasing propensity at higher GC content and upon shuffling into G-tracts, which they present as experimental validation.  
+  - **Evidence pointer** Abstract, experimental validation (location not provided)  
+  - **Concern** Aggregation propensity is used as a proxy for binding specificity, but the abstract does not explain how aggregation is quantified, whether it is specific to protamine-DNA interactions, or whether it could reflect non-specific electrostatic effects given the high arginine content of protamine. The GC content range (0-40 percent) is narrow, and the relationship between aggregation and the molecular-level selectivity reported in simulations is not established.  
+  - **Why it matters** The experimental data are the only direct test of the simulation predictions. If aggregation does not specifically report on nucleobase recognition, the experimental validation is weak and the overall case is substantially weakened.  
+  - **Resolution test** Show that aggregation is dependent on protamine concentration in a manner consistent with binding, include controls with non-specific poly-arginine peptides, and demonstrate a quantitative relationship between aggregation propensity and the predicted GC preference.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Biological relevance  
+  - **Claim pointer** The authors state that the work has implications for protamine-mediated transcription silencing and remodeling of paternal chromatin.  
+  - **Evidence pointer** Abstract, implications (location not provided)  
+  - **Concern** The abstract does not connect the observed nucleobase specificity to any known biological function of protamine. The physiological relevance of a moderate GC bias is unclear, and no data are presented to link the in vitro and in silico observations to chromatin remodeling or transcription silencing.  
+  - **Why it matters** The broader significance of the work depends on whether the observed specificity has functional consequences. Without a mechanistic link, the implications remain speculative.  
+  - **Resolution test** Provide a testable hypothesis or preliminary data connecting GC-specific binding to a functional outcome, or temper the claims to reflect the speculative nature of the implications.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Clarity  
+  - **Affected element** Abstract, simulation description  
+  - **Evidence pointer** Abstract, first simulation paragraph (location not provided)  
+  - **Issue** The abstract states that eight copies of protamine wrap around a 35-bp DNA molecule, but it is unclear whether this stoichiometry is physiologically relevant or chosen for computational convenience.  
+  - **Required correction** Briefly justify the choice of eight protamine copies or note whether the results are robust to changes in stoichiometry.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Completeness  
+  - **Affected element** Abstract, force-field description  
+  - **Evidence pointer** Abstract, methods (location not provided)  
+  - **Issue** No force field is named for the all-atom simulations. Given that IDP force fields are still being refined, this omission is notable.  
+  - **Required correction** Specify the force field and water model used, and note whether any IDP-specific corrections were applied.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Statistical reporting  
+  - **Affected element** Abstract, experimental data  
+  - **Evidence pointer** Abstract, experimental validation (location not provided)  
+  - **Issue** The abstract reports increasing aggregation propensity but gives no indication of the number of replicates or the variability of the measurements.  
+  - **Required correction** Report the number of independent experiments and include error estimates or statistical tests for the aggregation data.  
+  - **Concern ID** R1-m4  
+  - **Severity** Minor  
+  - **Axis** Terminology  
+  - **Affected element** Abstract, selectivity description  
+  - **Evidence pointer** Abstract, results (location not provided)  
+  - **Issue** The term "net effect" is used to describe the overall GC bias, but it is unclear how the major and minor groove contributions are combined to yield this net effect.  
+  - **Required correction** Define how the net bias is calculated from the groove-specific interaction frequencies.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (lack of statistical context for selectivity ratios), R1-M2 (undescribed free-energy calculations), R1-M3 (unvalidated aggregation assay as a proxy for binding specificity)
+- **Assessment against Nature-style criteria**  
+  - Originality: The claim that an IDP can achieve nucleobase-specific DNA recognition is conceptually novel and would represent a meaningful advance if substantiated.  
+  - Scientific importance: The work addresses a fundamental question in molecular recognition and could have implications for chromatin biology, but the importance is contingent on the robustness of the evidence.  
+  - Interdisciplinary readership: The topic bridges biophysics, computational biology, and chromatin biology, and would appeal to a broad audience if the claims are well-supported.  
+  - Technical soundness: Currently insufficient. The simulation and experimental methods are not described in enough detail to assess their validity, and the statistical treatment is absent.  
+  - Readability for nonspecialists: The abstract is generally clear, but the selectivity ratios and groove-specific terminology may be challenging for readers outside the field without additional context.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual advance is potentially significant, and the work could become publishable in a high-impact venue if the technical concerns are resolved. I would be supportive if the authors provide robust statistical analysis of the simulation data, detailed free-energy calculations, and a validated experimental assay that directly reports on nucleobase-specific binding.
+
+## Risk / unsupported claims
+- The claim that protamine exhibits nucleobase-specific DNA recognition is unsupported without statistical context for the simulation ratios and validation of the experimental assay.
+- The claim that free-energy calculations reinforce the observations is unassessable without method details.
+- The claim of implications for transcription silencing and chromatin remodeling is speculative and not supported by any data in the abstract.
+- The selectivity ratios (2.6:1 and 2.1:1) are presented as definitive values but lack any measure of uncertainty.

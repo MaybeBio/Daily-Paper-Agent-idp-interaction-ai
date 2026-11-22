@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43060344",
+  "title": "Nuclear speckles comprise hierarchical nanoscale interaction networks that shape molecular dynamics.",
+  "authors": "Liu, Minxue; Yao, Tianyou; Zahringer, Jonas; Song, You Jin; Meng, Qingcai; Futagi, Daiki; Haase, Astrid D; DeVries, Steven H; Freier, Susan M; Prasanth, Supriya G; Ha, Taekjip; Golding, Ido; Prasanth, Kannanganattu V",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-11-20",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 6,
+  "one_liner_zh": "该文用MINFLUX单分子成像研究核斑点的层级纳米尺度互作网络与分子动态，对象为凝聚体但非IDP，方法为实验成像而非AI/物理模拟，对无序蛋白互作机制建模有间接启发。",
+  "abstract": "Biomolecular condensates organize essential cellular processes, but how their internal architecture regulates molecular behavior in living cells remains poorly understood. Here, we use MINFLUX nanoscopy for quantitative single-molecule imaging and live-cell tracking to resolve the organization and dynamics of specific macromolecules within nuclear speckles. Rather than behaving as uniform liquid-like compartments, nuclear speckles are hierarchically organized into dynamic nanoscale interaction networks. Proteins and RNAs assemble into molecular clusters that generate transient interaction nanodomains, where individual molecules alternate between diffusion and confinement while exploring higher-order networks. Physiological and genetic perturbations selectively remodel molecular clustering and nanodomain organization, and these changes are not consistently coupled to changes in the abundance of the measured components. Together, these findings reveal a multiscale organization of nuclear speckles in which molecular clustering, transient confinement, and dynamic exchange represent distinct but interconnected features of condensate architecture in living cells.",
+  "abstract_zh": "生物分子凝聚体组织着关键的细胞过程，但其内部结构如何在活细胞中调控分子行为仍知之甚少。在此，我们利用MINFLUX纳米显微镜进行定量单分子成像和活细胞追踪，以解析核散斑内特定大分子的组织与动态。核散斑并非表现为均匀的液体样区室，而是层级组织成动态的纳米尺度相互作用网络。蛋白质和RNA组装成分子簇，生成瞬时的相互作用纳米域，其中单个分子在探索高阶网络时，在扩散与限制之间交替。生理和遗传扰动选择性地重塑分子聚集和纳米域组织，而这些变化与所测组分丰度的变化并不总是耦合。综合来看，这些发现揭示了核散斑的多尺度组织，其中分子聚集、瞬时限制和动态交换代表了活细胞中凝聚体架构的独特但相互关联的特征。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43060344/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43060344/",
+  "paper_page_path": "papers/pubmed/43060344/index.html"
+}

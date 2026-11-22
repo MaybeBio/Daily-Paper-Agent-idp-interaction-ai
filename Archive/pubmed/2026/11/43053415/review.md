@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that the deadenylase CNOT7 shows increased degradation activity in vitro in condensates formed by the C-terminal low-complexity disordered region of CAPRIN1. They propose that this enhancement arises from concentration of enzyme and RNA in condensates, while catalytic efficiency decreases due to slower diffusion. They further report that the active/inactive equilibrium of CNOT7 is unchanged and that molecular dynamics simulations reveal CNOT7-CAPRIN1 interactions dependent on conserved CAPRIN1 sequence features.
+- **Visible evidence base** Abstract text only; no experimental details, numerical data, or methodological descriptions provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental protocols, kinetic model details, NMR assignments, simulation parameters, statistical analyses, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a mechanistically interesting and potentially significant study of how biomolecular condensates modulate enzymatic activity, specifically poly(A) RNA deadenylation by CNOT7. The combination of experimental and computational approaches is ambitious and appropriate for the question. However, the abstract alone provides insufficient detail to evaluate the rigor of the kinetic modeling, the quantitative basis for the proposed competing effects, or the validity of the simulation-derived conclusions. The central claim of a multifaceted mechanism is plausible but not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in RNA biology, particularly those studying mRNA turnover and deadenylation; investigators working on biomolecular condensates and phase separation; enzymologists interested in how local environment modulates catalytic activity; and computational biologists studying protein-RNA interactions and disordered proteins. The potential evolutionary conservation of CAPRIN1-mediated regulation would also interest comparative and evolutionary biologists.
+- **Major strengths** The study addresses a timely and important question about how condensate environments regulate enzymatic reactions. The use of multiple complementary techniques (enzymatic assays, kinetic modeling, microscopy, NMR, and MD simulations) is commendable. The authors explicitly acknowledge competing effects (concentration enhancement versus reduced catalytic efficiency), which suggests a nuanced interpretation rather than a simplistic promotional role for condensates.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that "enzyme and RNA are concentrated in condensates relative to buffer, which increases CNOT7 activity" and that this is "counterbalanced by a decrease in the enzyme's catalytic efficiency, likely due to slower diffusion."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states these as findings but provides no quantitative data, such as fold-concentration values, measured rate constants, or diffusion coefficients. The phrase "likely due to" indicates that the diffusion mechanism is inferred rather than directly measured. Without access to the kinetic model and its parameter estimates, the relative magnitudes of the concentration enhancement and catalytic efficiency reduction cannot be assessed.
+  - **Why it matters** The central conclusion that competing effects modulate the deadenylation rate depends on a quantitative balance between these two opposing factors. If the concentration effect dominates or if the catalytic efficiency reduction is negligible, the proposed mechanism would be qualitatively different. The abstract does not allow the reader to evaluate whether the model is well-constrained by the data.
+  - **Resolution test** Provide the measured concentrations of CNOT7 and RNA in condensates versus buffer, the fitted kinetic parameters (e.g., kcat, KM, or equivalent) in both environments, and the estimated diffusion coefficients. Show that the model reproduces the observed rate enhancement and that the parameter uncertainties do not overturn the conclusion of competing effects.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim support
+  - **Claim pointer** The authors claim that "the equilibrium between CNOT7's active and inactive states remains unchanged" in condensates.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** This is a strong negative claim that requires direct evidence, presumably from NMR spectroscopy. The abstract does not specify which NMR observables were used to assess the active/inactive equilibrium, how the equilibrium was quantified, or what the uncertainty in this measurement is. A null result of this type is difficult to establish convincingly and requires careful controls.
+  - **Why it matters** If the active/inactive equilibrium were actually shifted in condensates, this would provide an additional or alternative mechanism for the observed activity changes. The claim that this equilibrium is unchanged is important for isolating the concentration and diffusion effects, but it must be rigorously supported.
+  - **Resolution test** Describe the NMR experiments used to monitor the active/inactive states, report the measured equilibrium constants or populations in buffer and condensate conditions, and provide error estimates or confidence intervals that demonstrate the absence of a significant change.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Interpretive validity
+  - **Claim pointer** The authors claim that "molecular dynamics simulations reveal CNOT7-CAPRIN1 interactions that rely on conserved CAPRIN1 sequence features, hinting at an evolutionarily conserved role for CAPRIN1 condensation."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe the simulation system, force field, sampling methodology, or how "conserved sequence features" were identified. The leap from simulation-observed interactions to an evolutionary claim is substantial and requires phylogenetic analysis or mutational validation that is not mentioned.
+  - **Why it matters** The evolutionary conservation claim extends the significance of the work beyond the specific system studied. If this claim is not well-supported, it could overstate the generality of the findings and mislead readers about the biological relevance.
+  - **Resolution test** Provide details of the simulation setup and analysis, show that the identified interactions are statistically robust, and present either sequence conservation analysis across species or experimental mutagenesis data demonstrating that the conserved features are functionally important for CNOT7-CAPRIN1 interaction or condensate-mediated activity.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "protein- and RNA-rich granules" is vague. It is unclear whether these are endogenous cellular granules, synthetic reconstituted condensates, or both.
+  - **Required correction** Specify the nature of the granules studied and clarify whether the in vitro condensates are intended to model a particular cellular structure.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Methodological detail
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions "kinetic modeling" but does not indicate the type of model (e.g., Michaelis-Menten, stochastic, or spatial) or how it was parameterized.
+  - **Required correction** Briefly describe the modeling approach in the abstract or ensure the full text provides sufficient detail for reproduction.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Quantitative reporting
+  - **Affected element** Effect size
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that CNOT7 shows "increased degradation activity" in condensates but does not report the magnitude of this increase.
+  - **Required correction** Include a quantitative measure of the activity enhancement (e.g., fold-change in rate) in the abstract to allow readers to gauge the biological significance.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central mechanistic model and a key negative claim cannot be evaluated from the abstract alone. R1-M3 is non-blocking but requires additional evidence to support the evolutionary interpretation.
+- **Assessment against Nature-style criteria** 
+  - Originality: The study appears to address a novel question about how competing physicochemical effects within condensates modulate a specific enzymatic step. The combination of effects (concentration versus diffusion) is not commonly explored in the condensate field, which often emphasizes simple concentration effects. This is a potential strength.
+  - Scientific importance: Deadenylation is a critical regulatory step in mRNA turnover, and understanding how condensates modulate this process has broad implications for gene expression control. The work could be important if the quantitative claims are well-supported.
+  - Interdisciplinary readership: The topic bridges RNA biology, biophysics, and computational chemistry. The abstract is written in a way that is accessible to a broad scientific audience, though the lack of quantitative detail limits its immediate utility.
+  - Technical soundness: Cannot be assessed from the abstract. The multi-technique approach is appropriate, but the absence of methodological detail and numerical results prevents evaluation of the rigor of the kinetic modeling, NMR analysis, or simulations.
+  - Readability for nonspecialists: The abstract is generally clear and well-structured. The key concepts are introduced without excessive jargon, making it accessible to readers outside the immediate field.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible and interesting hypothesis, but the quantitative basis for the competing effects model and the null result on the active/inactive equilibrium cannot be evaluated without the full manuscript. I would be supportive if the technical concerns are resolved with detailed data and analysis.
+
+## Risk / unsupported claims
+- The claim that concentration of enzyme and RNA in condensates increases CNOT7 activity is unsupported without quantitative concentration and activity measurements.
+- The claim that reduced catalytic efficiency is "likely due to slower diffusion" is speculative in the abstract and not directly evidenced.
+- The claim that the active/inactive equilibrium of CNOT7 is unchanged is unsupported without NMR data and error analysis.
+- The claim of an evolutionarily conserved role for CAPRIN1 condensation is unsupported without conservation analysis or functional validation.
+- The overall statement that the authors "describe the multifaceted mechanism" is not verifiable from the abstract alone.

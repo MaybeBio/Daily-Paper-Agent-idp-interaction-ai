@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors use AlphaFold3 and molecular dynamics simulations to argue that the second WW domain of BAG3 is misannotated in UniProt and is in fact disordered, while the first WW domain is folded but dynamically unstable, and that the two IPV motifs are locally folded but binding-induced.
+- **Visible evidence base** Abstract text only; numerical values for inter-model spreads, predicted aligned errors, contact persistence, native-contact fractions, and chain dimensions are reported without methodological detail or statistical context
+- **Missing materials affecting confidence** Full methods, simulation parameters, force-field and water-model specifications, AlphaFold3 confidence metrics, trajectory analysis protocols, definitions of all five structural and dynamic measures, figures, tables, and any statistical tests
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting challenge to a UniProt annotation using modern prediction and simulation tools, but the evidence as presented is insufficient to establish the central claim. The key comparison between the second WW domain and the proline-rich region rests on a single metric (persistent contacts) reported as indistinguishable, while other measures are not directly compared. The treatment of the first WW domain is internally inconsistent, with the authors simultaneously reporting a retained fold and non-convergent collective motions, and the resolution of this tension is not explained. The chain-dimension result is dismissed as an artifact without supporting evidence. The absence of any methodological detail precludes assessment of technical soundness.
+- **Who would be interested in the results, and why** Researchers in protein structure prediction, intrinsically disordered protein biology, and co-chaperone function would be interested. The work speaks to the reliability of AlphaFold3 for domain annotation and to the dynamic behavior of WW domains, which are common protein interaction modules. The broader cell biology community studying chaperone-assisted selective autophagy might also take note if the annotation change is confirmed.
+- **Major strengths** The use of multiple independent measures to assess domain status is a reasonable approach. The inclusion of two internal references (a known folded domain and a known disordered region) provides a calibration strategy. The comparison against an experimental NMR structure for the BAG domain is a useful validation step. The authors appear to acknowledge complexity in the first WW domain rather than forcing a binary classification.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The second WW domain failed every measure and is indistinguishable from the proline-rich region, supporting the claim of misannotation.
+  - **Evidence pointer** Abstract, persistent contacts and predicted aligned error values; location not provided
+  - **Concern** The claim that the second WW domain is "indistinguishable" from the proline-rich region rests on a single reported metric (1.6 per cent persistent contacts). The predicted aligned error of 18.25 A and inter-model spread of 6.57 A are reported for the second WW domain but no corresponding values for the proline-rich region are given, so the reader cannot verify the claimed indistinguishability across measures.
+  - **Why it matters** The central conclusion of the paper depends on the second WW domain behaving like a known disordered region across multiple measures. If only one measure supports this, the case is substantially weaker.
+  - **Resolution test** Provide the values for all five measures for the proline-rich region and a statistical comparison (with appropriate error estimates) between the second WW domain and that reference.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Internal consistency
+  - **Claim pointer** The first WW domain retains its fold throughout, with a native-contact fraction of 0.94, but its collective motions do not converge between replicas and its contact network turns over.
+  - **Evidence pointer** Abstract, native-contact fraction and collective motion statements; location not provided
+  - **Concern** The abstract simultaneously claims the first WW domain "retains its fold" and that its "collective motions do not converge between replicas" with "contact network turnover." These observations are not obviously compatible with a stably folded domain, and the authors do not explain how a domain can be folded while its contact network turns over and its collective motions fail to converge.
+  - **Why it matters** The classification of the first WW domain as folded but dynamically unstable is a nuanced claim that requires a mechanistic explanation. Without one, the reader cannot distinguish this from a domain that is marginally stable or partially disordered.
+  - **Resolution test** Provide a quantitative definition of "fold retention" that is independent of contact persistence, and show that the non-convergent collective motions do not affect the structural core.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Artifact dismissal
+  - **Claim pointer** The contraction of chain dimensions from 53.3 A to 28.8-30.3 A is "likely reflecting force-field and water-model limitations, not the protein."
+  - **Evidence pointer** Abstract, chain dimension values; location not provided
+  - **Concern** The authors dismiss a substantial simulated compaction as an artifact without presenting any control simulations, alternative force fields, or comparison to experimental hydrodynamic data. This is an assertion, not a finding.
+  - **Why it matters** If the compaction is real, it would suggest the predicted model is not representative of the solution state. If it is an artifact, the authors should demonstrate this rather than assert it.
+  - **Resolution test** Provide control simulations with an alternative force field or water model, or show that the compaction does not affect the domain-level conclusions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Reporting clarity
+  - **Affected element** Inter-model spread values
+  - **Evidence pointer** Abstract, "inter-model spreads of 0.11 and 0.18 A"
+  - **Issue** It is unclear whether these spreads refer to the BAG domain and first WW domain respectively, or to some other pairing.
+  - **Required correction** Label each value with the region it refers to.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Statistical reporting
+  - **Affected element** Native-contact fraction comparison
+  - **Evidence pointer** Abstract, "0.94 against 0.97 for the BAG domain"
+  - **Issue** No error estimate or replicate spread is given for these fractions, so the reader cannot assess whether 0.94 and 0.97 are statistically distinguishable.
+  - **Required correction** Report standard deviations or confidence intervals for these values.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reference choice
+  - **Affected element** Comparison to 1UK5
+  - **Evidence pointer** Abstract, "agreed with the murine NMR structure 1UK5 to 1.32 +/- 0.29 A"
+  - **Issue** The comparison is made to a murine structure, while BAG3 here is presumably human. The species difference is not addressed.
+  - **Required correction** State the species of the modeled BAG3 and justify the cross-species comparison.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (missing reference values for the disordered control), R1-M2 (unresolved internal inconsistency for the first WW domain), R1-M3 (unsupported dismissal of chain compaction as artifact)
+- **Assessment against Nature-style criteria** Originality is moderate; the use of AlphaFold3 to challenge domain annotations is timely but not unprecedented. Scientific importance is limited by the narrow scope of a single protein domain annotation. Interdisciplinary readership is unlikely given the specialized focus. Technical soundness cannot be assessed from the abstract alone, and the internal inconsistencies noted above raise concerns. Readability for nonspecialists is adequate but the abstract assumes familiarity with WW domains and co-chaperone biology.
+- **Recommendation posture** Currently not established from the provided evidence. The central claim requires the missing reference values and a resolution of the first WW domain inconsistency. The authors should be encouraged to resubmit with full methodological detail and the requested comparisons.
+
+## Risk / unsupported claims
+- The claim that the second WW domain is "indistinguishable" from the proline-rich region is unsupported because only one of five measures is reported for the reference region.
+- The claim that chain-dimension contraction is a force-field artifact is unsupported by any control data.
+- The claim that the first WW domain "retains its fold" is weakened by the simultaneous report of non-convergent collective motions and contact network turnover, and the resolution is not provided.
+- The classification of the two IPV motifs as "locally well folded but dynamically unfixed" is not supported by any quantitative measure in the abstract.
+- The extrapolation of chain dimensions to "asymptotic values" is not described, so its validity cannot be assessed.

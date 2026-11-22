@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43049326",
+  "title": "The exchange dynamics of client molecules in biomolecular condensates.",
+  "authors": "Kliegman, Ross; Grigorev, Vladimir; Zhang, Yaojun",
+  "journal": "The Journal of chemical physics",
+  "published_date": "2026-11-18",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用反应-扩散模型研究生物分子凝聚体中客户分子与支架蛋白互作决定的交换动力学，虽非AI/深度学习，但物理建模深入揭示IDR凝聚体中PPI介导的组分交换机制，对无序蛋白互作机制建模有直接启发。",
+  "abstract": "Biomolecular condensates are dynamic assemblies whose functions depend on continuous exchange of molecular components with the surrounding environment. While scaffold molecules drive phase separation, many functional components are clients that are recruited through interactions with the scaffold-rich environment. Despite their prevalence, how client-scaffold interactions determine client exchange dynamics remains poorly understood. Here, we develop a reaction-diffusion model for client exchange in scaffold-driven condensates, in which clients switch between scaffold-bound and unbound states. Bound clients exchange through scaffold-mediated transport, whereas unbound clients diffuse through the pore space of the condensate. Using the fluorescence recovery of fully photobleached condensates as a measure of the exchange dynamics, we compare the timescales of client transport through these two pathways with that of bound-unbound conversion and identify three limiting regimes. In the slow-conversion regime, bound and unbound clients recover independently through distinct scaffold- and pore-mediated pathways. In the intermediate-conversion regime, recovery of bound clients gradually shifts from slow scaffold-mediated exchange to client unbinding followed by fast pore-mediated exchange. In the fast-conversion regime, bound and unbound clients become locally equilibrated, leading to an effective single-state recovery. To connect these regimes, we further propose a unifying description that captures the apparent recovery timescales extracted from numerical solutions of the two-state model across condensate sizes. Our results provide physical insights into component-specific exchange dynamics, and highlight client size, client-scaffold binding, scaffold mobility, and condensate porosity as key regulators of client turnover in multicomponent condensates.",
+  "abstract_zh": "生物分子凝聚体是动态组装体，其功能依赖于分子组分与周围环境的持续交换。尽管支架分子驱动相分离（phase separation），许多功能组分是客户端，通过富含支架的环境中的相互作用被招募。尽管这些客户端普遍存在，但客户端-支架相互作用如何决定客户端交换动力学仍知之甚少。在此，我们开发了一个用于支架驱动凝聚体中客户端交换的反应-扩散模型，其中客户端在支架结合态和未结合态之间切换。结合态客户端通过支架介导的运输进行交换，而未结合态客户端则通过凝聚体的孔隙空间扩散。利用完全光漂白凝聚体的荧光恢复作为交换动力学的度量，我们比较了客户端通过这两条途径的运输时间尺度与结合-未结合转换的时间尺度，并识别出三种限制性区域。在慢转换区域，结合态和未结合态客户端通过不同的支架介导和孔隙介导途径独立恢复。在中间转换区域，结合态客户端的恢复逐渐从缓慢的支架介导交换转变为客户端解离后快速孔隙介导交换。在快转换区域，结合态和未结合态客户端达到局部平衡，导致有效的单态恢复。为连接这些区域，我们进一步提出一个统一描述，该描述捕捉了从双态模型数值解中提取的跨凝聚体尺寸的表观恢复时间尺度。我们的结果为组分特异性交换动力学提供了物理见解，并强调客户端大小、客户端-支架结合、支架移动性和凝聚体孔隙率是多组分凝聚体中客户端周转的关键调节因子。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43049326/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43049326/",
+  "paper_page_path": "papers/pubmed/43049326/index.html"
+}

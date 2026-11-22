@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43049322",
+  "title": "Structure, diffusion, and relaxation in a charge-neutral prothymosin alpha-histone H1 condensate.",
+  "authors": "Bhattacharya, Aniket",
+  "journal": "The Journal of chemical physics",
+  "published_date": "2026-11-18",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用序列分辨粗粒化模型模拟电荷互补无序蛋白ProTalpha与组蛋白H1凝聚体，揭示瞬态静电互作驱动的快速交换动力学与链弛豫机制，直接契合无序蛋白PPI的物理建模课题。",
+  "abstract": "Condensates formed by oppositely charged intrinsically disordered proteins (IDPs) provide model systems for understanding how transient electrostatic interactions govern structure and dynamics in biomolecular assemblies. Here, we develop a sequence-resolved coarse-grained framework for charge-complementary protein mixtures and apply it to a nearly charge-neutral system containing 50 prothymosin alpha (ProTalpha) and 40 histone H1 molecules. The single-bead-per-residue model combines a hydropathy-based description of disordered regions with a structure-based Go-type native-contact potential of the folded domain of histone H1. Pressure-controlled equilibration over P = 2-12 bars is used to generate states of progressively increasing density, followed by NVT production simulations at the corresponding fixed volumes. Chain dimensions-the radius of gyration Rg, end-to-end distance RN, and their ratio R=⟨RN2⟩/⟨Rg2⟩-remain nearly unchanged across these states, whereas translational mobility and chain relaxation slow markedly with increasing density. Center-of-mass motion remains subdiffusive, with effective diffusion coefficients decreasing from  approximately 0.22 to 0.05-0.06 nm2/ns and substantial chain-to-chain dynamical heterogeneity. Chain relaxation is well described by a stretched exponential, C(t)=exp[-(t/tauR)beta], with beta < 1. ProTalpha exhibits approximately Rouse-like mode scaling, whereas histone H1 deviates from Rouse behavior because of its composite globular-domain/disordered-tail architecture. Despite strong preferential ProTalpha-H1 association, individual intermolecular contacts remain short lived (taubind  approximately  0.4-0.7 ns) compared with global chain relaxation (tauR  approximately  12-136 ns), establishing a fast-exchange regime in which local contacts continuously reorganize rather than form persistent cross-links. The framework provides a computationally tractable route for connecting sequence, molecular architecture, and collective dynamics in charge-complementary protein assemblies and can be extended, with appropriate reparameterization, to other IDP-rich systems.",
+  "abstract_zh": "由带相反电荷的内在无序蛋白质（IDPs）形成的凝聚体为理解瞬态静电相互作用如何调控生物分子组装体中的结构与动力学提供了模型系统。在此，我们开发了一个用于电荷互补蛋白质混合物的序列分辨粗粒化框架，并将其应用于一个近电荷中性系统，该系统包含50个前胸腺素α（ProTalpha）和40个组蛋白H1分子。单珠每残基模型将基于疏水性的无序区域描述与基于结构的Go型天然接触势（针对组蛋白H1折叠结构域）相结合。在P = 2-12 bar下进行压力控制的平衡以生成密度逐渐增加的状态，随后在相应的固定体积下进行NVT生产模拟。链尺寸——回转半径Rg、末端距RN及其比值R=⟨RN2⟩/⟨Rg2⟩——在这些状态下几乎保持不变，而平移迁移率和链松弛随密度增加显著减慢。质心运动保持亚扩散性，有效扩散系数从约0.22降至0.05-0.06 nm2/ns，并存在显著的链间动力学异质性。链松弛由拉伸指数函数C(t)=exp[-(t/tauR)beta]良好描述，其中beta < 1。ProTalpha表现出近似Rouse模式的标度行为，而组蛋白H1因其复合球状结构域/无序尾部架构而偏离Rouse行为。尽管存在强烈的ProTalpha-H1优先关联，但单个分子间接触的寿命（taubind约0.4-0.7 ns）远短于整体链松弛时间（tauR约12-136 ns），从而建立了一个快速交换机制，其中局部接触持续重组而非形成持久交联。该框架提供了一条计算上可行的途径，用于连接电荷互补蛋白质组装体中的序列、分子架构和集体动力学，并可通过适当的重新参数化扩展到其他富含IDP的系统。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43049322/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43049322/",
+  "paper_page_path": "papers/pubmed/43049322/index.html"
+}

@@ -1,0 +1,72 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no figures, tables, methods, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors introduce MANTA, a Cα-level framework that separates geometric-prior estimation from coordinate generation for intrinsically disordered protein (IDP) ensembles. They claim that prior estimation is the dominant bottleneck, that decoder controls modulate ensemble properties along separable axes, and that the method captures both global and local conformational features across multiple IDP systems.
+- **Visible evidence base** Abstract text only; no quantitative data beyond two reported error percentages, no benchmark details, no statistical analyses, no methodological descriptions
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods section, benchmark definitions, hyperparameter choices, baseline comparisons, and code or data availability statements
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually appealing two-stage framework for IDP ensemble generation, with a clear diagnostic claim that geometric-prior estimation is the primary error source. The reported improvement in radius-of-gyration error is striking and potentially significant. However, the abstract alone provides insufficient detail to evaluate the validity, generalizability, or novelty of the approach. Key methodological choices, benchmark construction, and statistical rigor are not described. The claim of "controllable generation" is supported only by qualitative statements without quantitative metrics or validation of control specificity.
+- **Who would be interested in the results, and why** Computational biophysicists and structural biologists studying intrinsically disordered proteins, developers of generative models for biomolecular conformations, and researchers interested in sequence-to-ensemble prediction. The framework's separation of prior estimation from generation could appeal to those seeking interpretable and controllable generative models beyond the IDP domain.
+- **Major strengths** The conceptual separation of geometric-prior estimation from coordinate generation is a clear and potentially valuable design choice that could improve error attribution and model interpretability. The reported reduction in median absolute relative radius-of-gyration error from 8.78% to 1.89% when using reference-derived priors is a compelling quantitative demonstration of the bottleneck claim. The inclusion of multiple IDP systems (tau, amyloid-β, α-synuclein) suggests an attempt at broad applicability.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "replacing predicted priors with reference-derived priors under the same decoder reduces the median absolute relative radius-of-gyration error from 8.78% to 1.89%, identifying geometric-prior estimation as the dominant bottleneck in MANTA"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The abstract reports only a single error metric (median absolute relative radius-of-gyration error) on a single test set. No information is provided about the distribution of errors, the number of test proteins, the criteria for homology-held-out splitting, or whether the improvement is statistically significant. The claim that prior estimation is "the dominant bottleneck" requires demonstrating that the residual error after using reference priors is small relative to other sources, which is not established with a single median value.
+  - **Why it matters** The central diagnostic claim of the paper rests on this comparison. Without error distributions, confidence intervals, or significance testing, the reader cannot assess whether the observed improvement is robust or could be driven by outliers or a small test set. The "dominant bottleneck" conclusion may be premature if other error sources contribute comparably.
+  - **Resolution test** Provide full error distributions (e.g., box plots or cumulative distributions) for both conditions, report the number of test proteins, and include a statistical test (e.g., paired Wilcoxon signed-rank test) comparing the two conditions. Additionally, show that the residual error with reference priors is small relative to an estimated lower bound of achievable accuracy.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Decoder controls modulate mean compactness and conformational breadth along partially separable axes, while compactness modulation alters motif exposure in tau and amyloid-β"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The abstract claims that decoder controls modulate ensemble properties but provides no quantitative evidence. No metrics are reported for the degree of modulation, the separability of axes, or the effect size on motif exposure. The phrase "partially separable axes" is vague and could mask strong correlations between control dimensions. The biological relevance of altered motif exposure is asserted without functional validation or comparison to experimental observations.
+  - **Why it matters** The "controllable generation" claim is a key selling point of the framework. Without quantitative characterization of control efficacy, specificity, and limits, the claim is not established. If the controls are not truly separable or if modulation is weak, the practical utility of the framework is diminished.
+  - **Resolution test** Provide quantitative metrics for control efficacy (e.g., correlation between control parameter and ensemble property), demonstrate axis separability (e.g., through ablation or orthogonality analysis), and compare modulated motif exposure to experimental measurements or established functional annotations for tau and amyloid-β.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** "MANTA provides a diagnostic and controllable framework for ensemble generation that captures both global dimensions and local conformational organization"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The abstract does not describe how MANTA compares to existing IDP ensemble prediction methods. No baseline comparisons are mentioned, and the external benchmark of 27 IDPs is described only as "broad, locally valid ensembles" without quantitative comparison to other tools or to experimental data. The novelty of the two-stage architecture relative to prior work is not articulated.
+  - **Why it matters** For the framework to be scientifically important, it must demonstrate advantages over existing approaches. Without baseline comparisons, the reader cannot judge whether MANTA offers meaningful improvements in accuracy, efficiency, or controllability. The claim of capturing "local conformational organization" requires validation against experimental observables beyond radius of gyration.
+  - **Resolution test** Include comparisons to at least one or two established IDP ensemble prediction methods on the same benchmark, reporting multiple metrics (e.g., radius of gyration, secondary structure propensity, contact maps). Validate local conformational predictions against experimental data such as chemical shifts, SAXS profiles, or FRET measurements where available.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract terminology
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** Terms such as "graph-Laplacian decoder" and "geometric priors" are used without brief explanation, which may hinder accessibility for readers outside the computational structural biology niche.
+  - **Required correction** Add a brief parenthetical explanation of these terms or rephrase to make the architecture more accessible, for example "a decoder based on graph-Laplacian operators that convert prior distributions into ensembles."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** External benchmark description
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The external benchmark of 27 IDPs is mentioned but no details are given on how these proteins were selected, whether they overlap with training data, or what "locally valid" means operationally.
+  - **Required correction** Specify the benchmark source or selection criteria, confirm no training overlap, and define "locally valid" with concrete metrics (e.g., Ramachandran plot agreement, bond geometry violations).
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interdisciplinary readership
+  - **Affected element** Biological relevance statement
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The statement about α-synuclein variants shifting local exposure populations is intriguing but lacks context on why this matters for disease or function.
+  - **Required correction** Add one sentence connecting the observed shift to known functional or pathological implications of α-synuclein variants.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central diagnostic claim and the controllability claim are not quantitatively supported. R1-M3 is blocking because the scientific importance claim requires baseline comparisons and experimental validation that are not described.
+- **Assessment against Nature-style criteria** Originality: The two-stage separation of prior estimation from generation is a conceptually interesting design, but the abstract does not establish whether this is a novel contribution relative to existing IDP modeling approaches. Scientific importance: The potential to diagnose error sources and control ensemble properties is significant, but the evidence presented is insufficient to demonstrate broad impact. Interdisciplinary readership: The topic bridges machine learning and biophysics, but the abstract is written primarily for specialists and does not clearly articulate implications for experimentalists or clinicians. Technical soundness: The reported error reduction is promising, but the lack of statistical detail and baseline comparisons prevents a rigorous assessment. Readability for nonspecialists: The abstract is dense with technical jargon and would benefit from clearer framing of the problem and contributions.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is promising, and the reported error reduction is compelling, but the abstract alone does not provide sufficient quantitative and comparative evidence to support the central claims. A full manuscript with detailed methods, statistical analyses, baseline comparisons, and experimental validation would be required to assess whether the case can be made.
+
+## Risk / unsupported claims
+- The claim that geometric-prior estimation is "the dominant bottleneck" is unsupported without error distributions, significance testing, and comparison to other error sources.
+- The claim of "controllable generation" with "partially separable axes" is unsupported without quantitative metrics for control efficacy and axis orthogonality.
+- The claim that compactness modulation "alters motif exposure in tau and amyloid-β" is unsupported without effect sizes or biological validation.
+- The claim that MANTA "captures both global dimensions and local conformational organization" is unsupported without comparison to experimental observables or other methods.
+- The external benchmark of 27 IDPs is described as yielding "broad, locally valid ensembles" but no quantitative results or comparison to experimental data are provided.
+- The novelty of the framework relative to existing IDP ensemble prediction methods is not established.

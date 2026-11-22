@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no access to methods, figures, tables, or supplementary material
+- **Shared manuscript claim summary** The authors report microsecond-scale all-atom MD simulations of Histatin 5 (HST-5) in urea and thiocyanate solutions, concluding that urea stabilizes expanded conformations while thiocyanate promotes compact conformations, and that these responses differ from those expected for globular protein unfolding, with implications for the use of IDPs as surrogate folding models.
+- **Visible evidence base** Abstract text only; no quantitative data, simulation protocols, or statistical analyses provided
+- **Missing materials affecting confidence** Full methods (force field, water model, ion parameters, simulation length, replica count, equilibration protocol), all figures and tables, convergence analyses, error estimates, comparison to experimental data, and any control simulations
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting comparative study of cosolvent effects on an IDP, but the claims are stated without quantitative support. The central conclusion that urea and thiocyanate act through "distinct chemical mechanisms" and that HST-5 responses differ from globular protein unfolded states is not verifiable from the abstract alone. The work may be of interest to the IDP and cosolvent communities, but the evidence base is insufficient to assess technical soundness or the strength of the conclusions.
+- **Who would be interested in the results, and why** Researchers studying intrinsically disordered proteins, cosolvent effects on protein conformation, and the use of IDPs as model systems for protein folding. The claim that IDPs respond differently to denaturants than globular proteins could inform the design of folding studies and the interpretation of denaturant-based experiments.
+- **Major strengths** The study addresses a relevant and under-explored question, namely whether IDPs respond to chemical denaturants in ways that mirror or diverge from globular protein unfolding. The use of microsecond-scale simulations is appropriate for capturing conformational dynamics of an IDP. The choice of HST-5 as a well-characterized IDP model is sensible.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "urea stabilizes expanded, solvent-exposed states, whereas thiocyanate promotes the persistence of compact conformations"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract provides no quantitative metrics (e.g., radius of gyration, solvent-accessible surface area, contact maps, free energy differences) to support the claimed conformational preferences. Without numerical data or statistical comparisons, the distinction between "stabilizes" and "promotes" is not established.
+  - **Why it matters** The central conclusion rests on a qualitative contrast between two cosolvents. If the differences are within simulation noise or depend on specific force field parameters, the claim would be unsupported. The abstract does not allow the reader to assess the magnitude or robustness of the effect.
+  - **Resolution test** Provide quantitative ensemble averages with error bars or confidence intervals for at least one conformational metric (e.g., Rg, SASA) in each condition, and demonstrate that the differences between urea and thiocyanate conditions exceed the estimated uncertainty.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "microsecond-scale all-atom molecular dynamics simulations" were used to investigate the structural response
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No simulation details are given. The force field, water model, ion parameters, number of independent replicates, total simulation time per condition, and equilibration protocol are all absent. For IDPs, force field choice and sampling convergence are known to strongly affect conformational ensembles.
+  - **Why it matters** Without these details, the reliability of the simulations cannot be assessed. Microsecond-scale single trajectories may not be sufficient to converge IDP ensembles, and force field artifacts could produce the observed differences.
+  - **Resolution test** Specify the force field and water model, report the number of replicates and total simulation time per condition, and provide evidence of convergence (e.g., block averaging, multiple independent runs, or comparison to experimental observables).
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim support
+  - **Claim pointer** "IDPs have distinct physico-chemical properties compared to the unfolded states of globular proteins, with significant implications for their use as surrogate models in folding studies"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** This is a broad generalization drawn from a single IDP and two cosolvents. The abstract does not present any direct comparison to globular protein unfolded states under the same conditions, nor any experimental validation. The "significant implications" are asserted without a mechanistic or quantitative basis.
+  - **Why it matters** The claim extends beyond the presented system and could mislead readers if the observed behavior is specific to HST-5 or to the chosen simulation conditions. The abstract does not establish that the differences are general or that they invalidate the surrogate model approach.
+  - **Resolution test** Either temper the claim to the specific system studied, or provide comparative simulations of a globular protein under identical conditions, or cite and discuss experimental evidence that directly supports the generalization.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "agents known to destabilize or unfold globular proteins" is imprecise. Urea and thiocyanate are chaotropes, but their mechanisms and effects on IDPs may differ from their effects on globular proteins, which is the point of the study. The phrasing could be sharpened.
+  - **Required correction** Rephrase to specify that these are chemical denaturants commonly used in protein folding studies, and that their effects on IDPs are the subject of investigation.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract content
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not mention any comparison to experimental data on HST-5 or related IDPs, which would strengthen the relevance of the simulation findings.
+  - **Required correction** Add a sentence noting whether the simulated ensembles are consistent with available experimental measurements (e.g., SAXS, NMR chemical shifts) or state that such comparison is not yet available.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Precision
+  - **Affected element** Language
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "distinct chemical mechanisms" is used without specifying what those mechanisms are. The abstract states that solvation and electrostatic interactions are affected "similarly" to globular protein unfolding, which seems to contradict the claim of distinct mechanisms.
+  - **Required correction** Clarify what is meant by "distinct chemical mechanisms" and how the observed effects on solvation and electrostatics differ between urea and thiocyanate in a way that explains the different conformational outcomes.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no quantitative evidence for the central conformational claim), R1-M2 (insufficient simulation details to assess technical soundness), R1-M3 (overgeneralized claim without comparative or experimental support)
+- **Assessment against Nature-style criteria** Originality: the question of whether IDPs respond to denaturants differently than globular proteins is timely and potentially original, but the abstract does not demonstrate novelty beyond the specific system. Scientific importance: moderate to high for the IDP and cosolvent communities, but the broad claim of "significant implications" is not yet justified. Interdisciplinary readership: the topic could appeal to biophysicists, computational chemists, and protein folding researchers, but the abstract is written in a way that assumes familiarity with IDP terminology. Technical soundness: not assessable from the abstract alone; the absence of simulation details and quantitative results is a major limitation. Readability for nonspecialists: the abstract is concise and generally clear, but terms like "cosolvent-IDP interactions" and "surrogate models" may require more context for a general audience.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting hypothesis but lacks the quantitative and methodological detail needed to support the central claims. If the full manuscript provides robust simulation data, convergence analyses, and appropriately tempered conclusions, the work could be of interest. However, as presented, the case is not made.
+
+## Risk / unsupported claims
+- The claim that urea and thiocyanate act through "distinct chemical mechanisms" is unsupported without mechanistic data or free energy analyses.
+- The claim that HST-5 responses differ from globular protein unfolded states is unsupported without direct comparative simulations or experimental reference.
+- The claim of "significant implications for their use as surrogate models in folding studies" is an extrapolation beyond the presented evidence.
+- The qualitative distinction between "stabilizes expanded states" and "promotes persistence of compact conformations" is not quantifiable from the abstract.

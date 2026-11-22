@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors propose a framework classifying palindromic regions in RNA into three classes based on local secondary-structure context and nucleobase availability, apply this framework to known RNA structures, and use coarse-grained molecular dynamics simulations on designed stem-loop sequences to evaluate self-interaction stability per class. They conclude that palindrome presence, location, and structural context are predictive of RNA self-association.
+- **Visible evidence base** Abstract text only; no quantitative results, structural dataset details, simulation parameters, or statistical analyses are visible
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods section, simulation protocols, structural dataset composition, and any quantitative outcomes
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually interesting and potentially useful framework for linking RNA palindromic motifs to self-association propensity through structural context. However, the current evidence base is insufficient to evaluate the validity, robustness, or generalizability of the claims. The abstract lacks quantitative results, clear definitions of the three palindrome classes, details of the structural dataset, and any simulation outcomes. The central claim that palindrome features are "predictive" of RNA self-association is not supported by any visible data. The work may be of interest to RNA biology and biophysics communities, but the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying RNA secondary structure, RNA-RNA interactions, ribosome assembly, gene expression regulation, and biomolecular condensates. The framework could be useful for predicting RNA self-association from sequence and structure, which is relevant to understanding RNA-driven phase separation and RNA granule biology. Computational biophysicists working on coarse-grained RNA simulations may also find the approach relevant.
+- **Major strengths** The conceptual framing is clear and addresses a genuine gap in understanding which palindromic motifs are available for intermolecular engagement. The proposed classification based on structural context is a reasonable and potentially actionable idea. The combination of structural analysis with coarse-grained simulations is a sensible methodological pairing for this question.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that "the majority of palindromic regions are bound up in secondary structures" based on application of their framework to known RNA structures.
+  - **Evidence pointer** Abstract, no specific dataset or figure referenced; location not provided
+  - **Concern** The abstract provides no quantitative information about the structural dataset, such as the number of RNA chains analyzed, the diversity of RNA types, the criteria for defining "known structures," or the actual proportion of palindromic regions found in secondary structures. Without these details, the claim cannot be assessed for validity or generalizability.
+  - **Why it matters** This claim is a central empirical finding of the work. If the dataset is biased or the classification criteria are not clearly defined, the conclusion about palindrome availability could be misleading. The reader cannot judge whether the result is robust or an artifact of dataset composition.
+  - **Resolution test** Provide the dataset size and composition, the exact classification criteria, and the quantitative distribution of palindromic regions across the three classes, ideally with confidence intervals or statistical comparisons.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that their framework "connects RNA sequence, secondary-structure context, and intermolecular self-association" and that palindrome features are "predictive" of RNA self-association.
+  - **Evidence pointer** Abstract, simulation results not described; location not provided
+  - **Concern** The abstract states that coarse-grained molecular dynamics simulations were used to evaluate self-interaction stability for each palindrome class, but no simulation results are reported. There is no indication of whether the simulations supported or contradicted the proposed framework, what metrics were used to define "self-interaction stability," or how many sequences were tested. The predictive claim is therefore entirely unsupported by visible evidence.
+  - **Why it matters** The central thesis of the paper is that palindrome features predict self-association. Without any simulation data, the reader cannot determine whether the framework has empirical or computational support. The claim of prediction requires a demonstrated relationship between the classification and measured self-association outcomes.
+  - **Resolution test** Report simulation results including the number of sequences, the stability metrics used, and a clear comparison of self-interaction propensity across the three palindrome classes, with statistical significance where applicable.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Definitional clarity
+  - **Claim pointer** The authors define "three classes of palindromic regions based on local secondary-structure context, and degree of availability for interactions via their nucleobases."
+  - **Evidence pointer** Abstract, no detailed definitions; location not provided
+  - **Concern** The abstract does not specify what the three classes are, how they are distinguished, or what criteria define "availability for interactions." The phrase "sorting into three classes" is repeated awkwardly, suggesting possible redundancy in the classification scheme. Without explicit definitions, the framework cannot be applied or evaluated by others.
+  - **Why it matters** A classification framework is only useful if the categories are operationally defined. The lack of clarity prevents replication and makes it impossible to assess whether the classes are biologically meaningful or arbitrary.
+  - **Resolution test** Provide explicit definitions of the three classes, including the structural features and nucleobase accessibility criteria used for assignment, ideally with illustrative examples.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract, first paragraph
+  - **Issue** The sentence "we define three classes of palindromic regions based on local secondary-structure context, and degree of availability for interactions via their nucleobases, sorting into three classes" is redundant and grammatically awkward. The phrase "sorting into three classes" repeats the earlier mention of three classes.
+  - **Required correction** Revise to a single clear statement, for example "we define three classes of palindromic regions based on local secondary-structure context and nucleobase availability for intermolecular interactions."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scope justification
+  - **Affected element** Abstract, motivation
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The abstract lists ribosome assembly, gene expression regulation, and biomolecular condensates as processes involving RNA self-association, but does not explain how the proposed framework specifically advances understanding of these processes. The connection between the framework and the motivating biological contexts is not articulated.
+  - **Required correction** Add one sentence explaining how the classification framework could inform predictions about RNA behavior in at least one of the listed biological contexts.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** Abstract, "predictive"
+  - **Evidence pointer** Abstract, title and final sentence
+  - **Issue** The term "predictive" is used in the title and abstract, but no predictive model or validation is described. The word implies a quantitative or statistical predictive capacity that is not demonstrated in the abstract.
+  - **Required correction** Either provide evidence of predictive performance (e.g., accuracy, correlation) or soften the language to "associated with" or "informative for" until such evidence is presented.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative structural analysis results, simulation outcomes, and operational definitions of the three classes means the central claims cannot be evaluated. These are not minor omissions but fundamental gaps in the evidence base.
+- **Assessment against Nature-style criteria** 
+  - Originality: The idea of classifying palindromic motifs by structural context is a reasonable conceptual contribution, but the abstract does not demonstrate sufficient novelty beyond existing literature on RNA palindromes and self-recognition. The originality is plausible but not established.
+  - Scientific importance: The topic is relevant to RNA biology and phase separation, but the abstract does not show how the framework changes current understanding or enables new predictions. Importance is not demonstrated.
+  - Interdisciplinary readership: The work could appeal to RNA biologists, biophysicists, and computational biologists, but the abstract is too sparse to engage a broad audience. The interdisciplinary reach is potential rather than realized.
+  - Technical soundness: Cannot be assessed. No methods, data, or simulation details are provided. The technical approach is described only at a high level.
+  - Readability for nonspecialists: The abstract is generally readable but contains jargon ("palindromic regions," "coarse-grained molecular dynamics") without sufficient context. The redundant phrasing in the classification sentence detracts from clarity.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is interesting, but the abstract alone does not provide sufficient data, definitions, or results to support the claims. I would be supportive if the full manuscript provides the missing quantitative evidence and clear operational definitions.
+
+## Risk / unsupported claims
+- The claim that "the majority of palindromic regions are bound up in secondary structures" is unsupported by any visible data.
+- The claim that palindrome presence, location, and structural context are "predictive" of RNA self-association is unsupported by any visible simulation or statistical results.
+- The existence and distinctness of the three palindrome classes are asserted but not defined, making the classification scheme unevaluable.
+- The connection between the framework and the motivating biological processes (ribosome assembly, gene expression regulation, condensate assembly) is asserted but not demonstrated.

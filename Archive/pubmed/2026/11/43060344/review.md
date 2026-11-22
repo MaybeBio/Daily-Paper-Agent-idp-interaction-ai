@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no evaluation of methods, figures, or statistical analyses
+- **Shared manuscript claim summary** The authors report that nuclear speckles, rather than behaving as uniform liquid-like compartments, are hierarchically organized into dynamic nanoscale interaction networks. Using MINFLUX nanoscopy for quantitative single-molecule imaging and live-cell tracking, they observe that proteins and RNAs assemble into molecular clusters generating transient interaction nanodomains, where individual molecules alternate between diffusion and confinement while exploring higher-order networks. They further claim that physiological and genetic perturbations selectively remodel molecular clustering and nanodomain organization, and that these changes are not consistently coupled to changes in component abundance. The abstract concludes that molecular clustering, transient confinement, and dynamic exchange represent distinct but interconnected features of condensate architecture in living cells.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full text, methods section, all figures and tables, statistical details, sample sizes, control experiments, and any quantitative data supporting the claims
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant advance in understanding the internal architecture of nuclear speckles, moving beyond the prevailing liquid-liquid phase separation model toward a more nuanced hierarchical network description. The application of MINFLUX nanoscopy to achieve single-molecule resolution in live cells is technically ambitious and could provide novel insights. However, the abstract alone provides insufficient evidence to evaluate the robustness of the claims. Key quantitative details, experimental controls, and the relationship between the observed nanoscale dynamics and functional outcomes are not described. The claim that perturbations remodel clustering without consistent changes in abundance is intriguing but requires careful validation that cannot be assessed from the abstract.
+- **Who would be interested in the results, and why** Cell biologists studying nuclear organization and biomolecular condensates would be the primary audience. Researchers working on RNA processing, splicing regulation, and gene expression control would also find relevance given the role of nuclear speckles in these processes. Additionally, biophysicists and method developers interested in advanced microscopy techniques, particularly MINFLUX and single-molecule tracking in living cells, would be interested in the methodological application. The findings could also appeal to researchers studying the physical principles of phase separation and condensate biology more broadly.
+- **Major strengths** The study addresses a fundamental question about the internal organization of biomolecular condensates, which is a topic of intense current interest. The use of MINFLUX nanoscopy for live-cell single-molecule imaging represents a state-of-the-art approach that could provide unprecedented resolution of nanoscale dynamics. The conceptual shift from uniform liquid-like compartments to hierarchical interaction networks is potentially important and could influence how condensate function is understood. The observation that molecular clustering and abundance changes are not consistently coupled suggests a more complex regulatory mechanism than simple concentration-dependent assembly.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that MINFLUX nanoscopy enables quantitative single-molecule imaging and live-cell tracking to resolve organization and dynamics of specific macromolecules within nuclear speckles.
+  - **Evidence pointer** Methods section not provided
+  - **Concern** The abstract does not provide any information about how MINFLUX was implemented for live-cell imaging, including labeling strategies, temporal resolution, photobleaching rates, tracking duration, or how single-molecule localization was distinguished from background. MINFLUX is a relatively new technique and its application to live-cell imaging of nuclear structures presents substantial technical challenges that are not addressed in the abstract.
+  - **Why it matters** The central claims of the study depend entirely on the reliability and accuracy of the single-molecule measurements. Without details on labeling efficiency, tracking fidelity, and potential artifacts from fluorophore blinking or photobleaching, the interpretation of molecular dynamics as reflecting genuine biological behavior rather than technical limitations cannot be evaluated.
+  - **Resolution test** The full methods must demonstrate that MINFLUX tracking in live cells achieves sufficient temporal resolution and tracking length to distinguish diffusion from confinement, and that control experiments rule out artifacts from labeling or imaging conditions.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The authors claim that physiological and genetic perturbations selectively remodel molecular clustering and nanodomain organization, and that these changes are not consistently coupled to changes in the abundance of the measured components.
+  - **Evidence pointer** Results section not provided
+  - **Concern** The abstract states that perturbations remodel clustering and nanodomain organization but provides no information on which perturbations were tested, what the magnitude of the observed changes was, or how the lack of coupling between clustering and abundance was established. The claim that these features are "distinct but interconnected" requires quantitative evidence showing that clustering can change independently of abundance in at least some conditions.
+  - **Why it matters** This claim is central to the novelty of the study, as it suggests that condensate architecture is regulated by mechanisms beyond simple concentration-dependent assembly. If this claim is not robustly supported, the study would largely confirm existing models of condensate behavior rather than providing a new conceptual framework.
+  - **Resolution test** The full text must provide quantitative data from multiple perturbation conditions showing the relationship between clustering metrics and abundance measurements, with appropriate statistical analysis demonstrating the decoupling claim.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that proteins and RNAs assemble into molecular clusters that generate transient interaction nanodomains, where individual molecules alternate between diffusion and confinement while exploring higher-order networks.
+  - **Evidence pointer** Results section not provided
+  - **Concern** The abstract describes a hierarchical organization with molecular clusters, nanodomains, and higher-order networks, but provides no quantitative definitions of these levels. The criteria for classifying a region as a nanodomain, the size range of these structures, their lifetimes, and how the hierarchy was established are not described. The claim that molecules "alternate between diffusion and confinement" implies a specific analytical framework for classifying molecular behavior that is not detailed.
+  - **Why it matters** The hierarchical model is the central conceptual contribution of the study. Without clear operational definitions and quantitative thresholds for each level of organization, the model cannot be evaluated or compared with alternative interpretations of the data.
+  - **Resolution test** The full text must provide clear definitions of each organizational level, the analytical methods used to identify them, and validation that these definitions are robust across different experimental conditions.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The abstract opens with a general statement about biomolecular condensates but does not provide context for readers unfamiliar with nuclear speckles or their biological significance.
+  - **Required correction** Add one sentence in the abstract providing brief context on what nuclear speckles are and why their internal organization matters for cellular function.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, final sentence
+  - **Issue** The concluding statement that clustering, confinement, and exchange are "distinct but interconnected" features is somewhat vague and does not specify how this framework advances understanding beyond existing models of condensate dynamics.
+  - **Required correction** Clarify in the abstract what specific predictions or insights this framework provides that are not captured by existing liquid-liquid phase separation models.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, second sentence
+  - **Issue** The abstract states that MINFLUX was used for "quantitative single-molecule imaging and live-cell tracking" but does not indicate which specific molecules were tracked or how many were analyzed.
+  - **Required correction** Include in the abstract the identity of the tracked molecules and the scale of the measurements (for example, number of cells or number of trajectories) to give readers a sense of the statistical power.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract does not provide sufficient technical detail to evaluate the reliability of the single-molecule measurements, the robustness of the perturbation experiments, or the operational definitions of the hierarchical organization. These are essential for establishing the central claims of the study.
+- **Assessment against Nature-style criteria** 
+  - Originality: The conceptual shift from uniform liquid-like compartments to hierarchical nanoscale interaction networks is potentially original and could represent a meaningful advance in condensate biology. However, the abstract does not clearly differentiate this model from existing descriptions of dynamic internal structure in condensates.
+  - Scientific importance: The question of how internal architecture regulates molecular behavior in condensates is of high importance. The claim that clustering and abundance are not consistently coupled is potentially significant, but the abstract does not provide enough evidence to assess the strength of this finding.
+  - Interdisciplinary readership: The topic bridges cell biology, biophysics, and advanced microscopy. The findings could appeal to a broad readership if the implications for condensate function are clearly articulated.
+  - Technical soundness: Cannot be evaluated from the abstract. The reliance on MINFLUX for live-cell single-molecule tracking requires careful validation that is not described.
+  - Readability for nonspecialists: The abstract is generally clear but assumes familiarity with condensate biology and advanced microscopy. Some context on nuclear speckles and the significance of the findings would improve accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an intriguing conceptual framework and a technically ambitious approach, but the absence of methods, quantitative data, and experimental details prevents evaluation of the central claims. The study could become a strong candidate for publication in a high-impact journal if the full text provides robust evidence for the hierarchical organization model and the decoupling of clustering from abundance.
+
+## Risk / unsupported claims
+- The claim that nuclear speckles are hierarchically organized into dynamic nanoscale interaction networks is unsupported in the abstract, as no quantitative data or operational definitions are provided.
+- The claim that perturbations selectively remodel molecular clustering and nanodomain organization without consistent changes in abundance is unsupported, as no perturbation conditions or measurements are described.
+- The claim that individual molecules alternate between diffusion and confinement is unsupported, as no tracking data or analytical framework is provided.
+- The general claim that the findings reveal a multiscale organization with distinct but interconnected features is not evaluable from the abstract alone.

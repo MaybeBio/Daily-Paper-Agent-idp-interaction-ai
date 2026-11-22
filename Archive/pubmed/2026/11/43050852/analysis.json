@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43050852",
+  "title": "Domain misannotation in BAG3: AlphaFold3 and molecular dynamics show the second WW domain is disordered.",
+  "authors": "Ika, Mbateudi Danjuma; Akberova, Natalia Ivanovna",
+  "journal": "Journal of molecular graphics & modelling",
+  "published_date": "2026-11-18",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用AlphaFold3与分子动力学模拟重新注释BAG3的第二个WW域为无序，并评估其结构动态与结合诱导折叠，直接涉及IDR结构预测与机制建模，对无序蛋白互作研究有方法学启发。",
+  "abstract": "BAG3 is a 575-residue co-chaperone in chaperone-assisted selective autophagy. UniProt annotates three folded domains, including two WW domains, but no experimental structure of the full-length protein exists. We generated an AlphaFold3 model and assessed each region against five structural and dynamic measures, including predicted aligned error and contact persistence across three 100 ns molecular dynamics replicas, scored against two internal references: the BAG domain (folded) and the proline-rich region (disordered). The BAG domain scored as folded on every measure and the first WW domain on the structural measures, with inter-model spreads of 0.11 and 0.18 A and within-region predicted aligned errors of 1.88 and 1.96 A. The BAG domain agreed with the murine NMR structure 1UK5 to 1.32 +/- 0.29 A, about twice that ensemble's internal spread. The second WW domain failed every measure: an inter-model spread of 6.57 A, a predicted aligned error of 18.25 A, and 1.6 per cent persistent contacts, indistinguishable from the proline-rich region. The first WW domain retains its fold throughout, with a native-contact fraction of 0.94 against 0.97 for the BAG domain, but holds only 21.7 per cent persistent contacts at a 3.5 A cutoff against 51.5 per cent, a reading that moves to folded as the cutoff is widened, and its collective motions do not converge between replicas; its contact network turns over while the fold is retained. The two IPV motifs were locally well folded but dynamically unfixed, consistent with binding-induced folding. Chain dimensions contracted from 53.3 +/- 1.3 A in the predicted models to extrapolated asymptotic values of 28.8-30.3 A, within 12 per cent of the compact globular expectation, likely reflecting force-field and water-model limitations, not the protein.",
+  "abstract_zh": "BAG3是一种575残基的共伴侣蛋白，参与伴侣辅助的选择性自噬。UniProt注释了三个折叠结构域，包括两个WW结构域，但尚无全长蛋白的实验结构。我们生成了一个AlphaFold3模型，并针对五个结构和动态指标评估了每个区域，包括预测对齐误差和跨三个100 ns分子动力学重复的接触持久性，并以两个内部参考为基准进行评分：BAG结构域（折叠）和富含脯氨酸区域（无序）。BAG结构域在每项指标上均评为折叠，第一个WW结构域在结构指标上评为折叠，模型间离散度为0.11和0.18 Å，区域内预测对齐误差为1.88和1.96 Å。BAG结构域与小鼠NMR结构1UK5的一致性为1.32 ± 0.29 Å，约为该集合内部离散度的两倍。第二个WW结构域在每项指标上均未通过：模型间离散度为6.57 Å，预测对齐误差为18.25 Å，持久接触比例为1.6%，与富含脯氨酸区域无法区分。第一个WW结构域在整个过程中保持其折叠，天然接触分数为0.94，而BAG结构域为0.97，但在3.5 Å截断下仅保持21.7%的持久接触，而BAG结构域为51.5%，随着截断加宽，该读数转为折叠，且其集体运动在重复之间不收敛；其接触网络在折叠保持的同时发生更替。两个IPV基序在局部折叠良好，但动态上不固定，与结合诱导折叠一致。链尺寸从预测模型中的53.3 ± 1.3 Å收缩至外推渐近值28.8-30.3 Å，在紧凑球状预期值的12%以内，可能反映了力场和水模型限制，而非蛋白质本身。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43050852/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43050852/",
+  "paper_page_path": "papers/pubmed/43050852/index.html"
+}

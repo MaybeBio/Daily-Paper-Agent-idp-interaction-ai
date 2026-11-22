@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43059803",
+  "title": "Palindrome Presence, Location, and Structural Context Are Predictive of RNA Self-Association.",
+  "authors": "Ahn, Changhwan; Park, Haebin; Rodrigues, Vailankanni L; Dignon, Gregory L",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-11-20",
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-11-21"
+  },
+  "score": 5,
+  "one_liner_zh": "该文研究RNA回文序列与自关联/相分离的关系，用粗粒化分子动力学模拟评估互作稳定性，但对象为RNA而非无序蛋白/IDR，互作机制建模思路可迁移，故给5分。",
+  "abstract": "RNA self-association is a key elementary event behind many cellular processes from ribosome assembly, to regulation of gene expression, to assembly of biomolecular condensates. While RNAs self-interact in many ways, one direct and unambiguous sequence-encoded pattern for RNA self-recognition is a palindrome, or palindromic motif. In isolation palindromic motifs tend to fold back on themselves, favoring stable stem-loop secondary structures. However, palindromes have been implicated in some cases of RNA self-recognition, segregation and phase separation, raising the question of which palindromes in a given RNA are actually available for intermolecular engagement. Toward answering this question, we define three classes of palindromic regions based on local secondary-structure context, and degree of availability for interactions via their nucleobases, sorting into three classes. We then apply this framework across known structures of RNA chains and find that the majority of palindromic regions are bound up in secondary structures. We then designed a minimal set of short stem-loop RNA sequences to evaluate the self-interaction stability of each defined palindrome class using coarse-grained molecular dynamics simulations. Overall, this work provides a residue-level, structure-aware framework that connects RNA sequence, secondary-structure context, and intermolecular self-association for two interacting RNA chains.",
+  "abstract_zh": "RNA自我关联是许多细胞过程背后的关键基本事件，从核糖体组装，到基因表达调控，再到生物分子凝聚体的组装。尽管RNA以多种方式自我相互作用，但RNA自我识别的一个直接且明确的序列编码模式是回文序列，或回文基序。在孤立状态下，回文基序倾向于自身折叠，偏好稳定的茎环二级结构。然而，回文序列在某些RNA自我识别、分离和相分离案例中已被涉及，这引发了一个问题：给定RNA中哪些回文序列实际上可用于分子间相互作用。为回答此问题，我们基于局部二级结构背景及其核碱基对相互作用的可用程度，定义了三类回文区域，并将其分为三类。随后，我们将此框架应用于已知的RNA链结构，发现大多数回文区域被束缚在二级结构中。接着，我们设计了一组最小化的短茎环RNA序列，利用粗粒化分子动力学模拟评估每个定义回文类别的自我相互作用稳定性。总体而言，这项工作提供了一个残基级别、结构感知的框架，连接了RNA序列、二级结构背景以及两条相互作用RNA链的分子间自我关联。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43059803/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43059803/",
+  "paper_page_path": "papers/pubmed/43059803/index.html"
+}

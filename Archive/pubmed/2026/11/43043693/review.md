@@ -1,0 +1,83 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or supplementary material were available for evaluation
+- **Shared manuscript claim summary** The authors use coarse-grained molecular dynamics simulations to study how client intrinsically disordered regions (IDRs) from six proteins partition into condensates formed by two scaffold IDRs, MED1 and FUS. They report distinct partitioning behavior, modulation by RNA, association of favorable client-scaffold interaction energies with partitioning, competition between client-scaffold and scaffold self-interactions, localization of key interactions to charged blocks (MED1) and dispersed aromatic residues (FUS), and development of sequence-based predictors of partitioning.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary information provided
+- **Missing materials affecting confidence** Full manuscript, simulation details, force field parameters, system compositions, RNA model, validation data, predictor performance metrics, and all quantitative results
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable computational framework for predicting client partitioning into biomolecular condensates, with mechanistic insights that could interest the biophysics and cell biology communities. However, the abstract alone provides insufficient detail to assess the technical soundness of the simulations, the statistical robustness of the predictions, or the generalizability of the approach. The claims are plausible but currently not verifiable from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying biomolecular condensates, phase separation, and intrinsically disordered proteins would be interested in the mechanistic insights into client-scaffold interactions. Computational biophysicists developing predictive models for condensate partitioning would value the sequence-based predictor framework. Cell biologists investigating RNA-mediated modulation of condensate composition might also find the results relevant.
+- **Major strengths** The study addresses a significant gap in the field by moving beyond descriptive characterization toward predictive understanding of client partitioning. The use of residue-resolved interaction energies to build sequence-based predictors is a conceptually strong approach. The inclusion of RNA effects on partitioning adds biological relevance. The claim that the framework can be extended to other biomolecules suggests broad applicability.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that coarse-grained molecular dynamics simulations elucidate molecular interactions underlying selective partitioning of clients into MED1 and FUS condensates.
+  - **Evidence pointer** Abstract only; methods and simulation details not provided
+  - **Concern** The abstract provides no information about the coarse-grained model resolution, force field parameterization, simulation length, system size, equilibration criteria, or sampling methodology. Without these details, the reliability of the computed interaction energies and partitioning behavior cannot be assessed.
+  - **Why it matters** Coarse-grained simulations are highly sensitive to model parameters and sampling quality. If the model is not adequately validated against experimental data or if sampling is insufficient, the reported interaction energies and partitioning predictions could be artifacts of the model rather than genuine physical insights.
+  - **Resolution test** The full manuscript must provide detailed methods including model construction, parameterization, validation against experimental partitioning data, convergence analysis, and error estimates for all reported quantities.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical robustness
+  - **Claim pointer** The authors claim that sequence-based predictors of client partitioning into MED1 and FUS condensates were developed using residue-resolved interaction energies from simulations.
+  - **Evidence pointer** Abstract only; predictor performance metrics not provided
+  - **Concern** No quantitative performance metrics for the predictors are reported. With only six client proteins, the training and testing strategy is unclear, and the risk of overfitting is substantial. The abstract does not indicate whether predictions were validated on held-out sequences or compared to experimental partitioning data.
+  - **Why it matters** A predictor built on six examples cannot be considered robust without cross-validation or external validation. If the predictor only recapitulates the training data, the claim of predictive power is not established.
+  - **Resolution test** The manuscript must report predictor accuracy, precision, recall, or correlation coefficients, describe the validation strategy, and ideally demonstrate prediction on independent client sequences not used in training.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Generalizability
+  - **Claim pointer** The authors claim that the prediction approach can be extended to other biomolecules, offering a framework to analyze their partitioning in cellular environments.
+  - **Evidence pointer** Abstract only; no demonstration of extension provided
+  - **Concern** The abstract provides no evidence that the framework works beyond the six clients and two scaffolds studied. Extension to other biomolecules, particularly in cellular contexts where complexity is much higher, is asserted but not demonstrated.
+  - **Why it matters** The claim of generalizability is central to the broader impact of the work. Without demonstration on additional systems or discussion of limitations, this claim is speculative.
+  - **Resolution test** The manuscript should include either additional test cases, a clear discussion of the conditions under which the framework is expected to apply, or a roadmap for extension with preliminary evidence.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Definition of partitioning
+  - **Evidence pointer** Abstract, first results sentence
+  - **Issue** The abstract states that clients show distinct partitioning into MED1 and FUS condensates but does not define the quantitative measure of partitioning used.
+  - **Required correction** Define the partitioning coefficient or enrichment ratio used, and specify whether this refers to condensate versus dilute phase concentration ratios.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** RNA model description
+  - **Evidence pointer** Abstract, mention of RNA
+  - **Issue** The abstract states that RNA modulates client partitioning but provides no information on the RNA sequence, length, or concentration used in simulations.
+  - **Required correction** Specify the RNA construct and concentration, and clarify whether RNA effects were tested across multiple conditions.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Competition mechanism
+  - **Evidence pointer** Abstract, statement on competition
+  - **Issue** The claim that client-scaffold interactions compete with scaffold self-interactions is presented without quantitative context, such as the magnitude of this competition or its dependence on client concentration.
+  - **Required correction** Provide quantitative support for the competition claim, such as changes in scaffold self-interaction energy upon client addition.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Predictor availability
+  - **Evidence pointer** Abstract, predictor description
+  - **Issue** No mention is made of code or model availability, which is essential for others to use the predictor.
+  - **Required correction** State whether the predictor code and trained models will be made publicly available, and if so, where.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (simulation methodology and validation), R1-M2 (predictor validation and overfitting risk), R1-M3 (generalizability evidence)
+- **Assessment against Nature-style criteria** 
+  - Originality: The approach of using residue-resolved interaction energies from simulations to build sequence-based predictors is conceptually novel and goes beyond prior descriptive studies of condensate partitioning.
+  - Scientific importance: Understanding and predicting client partitioning is a central question in condensate biology, and a predictive framework would be valuable. However, the importance is contingent on the robustness of the predictions.
+  - Interdisciplinary readership: The topic bridges biophysics, computational biology, and cell biology, and the findings could appeal to readers across these fields.
+  - Technical soundness: Not assessable from the abstract alone. The lack of methodological detail and validation metrics prevents evaluation of the technical quality.
+  - Readability for nonspecialists: The abstract is clearly written and accessible, with technical terms used appropriately. The logical flow from simulations to predictors is easy to follow.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a promising framework, but the absence of methodological detail, validation metrics, and generalizability evidence means the core claims cannot be evaluated. Supportive if the full manuscript addresses the technical concerns, particularly simulation validation and predictor robustness.
+
+## Risk / unsupported claims
+- The claim that the prediction approach can be extended to other biomolecules and cellular environments is unsupported by the abstract evidence.
+- The claim that favorable client-scaffold interaction energies are associated with client partitioning is plausible but not quantitatively supported in the abstract.
+- The claim that client-scaffold interactions compete with scaffold self-interactions is presented without quantitative evidence.
+- The claim that RNA modulates client partitioning is stated without specifying the mechanism or conditions.
+- The overall predictive power of the sequence-based predictors is not assessable without performance metrics.

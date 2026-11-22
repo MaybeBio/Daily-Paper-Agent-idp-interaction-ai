@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or numerical data were available for evaluation
+- **Shared manuscript claim summary** The authors use coarse-grained molecular dynamics simulations to propose that full-length Tau diffuses along microtubules via a partially coordinated, asynchronous mechanism in which proline-rich regions act as persistent anchors, MT-binding repeats contribute most translational displacement, electrostatic perturbations act locally, and C-terminal tail charge and flexibility are essential. They further propose that Tau segments transiently wrap around individual CTTs to reconcile persistent association with efficient one-dimensional exploration.
+- **Visible evidence base** Abstract text only; no simulation details, system setup, force field parameters, statistical analyses, or figures were provided
+- **Missing materials affecting confidence** Full manuscript, methods section, simulation parameters, validation data, statistical error estimates, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and mechanistically interesting model for Tau diffusion along microtubules, with a clear division of labor among Tau subdomains and a proposed role for CTT flexibility. However, the evidence base available for review is limited to the abstract, which precludes verification of the simulation methodology, the robustness of the conclusions, and the quantitative support for the proposed mechanism. The claims are internally coherent but cannot be assessed for technical soundness or statistical reliability from the supplied material.
+- **Who would be interested in the results, and why** Researchers in biophysics, molecular neuroscience, and computational biology studying intrinsically disordered proteins, microtubule-associated proteins, and one-dimensional diffusion mechanisms. The work may also interest those investigating Tau pathology and the molecular basis of axonal transport, as the diffusion mechanism could relate to Tau's physiological and pathological functions.
+- **Major strengths** The abstract proposes a mechanistic model with subdomain resolution, which goes beyond prior descriptions of Tau diffusion as a bulk phenomenon. The distinction between anchoring and displacement contributions is conceptually useful. The inclusion of CTT charge and flexibility as separate factors, and the proposal of transient wrapping, adds molecular specificity. The framing of multivalent disordered proteins reconciling association and exploration is broadly relevant.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "Tau diffusion emerges from the heterogeneous translational behaviors of multiple weakly coupled MT-interacting subdomains" and that "the MT-binding repeats contribute most of the net translational displacement" is presented as a simulation result.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract provides no information on the coarse-grained model resolution, the mapping of Tau domains to beads, the treatment of electrostatics, the simulation length, the number of replicates, or the statistical methods used to distinguish "persistent anchors" from "net translational displacement" contributions. Without these details, the assignment of distinct dynamic roles to subdomains cannot be evaluated for robustness or convergence.
+  - **Why it matters** The central mechanistic claim depends on a quantitative decomposition of subdomain motion. If the simulation timescales are insufficient or the coarse-graining scheme biases subdomain flexibility, the proposed division of labor could be an artifact. The claim is foundational to the entire paper.
+  - **Resolution test** Provide simulation parameters, convergence checks, and a clear definition of how "net translational displacement" per subdomain was computed, including error bars and replicate variability. Show that the qualitative roles of PRRs and MT-binding repeats are stable across parameter choices.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "neutralizing the beta-tubulin tails had the strongest effect on Tau binding and mobility, and stiffening the tails weakened PRR anchoring" is presented as a perturbation result.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract does not specify how perturbations were implemented, what "strongest effect" means quantitatively, or whether the effects were compared across conditions with appropriate controls. The relative ranking of perturbation effects and the specificity of the PRR anchoring response cannot be assessed without data.
+  - **Why it matters** The local regulation mechanism and the essential role of CTT flexibility are key conclusions. If the perturbation protocol introduces unintended changes (for example, altered overall charge or steric effects), the attribution of effects to specific factors would be invalid.
+  - **Resolution test** Provide a table or figure showing binding affinity and diffusion coefficients under each perturbation, with statistical comparisons. Describe the perturbation protocol in detail and confirm that only the intended property was modified.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "Tau segments transiently wrap around individual CTTs, allowing them to remain attached while rearranging" is presented as a mechanistic observation.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract does not define "transiently wrap" in structural or temporal terms, nor does it provide evidence that wrapping is a distinct state rather than a generic contact. The functional link between wrapping and the ability to "remain attached while rearranging" is asserted without quantitative support.
+  - **Why it matters** This wrapping mechanism is a novel proposal that could explain how Tau maintains association during diffusion. If the wrapping events are rare or short-lived relative to the simulation timescale, the claim may be overinterpreted.
+  - **Resolution test** Provide a definition of wrapping based on geometric criteria, a distribution of wrapping lifetimes, and a demonstration that wrapping correlates with reduced detachment probability or altered diffusion behavior.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract terminology
+  - **Evidence pointer** Abstract text
+  - **Issue** The phrase "partially coordinated yet asynchronous diffusion mechanism" is somewhat vague and could be interpreted in multiple ways.
+  - **Required correction** Define "partially coordinated" and "asynchronous" in operational terms, for example, by referring to correlation times or coordination metrics between subdomain motions.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Contextual framing
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract does not state how the proposed mechanism differs from or advances prior models of Tau diffusion, beyond noting that the mechanism was "unresolved."
+  - **Required correction** Add one sentence contrasting the proposed mechanism with earlier descriptions, for example, whether prior work assumed a single diffusing unit or uniform electrostatic interactions.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Perturbation scope
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract mentions neutralizing beta-tubulin tails and stiffening tails but does not state whether alpha-tubulin tails were also tested or why beta-tubulin was prioritized.
+  - **Required correction** Clarify the rationale for targeting beta-tubulin tails and state whether alpha-tubulin tail perturbations were performed or are planned.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract alone does not provide sufficient methodological detail to establish the simulation-based claims. Specifically, the subdomain decomposition, perturbation protocol, and wrapping observation all require supporting data and methods.
+- **Assessment against Nature-style criteria** Originality: the proposed subdomain-level mechanism with distinct anchoring and displacement roles is conceptually novel. Scientific importance: potentially high for understanding Tau function and disordered protein diffusion, but the significance depends on the robustness of the simulation results. Interdisciplinary readership: the topic bridges biophysics, cell biology, and computational chemistry, and the abstract is written accessibly. Technical soundness: not assessable from the abstract; the lack of methodological detail is a major limitation. Readability for nonspecialists: the abstract is clear and well structured, though some terms could be defined more precisely.
+- **Recommendation posture** Currently not established from the provided evidence. The mechanistic claims are interesting and plausible, but the abstract alone does not permit verification of the simulation methodology or the quantitative support for the conclusions. A full review of the manuscript with methods and figures would be required to determine whether the case is made.
+
+## Risk / unsupported claims
+- The claim that PRRs act as "persistent anchors" while MT-binding repeats contribute "most of the net translational displacement" is unsupported without quantitative subdomain motion data.
+- The claim that "electrostatic perturbations primarily altered the dynamics of the directly perturbed domain" is unsupported without perturbation-specific results.
+- The claim that "neutralizing the beta-tubulin tails had the strongest effect" is unsupported without comparative data across perturbations.
+- The claim that "Tau segments transiently wrap around individual CTTs" is unsupported without structural or temporal definitions and evidence.
+- The general statement that the findings "illustrate how multivalent intrinsically disordered proteins can reconcile persistent substrate association with efficient one-dimensional exploration" is a reasonable interpretation but is not independently verifiable from the abstract.
