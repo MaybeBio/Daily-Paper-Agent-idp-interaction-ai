@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43088409",
+  "title": "Recombinant Expression of Difficult-to-Express Parasite Proteins: Strategies for Functional and Structural Characterization and Translational Applications.",
+  "authors": "Awote, Olasunkanmi Kayode; Onilude, Hammed Ayantola; George, Mary; Kappo, Abidemi Paul",
+  "journal": "Current issues in molecular biology",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 6,
+  "one_liner_zh": "该综述讨论难表达寄生虫蛋白（含无序/低复杂度区域）的重组表达策略，并提及分子对接与MD模拟用于假设生成，虽涉及IDR和计算工具，但非聚焦PPI机制建模，故评6分。",
+  "abstract": "Recombinant proteins are used to characterize parasite enzymes, membrane proteins, antigens, and protein complexes, but some targets are difficult to recover in a soluble and functional form. Expression can be affected by codon usage, intrinsically disordered or low-complexity regions, transmembrane segments, disulfide-bond formation, post-translational processing, and multidomain organization. This review compares bacterial, yeast, insect-cell, mammalian-cell, Leishmania tarentolae, and cell-free expression systems and examines construct design, codon optimization and harmonization, fusion partners, chaperones, expression regulation, and computational tools. It distinguishes results reported for parasite proteins from recommendations based on general recombinant-protein studies. Experimentally determined Plasmodium falciparum structures illustrate the use of X-ray crystallography, solution NMR, and cryo-electron microscopy; the ribosome example is identified as a parasite-derived complex rather than a recombinant product. Molecular docking, molecular dynamics simulations, and binding-energy calculations are discussed as tools for developing and prioritizing hypotheses, not as substitutes for experimental testing. The review links target features to initial construct and host choices and identifies the protein-quality checks needed before structural or functional conclusions are drawn.",
+  "abstract_zh": "重组蛋白被用于表征寄生虫酶、膜蛋白、抗原和蛋白质复合物，但某些靶标难以以可溶且功能性的形式回收。表达可能受到密码子使用、内在无序或低复杂度区域、跨膜片段、二硫键形成、翻译后加工以及多结构域组织的影响。本综述比较了细菌、酵母、昆虫细胞、哺乳动物细胞、利什曼原虫（Leishmania tarentolae）和无细胞表达系统，并考察了构建体设计、密码子优化与协调、融合伙伴、分子伴侣、表达调控及计算工具。它区分了针对寄生虫蛋白所报道的结果与基于一般重组蛋白研究的建议。实验确定的恶性疟原虫（Plasmodium falciparum）结构展示了X射线晶体学、溶液核磁共振和冷冻电子显微镜的应用；核糖体实例被识别为源自寄生虫的复合物，而非重组产物。分子对接、分子动力学模拟和结合能计算被讨论为开发和优先化假设的工具，而非替代实验测试。本综述将靶标特征与初始构建体和宿主选择联系起来，并确定了在得出结构或功能结论前所需的蛋白质质量检查。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43088409/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43088409/",
+  "paper_page_path": "papers/pubmed/43088409/index.html"
+}

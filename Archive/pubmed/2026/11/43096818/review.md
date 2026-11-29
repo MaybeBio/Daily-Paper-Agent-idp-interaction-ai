@@ -1,0 +1,84 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that phosphorylation in tau's proline rich region (PRR), modeled by a "hyperphosphorylated" phosphomimic, diminishes long-range intramolecular electrostatic interactions between the N-terminal domain (NTD) and the PRR/microtubule binding region (MTBR), as measured by single-molecule Förster resonance energy transfer (smFRET) and supported by coarse-grained molecular dynamics simulations. They propose that PRR phosphorylation may regulate tau function by reshaping electrostatically driven NTD interactions.
+- **Visible evidence base** Abstract text only; no experimental details, numerical data, or methodological specifics provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental protocols, simulation parameters, statistical analyses, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting hypothesis linking PRR phosphorylation to conformational regulation of tau via electrostatic interactions. However, the evidence base is limited to a summary, and several key claims cannot be evaluated without access to the underlying data. The central conclusion that phosphorylation "diminishes" long-range interactions is plausible but not verifiable from the abstract alone. The study's relevance to tau biology is clear, but the mechanistic novelty and technical rigor require full-text assessment.
+- **Who would be interested in the results, and why** Researchers in the fields of intrinsically disordered proteins, tau biology, neurodegeneration, and single-molecule biophysics. The work may also interest those studying post-translational modification effects on protein conformation and those developing therapeutic strategies targeting tau aggregation.
+- **Major strengths** The study addresses a biologically important question regarding the functional role of PRR phosphorylation in tau. The combination of smFRET and coarse-grained simulations provides a complementary approach to probe conformational dynamics. The focus on long-range intramolecular interactions is a relevant and underexplored aspect of tau regulation.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that "phosphomimics in the PRR diminish long-range intramolecular electrostatic interactions between the NTD and PRR/MTBR" is central to the study.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract does not provide quantitative data (e.g., FRET efficiencies, changes in donor lifetime, or simulation-derived distances) to support the magnitude or statistical significance of the reported diminishment. Without these data, the strength of the effect and its reproducibility cannot be assessed.  
+  - **Why it matters** The core conclusion depends on demonstrating a clear, measurable change in interactions upon phosphorylation. If the effect is small or variable, the biological relevance may be overstated.  
+  - **Resolution test** Provide FRET efficiency values with error bars and statistical tests comparing unmodified and phosphomimic tau, and show simulation-derived conformational distributions with uncertainty estimates.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that "donor lifetime analysis of smFRET bursts reveals fast (ns to μs) dynamics between the NTD and PRR/MTBR that are screened with increasing salt" implies a specific dynamic timescale and salt dependence.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract does not specify how the dynamics were quantified, what salt concentrations were used, or how the screening effect was measured. The timescale range (ns to μs) is broad, and it is unclear whether this reflects a single process or multiple conformational transitions.  
+  - **Why it matters** The interpretation of salt-dependent screening as evidence for electrostatic interactions requires clear demonstration that the observed dynamics are indeed electrostatic in origin and not due to other factors (e.g., probe photophysics or aggregation).  
+  - **Resolution test** Provide representative donor lifetime decay curves, fitted models, and a quantitative analysis of salt-dependent changes with appropriate controls.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Originality  
+  - **Claim pointer** The claim that "PRR phosphorylation may contribute to regulation of tau function by reshaping electrostatically driven interactions with the NTD" is presented as a novel finding.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract does not discuss prior work on tau intramolecular interactions or phosphorylation effects, so the novelty of this specific mechanism is unclear. Similar electrostatic regulation has been proposed for other disordered proteins.  
+  - **Why it matters** For a Nature-style audience, the advance must be clearly distinguished from existing literature. Without context, the claim of novelty cannot be evaluated.  
+  - **Resolution test** In the full manuscript, explicitly compare findings with prior studies on tau NTD-PRR interactions and phosphorylation effects, and highlight what is newly revealed.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Scientific importance  
+  - **Claim pointer** The abstract suggests that phosphorylation in the PRR "has an important role in regulating tau's functional interactions with tubulin and microtubules," but the study only measures intramolecular interactions.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The link between the observed intramolecular changes and functional outcomes (e.g., microtubule binding) is not demonstrated. The abstract implies a functional consequence without direct evidence.  
+  - **Why it matters** The broader significance of the work depends on connecting conformational changes to tau's biological function. Without functional assays, the relevance to disease or normal physiology remains speculative.  
+  - **Resolution test** Include functional data (e.g., microtubule binding or polymerization assays) or clearly state that such connections are beyond the current scope and require future work.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Readability for nonspecialists  
+  - **Affected element** Abstract text  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The term "hyperphosphorylated" is used in quotes, but the abstract does not clarify whether this refers to a specific number of phosphomimic mutations or a defined phosphorylation state.  
+  - **Required correction** Define the phosphomimic construct (e.g., number and positions of mutations) in the abstract or refer to a methods section.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Technical soundness  
+  - **Affected element** Simulation methodology  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract states "coarse-grained molecular dynamics simulations" but does not specify the model resolution or force field, which affects the interpretability of the results.  
+  - **Required correction** Briefly mention the simulation model and any validation against experimental data in the abstract or full text.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Interdisciplinary readership  
+  - **Affected element** Abstract text  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract assumes familiarity with smFRET and tau domain nomenclature, which may limit accessibility to a broader readership.  
+  - **Required correction** Provide brief definitions or context for NTD, PRR, MTBR, and smFRET in the abstract.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central claims of diminished interactions and salt-dependent dynamics cannot be verified without quantitative data. R1-M3 and R1-M4 are non-blocking but require clarification to establish novelty and functional relevance.
+- **Assessment against Nature-style criteria**  
+  - **Originality** The idea that PRR phosphorylation modulates NTD interactions via electrostatics is plausible but not clearly distinguished from prior work in the abstract.  
+  - **Scientific importance** The topic is relevant to tau biology and neurodegeneration, but the functional implications are not directly demonstrated.  
+  - **Interdisciplinary readership** The work bridges biophysics and neurobiology, but the abstract may be too technical for nonspecialists without additional context.  
+  - **Technical soundness** The combination of smFRET and simulations is appropriate, but the abstract lacks the quantitative detail needed to assess rigor.  
+  - **Readability for nonspecialists** The abstract is concise but uses domain-specific terms without explanation, limiting accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a promising hypothesis, but the lack of quantitative data and methodological detail prevents a full evaluation. If the full manuscript addresses the blocking concerns, the work could be considered supportive.
+
+## Risk / unsupported claims
+- The claim that phosphorylation "diminishes" long-range interactions is unsupported without quantitative FRET or simulation data.
+- The claim of "fast (ns to μs) dynamics" is unsupported without specific lifetime analysis details.
+- The functional relevance to tau's role in microtubule regulation is not supported by direct evidence in the abstract.
+- The novelty of the proposed mechanism cannot be assessed without comparison to existing literature.

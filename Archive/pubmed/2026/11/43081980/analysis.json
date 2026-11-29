@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43081980",
+  "title": "Two-Dimensional IR Spectroscopy: Mapping Structure and Dynamics in Complex Molecular Environments.",
+  "authors": "Mondal, Saptarsi; Jeon, Jonggu; Cho, Minhaeng; Baiz, Carlos",
+  "journal": "Chemical reviews",
+  "published_date": "2026-11-25",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 5,
+  "one_liner_zh": "综述二维红外光谱结合分子模拟解析复杂分子环境（含相分离凝聚体）的微观结构与动力学，虽涉及无序相关凝聚体环境，但非聚焦PPI机制建模，方法以光谱为主、AI/物理模拟为辅。",
+  "abstract": "Complex, dynamically heterogeneous environments such as lipid membranes, electrocatalytic interfaces, soft polymer matrices, crowded biological media, and phase-separated assemblies are characterized by spatially distinct microenvironments, multiscale structural dynamics, and short-range interactions. Microscopic interactions are poorly captured by bulk descriptors. In this article, we review how ultrafast two-dimensional infrared (2D IR) spectroscopy and related vibrational methods provide direct access to these complex molecular landscapes by resolving inhomogeneous ensembles, picosecond environmental fluctuations, and exchange between local states. When combined with vibrational probes and modern molecular simulation, these spectroscopic observables reveal how local interactions, such as electrostatics, hydrogen bonding (H-bonding), and ion pairing and aggregation generate microscopic heterogeneity and govern multiscale dynamics. We organize discussions around representative classes of complex environments, including hydration and electrostatics in lipid membranes, molecular environments and dynamics in biomolecular condensates, confinement and crowding in self-assembled and interfacial systems, including electrochemical interfaces, polymers/gels and soft matter, electrolytes and ion-specific effects, and aqueous cosolvent mixtures relevant to solvation and cryopreservation. Looking ahead, ongoing advancements in vibrational probe design, multidimensional spectroscopy, and molecular simulation are expected to enable more quantitative and predictive analyses of heterogeneous molecular environments across chemistry, materials science, and biology.",
+  "abstract_zh": "复杂的、动态异质的环境，如脂质膜、电催化界面、软聚合物基质、拥挤的生物介质和相分离组装体，其特征在于空间上不同的微环境、多尺度结构动力学和短程相互作用。微观相互作用难以通过体相描述符充分捕捉。本文综述了超快二维红外（2D IR）光谱及相关振动方法如何通过解析非均匀系综、皮秒环境波动及局部状态间的交换，直接揭示这些复杂分子景观。结合振动探针和现代分子模拟，这些光谱观测结果揭示了局部相互作用，如静电作用、氢键（H-bonding）及离子配对和聚集，如何产生微观异质性并调控多尺度动力学。我们围绕代表性复杂环境类别组织讨论，包括脂质膜中的水合与静电作用、生物分子凝聚体中的分子环境与动力学、自组装及界面系统（包括电化学界面）中的限域与拥挤效应、聚合物/凝胶及软物质、电解质与离子特异性效应，以及与溶剂化和低温保存相关的水性共溶剂混合物。展望未来，振动探针设计、多维光谱学和分子模拟的持续进展，预计将推动对化学、材料科学和生物学中异质分子环境进行更定量和预测性的分析。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43081980/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43081980/",
+  "paper_page_path": "papers/pubmed/43081980/index.html"
+}

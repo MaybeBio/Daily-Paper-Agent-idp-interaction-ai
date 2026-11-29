@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43067452",
+  "title": "Oligomerization of DNAJB6b involves the substrate binding domains while largely preserving J-domain autoinhibition.",
+  "authors": "Adupa, Vasista; Onck, Patrick R",
+  "journal": "Cell stress & chaperones",
+  "published_date": "2026-11-22",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 7,
+  "one_liner_zh": "该文用全原子MD模拟研究分子伴侣DNAJB6b的寡聚化机制，涉及底物结合域与J-domain自抑制，虽对象为伴侣蛋白而非IDP互作，但聚焦寡聚组装机制且方法为物理模拟，对IDR介导的PPI机制建模有可迁移启发。",
+  "abstract": "DNAJB6b is a molecular chaperone in the heat shock protein network, known to play a crucial role in preventing the aggregation of several disease-associated intrinsically disordered proteins. A common feature of many chaperones, including DNAJB6b, is their ability to form oligomeric assemblies. In this study, we performed all-atom molecular dynamics simulations of DNAJB6b to investigate its oligomerization and its potential link to chaperone activity. We found that DNAJB6b progressively forms oligomeric assemblies involving the S/T and G/F domains, while the autoinhibitory conformation of the J-domain remains intact. Notably, the same S/T domain responsible for oligomer formation also mediates substrate binding, suggesting a mechanistic link between DNAJB6b oligomerization and chaperone function. Furthermore, the simulated trimer conformations exhibit hydrodynamic radii comparable to the experimental ensemble-average value measured near the critical micelle concentration.",
+  "abstract_zh": "DNAJB6b是热休克蛋白网络中的一种分子伴侣，已知在阻止多种疾病相关的固有无序蛋白聚集方面发挥关键作用。许多分子伴侣（包括DNAJB6b）的一个共同特征是它们能够形成寡聚组装体。在本研究中，我们对DNAJB6b进行了全原子分子动力学 (molecular dynamics) 模拟，以探究其寡聚化及其与分子伴侣活性的潜在关联。我们发现，DNAJB6b逐步形成涉及S/T和G/F结构域的寡聚组装体，而J结构域的自抑制构象保持完整。值得注意的是，负责寡聚体形成的同一S/T结构域也介导底物结合，这提示DNAJB6b寡聚化与分子伴侣功能之间存在机制上的联系。此外，模拟的三聚体构象表现出与实验测得的接近临界胶束浓度时的系综平均值相当的水动力学半径。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43067452/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43067452/",
+  "paper_page_path": "papers/pubmed/43067452/index.html"
+}

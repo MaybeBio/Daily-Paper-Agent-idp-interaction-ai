@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43095905",
+  "title": "Single-molecule quantitative analysis of mechanical stability and unfolding kinetics of intermolecular G-quadruplexes.",
+  "authors": "Liu, Zhaoxiang; Xie, Congbao; Tian, Fujia; Wang, Dong; Ai, Wanjiang; Fang, Junkang; Wei, Dengguo; Zhang, Xinghua",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 4,
+  "one_liner_zh": "该文开发单分子平台研究分子间G-四链体的机械稳定性与解折叠动力学，涉及相分离背景，但对象为核酸而非无序蛋白，且无PPI或AI/物理模拟方法，仅含简单模拟，与本课题关联较弱。",
+  "abstract": "Intermolecular G-quadruplexes (Inter-G4s) are implicated in long-range nucleic acid interactions, transcriptional regulation, and phase separation, yet how RNA/DNA strand composition shapes their mechanical stability and folding behavior remains poorly understood. Heterotypic RNA-DNA (R-D) Inter-G4s are particularly difficult to resolve because ensemble measurements cannot readily distinguish them from coexisting RNA-RNA (R-R) and DNA-DNA (D-D) assemblies. We developed Inter-GDP, a single-molecule platform that tethers two G-rich strands within one DNA construct, enabling repeated Inter-G4 folding and unfolding measurements. We established the platform using CSB II and two additional G4-forming sequences derived from structurally resolved bimolecular DNA G4s. Across three sequence contexts, the mean unfolding force followed the same ordering, R-R > D-D > R-D. BG4 responses were sequence- and construct-dependent, with reduced mean unfolding forces observed for Inter-G4 constructs associated with parallel bulk CD signatures. Simulations of a D-D Inter-G4 model suggested local conformational remodeling and lower G-quartet-core hydrogen-bond counts in BG4-containing trajectories. Together, our work establishes Inter-GDP as a single-molecule method for quantitative analysis of Inter-G4 mechanical stability and protein-associated effects.",
+  "abstract_zh": "分子间G-四链体（Inter-G4s）与长程核酸相互作用、转录调控及相分离（phase separation）相关，然而RNA/DNA链组成如何影响其机械稳定性及折叠行为仍知之甚少。异型RNA-DNA（R-D）Inter-G4s尤其难以解析，因为集合测量无法轻易将其与共存的RNA-RNA（R-R）和DNA-DNA（D-D）组装体区分开来。我们开发了Inter-GDP，一种单分子平台，通过将两条富含G的链锚定在单一DNA构建体中，实现重复的Inter-G4折叠与解折叠测量。我们利用CSB II及另外两个源自结构解析的双分子DNA G4序列建立了该平台。在三种序列背景下，平均解折叠力遵循相同顺序：R-R > D-D > R-D。BG4响应具有序列和构建体依赖性，与平行型整体CD特征相关的Inter-G4构建体观察到平均解折叠力降低。D-D Inter-G4模型的模拟提示，在含BG4的轨迹中存在局部构象重塑及较低的G-四链体核心氢键计数。综合而言，我们的工作确立了Inter-GDP作为一种单分子方法，用于定量分析Inter-G4机械稳定性及蛋白质相关效应。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43095905/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43095905/",
+  "paper_page_path": "papers/pubmed/43095905/index.html"
+}

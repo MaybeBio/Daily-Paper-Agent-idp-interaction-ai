@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors present a perspective on the limitations of deep-learning-based biomolecular structure prediction tools, with a focus on AlphaFold. They report that explicit addition of potassium cations to predictions of intrinsically disordered regions (IDRs) or G-quadruplexes can substantially shift AlphaFold3's predicted conformations compared to "dry" predictions. They propose modeling sequences both with and without explicit potassium cations as a practical approach to sample alternative conformations and expose overfolded disordered regions. They also discuss confidence metric reporting and challenges in RNA structure prediction.
+- **Visible evidence base** Abstract text only; no methodological details, quantitative results, or illustrative examples are provided
+- **Missing materials affecting confidence** Full manuscript, figures, tables, methods, supplementary data, and any quantitative benchmarks or case studies
+
+## Reviewer
+- **Overall assessment** This perspective addresses a timely and relevant topic in computational structural biology. The central observation regarding the influence of explicit ions on AlphaFold3 predictions for IDRs and G-quadruplexes is potentially interesting, but the abstract provides insufficient detail to evaluate the robustness, generality, or practical utility of this finding. The broader discussion of limitations in current prediction tools is reasonable but largely reiterates known issues. The manuscript may appeal to a specialized audience, but the evidence base as presented is too thin to assess technical soundness or the strength of the proposed recommendation.
+- **Who would be interested in the results, and why** Computational structural biologists, developers and users of deep-learning-based structure prediction tools, and experimentalists who rely on predicted models for IDRs, RNA, or nucleic acid complexes. The proposed ion-addition strategy could interest researchers studying conformational sampling of disordered regions or G-quadruplexes.
+- **Major strengths** The topic is highly relevant given the widespread adoption of AlphaFold and similar tools. The proposal to include explicit ions as a simple conformational sampling strategy is novel and potentially actionable. The emphasis on reporting confidence metrics is a practical and important reminder for the community.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that explicit addition of a few potassium cations to predictions of IDRs or G-quadruplexes can substantially shift AlphaFold3's predicted conformation compared to "dry" predictions.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states this observation without providing any quantitative data, number of test cases, or comparative metrics. It is unclear how many systems were tested, how large the conformational shifts were, whether the shifts were consistently beneficial, or how they were evaluated.
+  - **Why it matters** This is the central novel claim of the perspective. Without quantitative support or a clear description of the evaluation criteria, the claim cannot be assessed for reliability or generalizability. The recommendation to model sequences with and without ions depends entirely on this observation being robust.
+  - **Resolution test** Provide quantitative results in the full manuscript, including the number of systems tested, the magnitude of conformational shifts (e.g., RMSD or other metrics), and a comparison of predicted versus experimental structures where available. If the claim is anecdotal, it should be clearly framed as such.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological clarity
+  - **Claim pointer** The authors propose modeling sequences both "dry" and in the presence of explicit potassium cations as a simple, practical way to sample alternative conformations and expose disordered regions that current predictors tend to overfold.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe how explicit ions were added in the prediction workflow, whether this is a post-processing step or an input modification, how ion placement was determined, or whether the approach is compatible with AlphaFold3's input format. The practical implementation details are essential for reproducibility.
+  - **Why it matters** A "simple, practical" recommendation must be implementable by other researchers. Without methodological details, the proposal cannot be tested or adopted by the community.
+  - **Resolution test** Include a clear description of the ion addition protocol in the methods, including software, ion placement strategy, and any parameters used. Provide a step-by-step guide or pseudocode if applicable.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scope and framing
+  - **Claim pointer** The authors state that current tools have "persistent challenges" including difficulties in assessing model confidence, limitations in predicting transmembrane domains, nucleic acids, conformational diversity, and interactions with ions or ligands, and the tendency to misfold IDRs.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** These limitations are listed without specific examples or references to prior work. While they are generally known in the field, the abstract does not indicate how the perspective will critically evaluate them or what new insights are provided beyond existing reviews.
+  - **Why it matters** A perspective should offer a distinct viewpoint or synthesis. If the discussion merely restates known limitations, the added value is limited. The illustrative examples mentioned in the abstract are not described, so their contribution cannot be assessed.
+  - **Resolution test** In the full manuscript, ensure each limitation is accompanied by specific examples, data, or a critical analysis that goes beyond prior reviews. Clarify what new perspective or synthesis is offered.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "dry" predictions is used without definition. It is likely understood as predictions without explicit solvent or ions, but this should be stated explicitly.
+  - **Required correction** Define "dry" predictions on first use, e.g., "predictions performed without explicit solvent or ion molecules."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** RNA discussion
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions RNA structure prediction challenges but does not indicate whether the ion-addition strategy applies to RNA or only to proteins and G-quadruplexes.
+  - **Required correction** Clarify the scope of the proposed approach with respect to RNA systems.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reporting
+  - **Affected element** Confidence metrics
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The recommendation to report confidence metrics is sound but is presented without specifics on which metrics should be reported or how they should be interpreted.
+  - **Required correction** Specify which confidence metrics (e.g., pLDDT, PAE) are recommended and provide guidance on their interpretation in the full manuscript.
+- **Technical failings that need to be addressed before the case is established** The central claim regarding ion-induced conformational shifts is not quantitatively supported in the abstract. The methodological details for the proposed ion-addition approach are absent. The scope and novelty of the critical evaluation of known limitations are unclear.
+- **Assessment against Nature-style criteria** Originality: The ion-addition idea is a novel contribution, though its novelty cannot be fully assessed without details. Scientific importance: The topic is important for the structural biology community, but the abstract does not demonstrate a significant advance beyond existing knowledge. Interdisciplinary readership: The work is likely to appeal primarily to computational biologists and structural biologists, with limited broader interdisciplinary reach. Technical soundness: Cannot be assessed from the abstract alone; the lack of quantitative evidence is a major concern. Readability for nonspecialists: The abstract is generally clear but uses field-specific terms without definition, which may hinder nonspecialist understanding.
+- **Recommendation posture** Currently not established from the provided evidence. The central claim and proposed methodology require substantial additional detail and quantitative support. A revised manuscript with full methods and results could change this assessment.
+
+## Risk / unsupported claims
+- The claim that explicit potassium cations substantially shift AlphaFold3 predictions is unsupported by quantitative data in the abstract.
+- The recommendation to model sequences with and without ions as a practical strategy is unsupported without methodological details.
+- The assertion that current tools have a "tendency to misfold" IDRs is presented as fact without specific examples or references in the abstract.
+- The statement that RNA structure prediction is limited by "data scarcity and structural complexity" is a general claim that is not substantiated with specific evidence in the abstract.

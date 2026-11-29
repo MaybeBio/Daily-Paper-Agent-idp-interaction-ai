@@ -1,0 +1,92 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, introduction, methodology, results and discussion, conclusions) without figures, tables, or supplementary material
+- **Assessment boundary** Scientific soundness, methodological rigor, internal consistency, and support of claims by the described evidence; no assessment of figures, tables, or supplementary data that were not provided
+- **Shared manuscript claim summary** The authors combine atomistic and coarse-grained molecular dynamics simulations with a decomposition-based trajectory analysis to propose a structural pathway for Histatin 1 self-association, identifying aromatic residues as prominent contributors and describing progressive assembly into dynamic peptide-rich clusters without directly demonstrating liquid-liquid phase separation
+- **Visible evidence base** Text descriptions of simulation protocols, analysis methods, and qualitative results; references to figures and supplementary material that were not provided
+- **Missing materials affecting confidence** All figures, tables, and supplementary material; quantitative data supporting stated results; simulation trajectory details; convergence analyses referenced as Figures S1-S11
+
+## Reviewer
+- **Overall assessment** The manuscript presents a multiscale simulation study of Histatin 1 self-association, combining atomistic and coarse-grained approaches with a decomposition-based analysis protocol. The topic is of interest to the biomolecular assembly and intrinsically disordered protein communities. However, the manuscript as provided cannot be fully evaluated because all figures, tables, and supplementary materials are missing. The text describes results qualitatively without quantitative support, and several methodological choices require justification that may be present in the missing materials. The central claims about aromatic-driven association and progressive assembly are plausible but currently rest on evidence that is not visible in the provided text. The phosphomimetic substitution comparison is a useful control but is explicitly limited by the authors' own caveats. The manuscript is clearly written and appropriately cautious about not overclaiming LLPS, which is commendable. The main issues are the inability to verify quantitative claims, the lack of force field validation for this specific system, and the limited novelty of the findings relative to existing literature on IDP self-association.
+- **Who would be interested in the results, and why** Researchers studying intrinsically disordered proteins, biomolecular condensation, liquid-liquid phase separation, and antimicrobial peptide behavior would find this work relevant. The methodological demonstration of combining atomistic and coarse-grained simulations with decomposition-based analysis may interest computational biophysicists developing analysis protocols for multiscale simulation data. The specific focus on Histatin 1 connects to the saliva peptide and oral health communities, though the functional implications are not developed in this manuscript.
+- **Major strengths** The multiscale approach combining atomistic and coarse-grained simulations is appropriate for studying self-association across different length and time scales. The authors are appropriately cautious in their claims, explicitly stating that LLPS is not demonstrated and that the pathway is structural rather than kinetic. The phosphomimetic substitution control is a thoughtful addition to probe the role of the phosphorylated residue. The decomposition-based analysis protocol represents a methodological contribution that extends the authors' previous work.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that atomistic simulations reveal dimers that remain associated over the simulated time scales and transient higher-order oligomers, and that aromatic residues are prominent contributors to peptide association
+  - **Evidence pointer** Results and Discussion, "Atomistic Characterization of Histatin 1 Self-Association" section; figures referenced but not provided
+  - **Concern** The central quantitative claims of the atomistic simulations cannot be verified from the provided text. The manuscript states that dimers formed and remained associated, and that aromatic interactions dominate, but no quantitative data are presented in the text. The figures that would support these claims are not provided. The distance cutoff of 0.225 nm for defining associated chains is stated, but the sensitivity of the results to this choice is only partially addressed through a referenced figure. The population distribution of A_N values is described qualitatively without numerical values.
+  - **Why it matters** The identification of stable dimers and the prominence of aromatic interactions are foundational claims for the entire manuscript. If these cannot be verified with quantitative data, the subsequent coarse-grained analysis and the proposed structural pathway lack a solid basis. The choice of distance cutoff directly determines the classification of associated states, and without seeing the sensitivity analysis, the robustness of the conclusions is unclear.
+  - **Resolution test** Provide the quantitative population distributions of A_N values, the time evolution of association states, and the contact frequency data with associated uncertainties. Show that the identified dimeric state is stable across multiple replicas and that the contact analysis is robust to reasonable variations in the distance cutoff.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological validation
+  - **Claim pointer** The authors claim that the coarse-grained simulations demonstrate progressive assembly into dynamic peptide clusters and that the system reaches a stable associative state
+  - **Evidence pointer** Results and Discussion, "Coarse-Grained Characterization of Histatin 1 Self-Association" section; figures referenced but not provided
+  - **Concern** The coarse-grained simulations use the MARTINI3IDP force field, which the authors note does not permit secondary-structure transitions. The manuscript does not provide validation that this force field is appropriate for studying Hst1 self-association specifically. The choice of 32 chains at approximately 10 mg/mL is stated to be for computational convenience rather than to mimic experimental conditions, but the relationship between this concentration and the experimentally relevant regime is not discussed. The definition of association based on the sum of R_g values is introduced without justification for why this is appropriate.
+  - **Why it matters** The coarse-grained simulations are essential for extending the findings to larger assemblies and longer time scales. If the force field is not validated for this system, or if the simulation conditions are not connected to experimentally relevant regimes, the biological relevance of the observed assembly behavior is uncertain. The association criterion based on R_g sums may not be physically meaningful for all chain conformations.
+  - **Resolution test** Provide validation of the MARTINI3IDP model for Hst1, such as comparison of single-chain properties with atomistic simulations or experimental data. Justify the choice of 32 chains and the concentration used, and demonstrate that the association criterion based on R_g sums is robust and physically reasonable.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Interpretive caution
+  - **Claim pointer** The authors claim that the extracted structural pathway represents successive stages of Hst1 self-assembly from dispersed monomers to higher-order assemblies
+  - **Evidence pointer** Results and Discussion, "Structural Pathway of Self-Association" section; figure referenced but not provided
+  - **Concern** The structural pathway is described as being traced along the SASA gradient following PCA decomposition. The authors correctly note that this does not determine kinetic rates or a free-energy pathway. However, the selection of a single representative pathway from a complex conformational landscape is inherently subjective, and the manuscript does not describe how the pathway was chosen among possible alternatives or how robust this choice is. The discretization parameter alpha is introduced but its value and the sensitivity of the results to this choice are not stated in the text.
+  - **Why it matters** The structural pathway is a central deliverable of the manuscript. If the pathway is not robust to the analysis parameters or if alternative pathways are equally consistent with the data, the claim of identifying a specific structural pathway is weakened. The lack of information about alpha and the pathway selection procedure prevents assessment of the reliability of this result.
+  - **Resolution test** State the value of alpha used and provide a sensitivity analysis showing that the extracted pathway is robust to reasonable variations in this parameter. Describe the criteria used to select the representative pathway and discuss whether alternative pathways were considered.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Interpretive caution
+  - **Claim pointer** The authors claim that the phosphomimetic substitution simulations show that the final associative state is similar for S2S, S2D, and S2E, but the path to the final state differs
+  - **Evidence pointer** Results and Discussion, "Effects of Phosphomimetic Substitution" section; figure referenced but not provided
+  - **Concern** The phosphomimetic comparison is presented as a test of the effect of introducing a negative charge at position 2. The authors appropriately note that neither Asp nor Glu is chemically identical to phosphorylated Ser. However, the interpretation of the observed differences in intermediate-state populations is not developed. The manuscript does not discuss whether the differences between S2D and S2E are expected given their different side chain lengths and chemical properties, or what these differences imply for the behavior of the actual phosphorylated peptide.
+  - **Why it matters** The phosphomimetic simulations are the only direct test of the role of phosphorylation in the coarse-grained model. Without a more developed interpretation of the results, the relevance of these simulations to understanding pHst1 behavior is limited. The observed differences between S2D and S2E could be due to specific side chain properties rather than the negative charge per se.
+  - **Resolution test** Provide a more detailed analysis of the differences between S2D and S2E, including whether these differences are statistically significant across replicas. Discuss the implications of these results for the behavior of the actual phosphorylated peptide, given the known limitations of phosphomimetic substitutions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Methodology, "Atomistic Histatin 1 Simulations"
+  - **Evidence pointer** Text description of simulation setup
+  - **Issue** The manuscript states that six replicas were simulated with simulation times varying between 0.8 and 2.0 microseconds, but does not explain why the simulation times vary across replicas or how the total sampling was determined.
+  - **Required correction** State the reason for variable simulation lengths and whether any stopping criteria were used.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Results and Discussion, "Intermolecular Interaction Patterns"
+  - **Evidence pointer** Text description of contact analysis
+  - **Issue** The contact analysis is described as using a distance cutoff of 2 Angstroms, which is extremely short for defining molecular contacts. The manuscript does not explain why this value was chosen or how the results depend on this choice.
+  - **Required correction** Justify the choice of 2 Angstroms as a contact distance and provide a sensitivity analysis or reference to supplementary data showing the dependence of the results on this cutoff.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Results and Discussion, "Mechanistic Implications"
+  - **Evidence pointer** Text description of implications
+  - **Issue** The discussion of condensate formation involving AMPs mentions that this usually occurs with a binding partner such as nucleic acids, but the relevance of this observation to the present work is not clearly articulated.
+  - **Required correction** Clarify whether the lack of literature matches for homotypical condensation is presented as a limitation, a point of novelty, or a cautionary note, and explain the implications for interpreting the simulation results.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Methodology, "Coarse-Grained Histatin 1 Simulations"
+  - **Evidence pointer** Text description of simulation setup
+  - **Issue** The manuscript does not state the total simulation length for the coarse-grained simulations or the number of replicas beyond stating five were run for 25 microseconds each.
+  - **Required correction** Confirm the total simulation time per replica and clarify whether all five replicas were analyzed identically.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Results and Discussion, "Sequence Composition and Hydropathy"
+  - **Evidence pointer** Text description of sequence analysis
+  - **Issue** The hydropathy analysis is mentioned as informing the discussion of self-association drivers, but the specific results of this analysis are not described in the text.
+  - **Required correction** Briefly state the key findings of the hydropathy analysis and how they support the interpretation of the simulation results.
+
+## Risk / unsupported claims
+- The claim that dimers remain associated over the simulated time scales is unsupported in the provided text because no quantitative data on dimer lifetimes or stability are presented
+- The claim that aromatic residues are prominent contributors to peptide association is unsupported without the contact frequency data referenced as figures
+- The claim that the coarse-grained simulations demonstrate progressive assembly into dynamic peptide clusters is unsupported without the A_N distribution data and convergence analyses
+- The claim that the extracted structural pathway represents successive stages of self-assembly is unsupported because the pathway selection procedure and the value of the discretization parameter alpha are not described
+- The claim that the phosphomimetic simulations show different paths to the final associative state is unsupported without the referenced figure and statistical analysis
+- The overall claim of a multiscale description of Hst1 self-association cannot be fully assessed because the figures and supplementary materials that contain the primary evidence are not provided

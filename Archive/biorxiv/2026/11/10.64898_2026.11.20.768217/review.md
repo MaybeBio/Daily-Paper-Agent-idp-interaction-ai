@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract and body as provided)
+- **Assessment boundary** Scientific claims, methodology, and evidence as presented in the supplied material
+- **Shared manuscript claim summary** The authors investigate how intrinsically disordered regions (IDRs) flanking the DNA-binding domains (DBDs) of three paralogous yeast transcription factors (Msn2, Msn4, Com2) affect DNA binding. Using high-throughput microfluidic assays, they report that IDRs do not alter core motif specificity but modulate binding affinity via two mechanisms: autoinhibition of the DBD by IDRs, and weak, avid binding of di-arginine motifs within the Msn2 IDR to homopolymeric DNA. They further claim that neural-network models trained on in vivo ChEC-seq data support a role for this weak binding in genomic localization.
+- **Visible evidence base** Abstract and body text describing experimental design, quantitative measurements (>17,000,000 binding energies), and modeling results. No figures, tables, or supplementary materials are provided.
+- **Missing materials affecting confidence** Figures, tables, supplementary data, detailed methods, model architecture and training details, statistical analyses, and raw or processed datasets are not available. This limits verification of quantitative claims and mechanistic interpretations.
+
+## Reviewer
+- **Overall assessment** The manuscript addresses a timely and important question in transcription factor biology, namely the role of intrinsically disordered regions in DNA binding. The proposed dual mechanism, autoinhibition and independent weak DNA binding, is conceptually interesting and potentially impactful. However, the provided material is insufficient to evaluate the rigor of the experimental and computational analyses. Key quantitative claims, such as the number of measurements and the free-energy penalties, are stated without supporting data or statistical detail. The neural-network analysis is described only superficially, and the link between in vitro weak binding and in vivo localization is asserted rather than demonstrated. The case is plausible but not established from the supplied evidence.
+- **Who would be interested in the results, and why** Researchers in transcription regulation, protein-DNA interactions, intrinsically disordered proteins, and quantitative biology would find these results relevant. The work could inform understanding of how IDRs contribute to binding specificity and affinity, and how weak, multivalent interactions shape genomic occupancy. The high-throughput methodology may also interest developers of microfluidic binding assays.
+- **Major strengths** The study addresses a significant gap in understanding IDR contributions to TF-DNA binding. The use of paralogous TFs with similar DBDs but divergent IDRs is a clever design that isolates IDR effects. The scale of measurements (>17 million) suggests a comprehensive approach. The proposal of two distinct mechanisms, autoinhibition and independent weak binding, provides a nuanced framework that goes beyond simple affinity modulation.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that IDRs impose a uniform free-energy penalty via autoinhibition, dependent on the combination of DBD and IDR.
+  - **Evidence pointer** Results section, location not provided
+  - **Concern** The claim of a uniform free-energy penalty is stated without presentation of the underlying binding energy distributions, statistical comparisons, or error estimates. No figures or tables are available to show how this uniformity was assessed across different DNA sequences or constructs.
+  - **Why it matters** The uniformity of the penalty is central to the autoinhibition mechanism. Without quantitative evidence, such as histograms or fitted models showing a constant shift in binding energies, the claim is unsupported.
+  - **Resolution test** Provide figures showing binding energy distributions for DBD-only versus DBD-IDR constructs across multiple DNA libraries, with statistical tests demonstrating a constant shift and no interaction with sequence composition.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that di-arginine pairs within the Msn2 IDR selectively bind low-complexity, homopolymeric DNA with very weak affinities only detectable under avid binding conditions.
+  - **Evidence pointer** Results section, location not provided
+  - **Concern** The evidence for this weak, selective binding is not described in detail. The term "avid binding conditions" is vague, and no data are shown to demonstrate selectivity for homopolymeric sequences over other motifs, nor to quantify the affinity or avidity effects.
+  - **Why it matters** This mechanism is a novel and potentially controversial claim. Without clear experimental evidence, such as binding curves or enrichment analyses showing specificity for homopolymeric DNA, the claim cannot be evaluated.
+  - **Resolution test** Show binding data for Msn2 variants with and without di-arginine pairs across DNA libraries, including dose-response curves or enrichment scores that demonstrate selective, weak binding to homopolymeric sequences under defined avidity conditions.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The authors claim that neural-network models trained on in vivo Msn2 binding data (ChEC-seq) reveal similar preferences for clustered homopolymeric sequences, suggesting weak binding impacts genomic localization via intermolecular avidity.
+  - **Evidence pointer** Results section, location not provided
+  - **Concern** The neural-network analysis is described in a single sentence. No details are given on model architecture, training data, validation, or how preferences were extracted. The link between in vitro weak binding and in vivo localization is speculative and not supported by direct experimental evidence, such as mutagenesis of di-arginine motifs in vivo.
+  - **Why it matters** The claim that weak in vitro binding has functional relevance in vivo is a major extension of the work. Without model details or in vivo validation, this remains an untested hypothesis.
+  - **Resolution test** Provide model details, performance metrics, and feature importance analyses. Include in vivo experiments, such as ChEC-seq with Msn2 variants lacking di-arginine pairs, to test whether genomic localization changes as predicted.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The phrase "avid binding conditions" is used without definition, which may confuse readers unfamiliar with the concept of avidity in protein-DNA interactions.
+  - **Required correction** Define avidity conditions explicitly, such as high protein concentration or multivalent interactions, in the abstract or methods.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Methods
+  - **Evidence pointer** Methods section, location not provided
+  - **Issue** The number of measurements (>17,000,000) is stated, but the composition of DNA libraries and the number of replicates per measurement are not described.
+  - **Required correction** Specify the number of unique DNA sequences, the number of constructs, and the replication scheme in the methods.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Discussion
+  - **Evidence pointer** Discussion section, location not provided
+  - **Issue** The authors state that IDRs do not alter core motif specificities, but this is only shown for the three TFs studied. The generalizability to other TFs is implied but not discussed with appropriate caution.
+  - **Required correction** Add a sentence acknowledging that the findings may be specific to these paralogs and that broader conclusions require testing across diverse TF families.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative data, statistical analyses, and model details prevents verification of the central claims.
+- **Assessment against Nature-style criteria** Originality is high, as the dual mechanism of IDR function is a novel contribution. Scientific importance is substantial, given the broad relevance of TF-DNA binding and IDRs. Interdisciplinary readership is plausible, spanning molecular biology, biophysics, and computational biology. Technical soundness cannot be assessed from the supplied material, as key methods and data are missing. Readability for nonspecialists is adequate in the abstract, but the body lacks sufficient context for non-experts to follow the mechanistic arguments without figures.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is promising, but the manuscript requires substantial additional data and methodological detail to support the claims. I would be supportive if the technical concerns are resolved with full datasets, statistical analyses, and model descriptions.
+
+## Risk / unsupported claims
+- The claim of a uniform free-energy penalty from autoinhibition is unsupported without binding energy distributions and statistical tests.
+- The claim of selective weak binding by di-arginine pairs to homopolymeric DNA is unsupported without direct binding data.
+- The claim that neural-network models reveal similar preferences in vivo is unsupported without model details and validation.
+- The assertion that weak binding impacts genomic localization via intermolecular avidity is speculative and not directly tested.
+- The generalizability of findings beyond the three studied TFs is not established.

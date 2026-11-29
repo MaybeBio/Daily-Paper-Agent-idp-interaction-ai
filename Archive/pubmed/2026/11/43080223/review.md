@@ -1,0 +1,84 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report that pyridostatin (PDS), a ligand that promotes G-quadruplex (G4) DNA folding, accelerates the emergence of anisotropic ordering within biomolecular condensates formed from G4 DNA and a peptide. The anisotropic phase induced by PDS is claimed to be identical in organization to the spontaneously formed phase, and the work is presented as establishing ligand-mediated control of G4 stabilization for temporal regulation of supramolecular ordering.
+- **Visible evidence base** Electrophoretic analysis, molecular dynamics (MD) simulations, X-ray structural analysis, and birefringence imaging, as cited in the abstract; specific data not visible
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental methods, statistical details, MD simulation parameters, X-ray diffraction data, and birefringence time-course data
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually interesting approach to temporally controlling anisotropic ordering in biomolecular condensates via ligand-triggered G4 stabilization. The claim that PDS accelerates formation of the same anisotropic phase that forms spontaneously is potentially significant for the field of programmable soft materials. However, the abstract alone provides insufficient quantitative evidence to evaluate the robustness of the central claims. Key issues include the lack of quantitative comparison between PDS-induced and spontaneous ordering kinetics, the absence of direct evidence for the "same" hexagonal columnar organization beyond a single X-ray analysis, and unclear mechanistic linkage between PDS binding, G4 folding, and macroscopic ordering. The work is likely to interest researchers in biomolecular condensates, DNA nanotechnology, and soft materials, but the case is not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in biomolecular condensates and liquid-liquid phase separation, DNA nanotechnology, supramolecular chemistry, and soft materials science would be interested. The work addresses a recognized challenge in controlling the timing of anisotropic ordering within condensates, which is relevant for designing programmable materials with hierarchical internal structure. The use of a small-molecule ligand as a temporal trigger is a conceptually transferable strategy.
+- **Major strengths** The study combines multiple orthogonal techniques (electrophoresis, MD simulations, X-ray analysis, birefringence imaging) to address the question from different angles. The claim that the PDS-induced phase is identical to the spontaneously formed phase is a strong and testable statement. The focus on temporal control of ordering, rather than just the formation of ordered phases, addresses a gap in the field.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "PDS shifted G4-forming DNA toward a folded conformation even under K(+)-free buffer conditions, consistent with partial stabilization of the folded state upon ligand binding."
+  - **Evidence pointer** Electrophoretic analysis and MD simulations; specific data not provided
+  - **Concern** The abstract states that PDS promotes G4 folding under K(+)-free conditions, but the extent of this shift and its quantitative significance are not reported. The phrase "partial stabilization" is vague and does not indicate the magnitude of the effect. Without quantitative data (e.g., fraction folded, binding affinity, or free energy change), it is unclear whether the observed effect is sufficient to drive the subsequent macroscopic ordering.
+  - **Why it matters** The entire mechanism rests on the premise that PDS binding meaningfully shifts the conformational equilibrium of G4 DNA. If the shift is marginal, the link between ligand binding and anisotropic ordering is weakened. The claim of "partial stabilization" needs to be quantified to assess whether it is biologically or materially relevant.
+  - **Resolution test** Provide quantitative data on the fraction of folded G4 DNA in the presence and absence of PDS under K(+)-free conditions, with appropriate controls and statistical analysis. MD simulations should report free energy differences or population shifts with error estimates.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "The resulting anisotropic ordering initiated at the solution-condensate interface and propagated toward the condensate interior within minutes."
+  - **Evidence pointer** Birefringence imaging; time-course data not provided
+  - **Concern** The claim of interface-initiated propagation is spatially and temporally specific, but the abstract provides no quantitative data on the kinetics or the spatial progression. No information is given on how many condensates were observed, the variability between condensates, the time resolution of the imaging, or the criteria used to define "initiation" and "propagation."
+  - **Why it matters** The temporal and spatial dynamics are central to the claim of "acceleration" and to the proposed mechanism. Without quantitative kinetic data and evidence of reproducibility, the claim that ordering propagates from the interface inward within minutes cannot be evaluated.
+  - **Resolution test** Provide time-lapse birefringence data with quantified onset times, propagation rates, and spatial maps of ordering. Include statistics across multiple condensates and conditions (e.g., with and without PDS, at different concentrations).
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "The PDS-induced anisotropic ordered phase retained the same hexagonal columnar organization as the phase formed spontaneously over several hours in the absence of PDS."
+  - **Evidence pointer** X-ray structural analysis; diffraction data not provided
+  - **Concern** The claim that the PDS-induced and spontaneous phases are identical in organization rests on a single comparison of X-ray data. The abstract does not report the resolution of the diffraction data, the quality of the fit to a hexagonal columnar model, or whether the comparison was quantitative (e.g., lattice parameters, peak positions, and intensities). "Same" is a strong claim that requires rigorous structural comparison.
+  - **Why it matters** If the PDS-induced phase is structurally distinct, the claim of "acceleration of the same phase" collapses. The identity of the phase is essential to the central conclusion that PDS merely accelerates a pre-existing pathway rather than creating a new one.
+  - **Resolution test** Provide indexed X-ray diffraction patterns for both conditions with lattice parameters, peak assignments, and a quantitative comparison (e.g., unit cell dimensions and goodness-of-fit metrics). If possible, show that the diffraction patterns are superimposable within experimental error.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Mechanistic clarity
+  - **Claim pointer** "These results indicate that PDS accelerates the formation of the same anisotropic phase that forms spontaneously in its absence."
+  - **Evidence pointer** All methods; synthesis of results not fully visible
+  - **Concern** The abstract does not address the mechanism by which PDS binding to G4 DNA leads to macroscopic anisotropic ordering. Is the effect due to increased G4 stability, altered multivalent interactions, changes in condensate viscosity, or a combination? The causal chain from ligand binding to folding to ordering is asserted but not mechanistically dissected.
+  - **Why it matters** Without mechanistic insight, the strategy cannot be rationally extended to other ligands or sequences. The claim of "ligand-mediated control" implies a generalizable design principle, which requires understanding the underlying physics.
+  - **Resolution test** Provide experiments or simulations that test the mechanism, such as varying PDS concentration, using a non-binding control ligand, measuring condensate material properties (e.g., viscosity, diffusion), or performing MD simulations that connect molecular binding to mesoscale ordering.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The term "anisotropic ordering" is used without a precise definition. It is unclear whether this refers to orientational order, positional order, or both, and at what length scale.
+  - **Required correction** Define "anisotropic ordering" operationally in the context of the condensates, specifying the type of order and the length scale at which it is observed.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Control conditions
+  - **Evidence pointer** Abstract, methods list
+  - **Issue** The abstract does not mention control experiments, such as the effect of PDS on condensates formed from non-G4 DNA or the effect of a structurally similar but non-binding ligand.
+  - **Required correction** State whether such controls were performed and, if so, summarize the results. If not, acknowledge this limitation.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Quantitative reporting
+  - **Evidence pointer** Abstract, birefringence and X-ray claims
+  - **Issue** No numerical values are provided for any of the key observations (e.g., time to onset of ordering, lattice parameters, fraction folded).
+  - **Required correction** Include key quantitative values in the abstract or indicate where they can be found in the main text.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Comparison to prior work
+  - **Evidence pointer** Abstract, introduction
+  - **Issue** The abstract does not situate the work relative to prior strategies for inducing order in condensates, such as temperature, pH, or salt triggers.
+  - **Required correction** Briefly state how the ligand-triggered approach differs from or improves upon existing methods.
+
+## Risk / unsupported claims
+- The claim that PDS "accelerates" anisotropic ordering is not quantitatively supported in the abstract; no kinetic data are provided.
+- The claim that the PDS-induced phase is "the same" as the spontaneous phase is not supported by quantitative structural comparison in the abstract.
+- The claim that ordering "initiated at the solution-condensate interface and propagated toward the condensate interior" is not supported by spatial or temporal data in the abstract.
+- The mechanistic link between PDS binding, G4 folding, and macroscopic ordering is asserted but not demonstrated.
+- The generalizability of the strategy to other ligands or sequences is not addressed.

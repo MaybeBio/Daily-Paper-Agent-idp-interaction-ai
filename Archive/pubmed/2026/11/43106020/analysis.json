@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43106020",
+  "title": "A flexible linker tethers the Prp40 WW domains to coordinate non-canonical intron splicing in the budding yeast.",
+  "authors": "Tung, Luh; Yeh, Chung-Shu; Lin, Hsin-Hung; Tsai, Hsin-Yue; Chang, Shang-Lin; Larson, Amy; Wang, Hsuan-Kai; Yeh, Fu-Lung; Hsu, Chia-Ling; Kao, Cheng-Fu; Pleiss, Jeffrey A; Chang, Wei-Hau; Chang, Tien-Hsien",
+  "journal": "iScience",
+  "published_date": "2026-11-28",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 7,
+  "one_liner_zh": "该文研究酵母剪接因子Prp40的WW结构域通过柔性linker协调非经典内含子剪接，涉及IDR介导的蛋白-蛋白互作（U1 snRNP/BBP招募）及AlphaFold建模，但未聚焦相分离或深度互作机制建模。",
+  "abstract": "Newly transcribed introns are immediately identified by early splicing factors that recognize the intron 5' splice site (5'SS) and branch site (BS). Although yeast splice-site sequences are generally conserved,  approximately 40% of the yeast introns deviate from canonical sequences. The mechanisms underlying efficient recognition of these non-canonical introns remain incompletely understood. Here, we show that the conserved Prp40 tryptophan-tryptophan (WW) domains promote non-canonical intron splicing by enhancing stable U1 snRNP and branch site-bridging protein (BBP, encoded by MSL5) recruitment. Re-examination of a published U1 snRNP cryo-EM map using an AlphaFold-generated model suggests a conserved flexible linker connecting the WW and phenylalanine-phenylalanine (FF) domains. This linker may allow the WW domains to sample positions near the 5'SS or BS. Deleting the linker impairs splicing of introns with non-canonical splice sites. These findings suggest that Prp40 WW domains may have evolved to accommodate the greater splice-site degeneracy and splicing complexity of higher eukaryotes.",
+  "abstract_zh": "新转录的内含子立即被识别5'剪接位点（5'SS）和分支位点（BS）的早期剪接因子所识别。尽管酵母剪接位点序列通常是保守的，但约40%的酵母内含子偏离了经典序列。这些非经典内含子高效识别的机制仍不完全清楚。在此，我们表明保守的Prp40色氨酸-色氨酸（WW）结构域通过增强稳定的U1 snRNP和分支位点桥接蛋白（BBP，由MSL5编码）的招募来促进非经典内含子的剪接。对已发表的U1 snRNP冷冻电镜图谱使用AlphaFold生成模型进行重新检查，提示存在一个连接WW和苯丙氨酸-苯丙氨酸（FF）结构域的保守柔性连接区。该连接区可能允许WW结构域在5'SS或BS附近采样位置。删除该连接区会损害具有非经典剪接位点的内含子的剪接。这些发现表明，Prp40 WW结构域可能已进化以适应高等真核生物中更大的剪接位点简并性和剪接复杂性。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43106020/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106020/",
+  "paper_page_path": "papers/pubmed/43106020/index.html"
+}

@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors benchmark three peptide docking methods (AlphaFold-Multimer, DistPepFold, AlphaFold3) on a dataset of 222 protein-peptide complexes and report that prediction accuracy is high for fully structured binding sites but significantly lower for intrinsically disordered binding interfaces, across all tools and regardless of disorder predictor used. They further report that confidence scores remain high even when accuracy declines, indicating overconfidence, and propose disorder prediction as a flag for low-quality docking predictions.
+- **Visible evidence base** Abstract text only; no numerical results, statistical tests, dataset details, or method parameters are provided
+- **Missing materials affecting confidence** Full manuscript, benchmark dataset description, disorder predictor details, accuracy metrics, confidence score definitions, statistical analyses, and any figures or tables
+
+## Reviewer
+- **Overall assessment** The abstract addresses a timely and practically important question in computational structural biology, namely whether intrinsic disorder at peptide-binding sites degrades the performance of state-of-the-art docking methods. The claim that accuracy drops for disordered interfaces across multiple tools is plausible and potentially valuable. However, the abstract provides no quantitative evidence, no statistical support, and no methodological detail, making it impossible to assess the robustness of the findings. The overconfidence observation is interesting but lacks definitional clarity. The work is likely of interest to the protein modeling and structural bioinformatics community, but the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers developing and applying protein-peptide docking tools, structural bioinformatics groups working on intrinsically disordered proteins, and end users of AlphaFold-family methods who need guidance on prediction reliability. The proposed use of disorder predictors as a quality filter could have direct practical utility.
+- **Major strengths** The question is well motivated and clinically relevant to the field. The use of multiple docking tools and two disorder predictors strengthens the generalizability claim. The observation about overconfidence in confidence scores is a potentially important caveat for end users. The stratified analyses mentioned suggest a thorough exploration of confounding factors.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "Prediction accuracy is high for fully structured interaction sites but drops significantly for disordered binding interfaces, irrespective of the docking tool used"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract states that accuracy "drops significantly" but provides no quantitative metrics, effect sizes, or statistical tests. No accuracy values, confidence intervals, or p-values are reported. The term "significantly" is used without statistical backing.
+  - **Why it matters** Without quantitative evidence, the central claim cannot be evaluated for magnitude or reliability. A small or non-robust difference could be overstated.
+  - **Resolution test** Provide accuracy metrics (e.g., DockQ, lDDT, or interface RMSD) for disordered versus structured groups, with confidence intervals and appropriate statistical tests (e.g., permutation or bootstrap) for each tool.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** "We benchmarked three state-of-the-art structure prediction methods for peptide docking, including AlphaFold-Multimer, DistPepFold, and AlphaFold3"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No details are given on how the benchmark was run, including input formats, template usage, multiple sequence alignment generation, or any tool-specific parameters. The dataset of 222 complexes is mentioned but its composition, redundancy, and quality are not described.
+  - **Why it matters** Reproducibility and fair comparison across tools depend on standardized protocols. Without these details, the comparison may be confounded by implementation choices.
+  - **Resolution test** Describe the full benchmarking protocol in the methods, including version numbers, default versus optimized parameters, and any filtering of the dataset. Provide the dataset accession or deposition.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Construct validity
+  - **Claim pointer** "The confidence scores produced by the evaluated methods remain relatively high, indicating overconfidence in cases with substantial (putative) disorder"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract does not define which confidence scores are used for each method, how "relatively high" is quantified, or what threshold distinguishes overconfidence from appropriate calibration. The term "putative" disorder is used but the relationship between predicted and experimentally confirmed disorder is not clarified.
+  - **Why it matters** The overconfidence claim has direct practical implications for end users. Without a clear definition and quantitative comparison, the claim is not actionable.
+  - **Resolution test** Report the specific confidence metric for each tool, show the distribution of confidence scores for high- versus low-accuracy predictions, and provide a calibration analysis (e.g., reliability diagrams or expected calibration error).
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Definition of disorder
+  - **Evidence pointer** Abstract only; location not provided
+  - **Issue** The abstract uses "intrinsically disordered" and "putative disorder" without specifying whether disorder is defined by experimental annotation, sequence-based prediction, or structural criteria.
+  - **Required correction** Define the disorder classification scheme explicitly, including the source of disorder labels and any thresholds used.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scope justification
+  - **Affected element** Dataset representativeness
+  - **Evidence pointer** Abstract only; location not provided
+  - **Issue** The abstract does not state how the 222 complexes were selected or whether they are representative of the broader population of protein-peptide interactions.
+  - **Required correction** Describe the dataset selection criteria and discuss potential biases, such as overrepresentation of certain peptide lengths or binding modes.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Generalizability
+  - **Affected element** Stratified analyses
+  - **Evidence pointer** Abstract only; location not provided
+  - **Issue** The stratified analyses are mentioned but no results are given, so the reader cannot assess whether the effect is consistent or varies in magnitude across strata.
+  - **Required correction** Provide a summary table or figure showing effect sizes for each stratum, with statistical comparisons.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, methodological detail, and confidence score definitions means the core claims are not verifiable from the abstract alone.
+- **Assessment against Nature-style criteria** Originality is moderate, as the question of disorder effects on docking is not entirely new, but the systematic multi-tool comparison adds value. Scientific importance is high for the protein modeling community, given the widespread use of AlphaFold-family tools. Interdisciplinary readership is limited to structural biology and bioinformatics, which is narrower than typical Nature scope. Technical soundness cannot be assessed from the abstract due to missing evidence. Readability for nonspecialists is acceptable, but the abstract assumes familiarity with docking metrics and disorder prediction.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a plausible and potentially useful finding, but the lack of quantitative and methodological detail prevents validation. A revised version with full results, statistical analyses, and protocol descriptions could change this assessment.
+
+## Risk / unsupported claims
+- The claim that accuracy "drops significantly" for disordered interfaces is unsupported without effect sizes or statistical tests.
+- The claim that confidence scores "remain relatively high" and indicate "overconfidence" is unsupported without defined metrics and calibration analysis.
+- The claim that the findings "facilitate this analysis across all protein sequences" is an overreach, as the abstract only demonstrates the use of two predictors on one dataset.
+- The generalizability of the stratified analyses is unverifiable because no results are reported.

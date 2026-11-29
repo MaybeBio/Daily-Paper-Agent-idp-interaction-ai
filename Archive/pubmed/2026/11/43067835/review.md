@@ -1,0 +1,61 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors introduce an osmometry-guided force-field optimization strategy for all-atom simulations of intrinsically disordered proteins (IDPs) and biomolecular condensates. They claim that optimizing residue–residue, residue–ion, and ion–ion interactions against osmotic pressure data yields parameters that improve agreement with single-molecule FRET, NMR relaxation, and condensate dynamics data, and that the approach is broadly extensible to other interaction classes.
+- **Visible evidence base** Abstract text only; no quantitative results, methodological details, or validation data are visible
+- **Missing materials affecting confidence** Full text, all figures and tables, simulation protocols, force-field parameter sets, experimental datasets used for optimization and validation, and any statistical or error analyses
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually appealing strategy that addresses a well-recognized problem in the simulation of disordered proteins, namely the accurate treatment of charged-residue and ion interactions. The use of osmotic pressure as a target for force-field optimization is novel and potentially impactful. However, the abstract provides no quantitative evidence, no description of the optimization procedure, and no details on the magnitude or scope of the improvements claimed. The central claims cannot be evaluated from the supplied material, and the case for predictive capability is not established at this level of evidence.
+- **Who would be interested in the results, and why** Researchers in computational biophysics and molecular simulation, particularly those working on intrinsically disordered proteins, biomolecular condensates, and force-field development. The work may also interest experimentalists using single-molecule FRET, NMR, or osmotic pressure measurements to probe protein interactions, as the strategy offers a direct link between simulation and these observables.
+- **Major strengths** The conceptual approach is original and addresses a specific, well-documented source of systematic error in all-atom simulations. The choice of osmotic pressure as a target is physically motivated and computationally tractable, which could enable iterative optimization in a way that other observables may not. The claimed extensibility to protein–nucleic-acid assemblies suggests broad applicability.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that the osmometry-optimized force field "improve[s] agreement" with FRET, NMR, and condensate dynamics data.
+  - **Evidence pointer** Abstract, Results section (location not provided)
+  - **Concern** No quantitative data are presented to support the claimed improvements. The abstract does not report any numerical comparisons, error metrics, or statistical significance tests. It is impossible to assess whether the improvements are meaningful, marginal, or limited to specific conditions.
+  - **Why it matters** The central claim of the paper is that the optimized force field provides predictive accuracy across multiple observables. Without quantitative evidence, the reader cannot judge the magnitude of the improvement or whether it constitutes a substantive advance over existing force fields.
+  - **Resolution test** Provide quantitative comparisons (e.g., root-mean-square deviations, correlation coefficients, or chi-squared values) between simulated and experimental observables for the optimized force field versus a reference force field, with appropriate uncertainty estimates.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** The abstract states that "osmotic pressure provides key experimental information on molecular interactions and can be calculated directly and rapidly from simulations, enabling iterative force-field optimization."
+  - **Evidence pointer** Abstract, Methods section (location not provided)
+  - **Concern** The optimization procedure is not described. It is unclear which parameters were varied, how the osmotic pressure was calculated, what experimental data were used, how many iterations were performed, and how convergence was assessed. Without this information, the reproducibility of the method cannot be evaluated.
+  - **Why it matters** A force-field optimization strategy is only useful if it is transparent and reproducible. The lack of methodological detail prevents other researchers from applying or testing the approach.
+  - **Resolution test** Provide a complete description of the optimization protocol, including the objective function, parameter set, experimental reference data, simulation details, and convergence criteria.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scope of validation
+  - **Claim pointer** The abstract claims that the force field improves "chain dynamics and dimensions in biomolecular condensates of charged IDPs" and provides "the missing link for predicting condensate dynamics across length and time scales."
+  - **Evidence pointer** Abstract, Results section (location not provided)
+  - **Concern** The abstract does not specify which condensate systems were studied, which experimental data were used for comparison, or over what range of length and time scales the predictions were tested. The claim of providing "the missing link" is broad and unsupported without a clear description of the validation scope.
+  - **Why it matters** Condensate dynamics span a wide range of timescales, and a force field that works for one system or condition may not generalize. The claim of predictive capability across scales requires demonstration on multiple systems and conditions.
+  - **Resolution test** Specify the condensate systems studied, the experimental observables used for validation, and the range of length and time scales over which agreement was tested. Provide evidence that the force field performs consistently across these conditions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract, first sentence
+  - **Evidence pointer** Abstract, Introduction (location not provided)
+  - **Issue** The opening statement that all-atom simulations "can provide a detailed and accurate description" is overly general and does not acknowledge the known limitations that the paper itself addresses.
+  - **Required correction** Rephrase to acknowledge the current limitations of all-atom simulations, which the paper aims to address.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract, final sentence
+  - **Evidence pointer** Abstract, Discussion (location not provided)
+  - **Issue** The claim that the strategy is "broadly extensible to other interaction classes" is plausible but not supported by any demonstration in the abstract.
+  - **Required correction** Either provide a brief example of an extension or soften the claim to indicate that this is a future direction.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, methodological detail, and validation scope means the central claims are not currently supported by the provided evidence.
+
+## Risk / unsupported claims
+- The claim that the osmometry-optimized force field improves agreement with FRET, NMR, and condensate dynamics data is unsupported in the abstract due to lack of quantitative results.
+- The claim that the force field provides "the missing link for predicting condensate dynamics across length and time scales" is unsupported without specification of the systems and observables tested.
+- The claim that the strategy is "broadly extensible to other interaction classes" is plausible but not demonstrated.
+- The overall assertion of predictive capability for disordered proteins and condensates cannot be assessed from the abstract alone.

@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors present A2Holo, a deterministic flow-matching method that predicts holo conformations from apo conformations by transplanting dual-stream joint attention from in-context image generation to residue-aligned protein language model embeddings and structure. They report state-of-the-art accuracy on the D3PM benchmark and a mechanistic analysis of the attention patterns.
+- **Visible evidence base** Abstract text only; no numerical tables, figures, or methodological details
+- **Missing materials affecting confidence** Full methods, benchmark details, hyperparameters, training and evaluation protocols, statistical significance tests, attention measurement definitions, and all supporting figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting methodological transplant and reports strong quantitative results. However, the evidence base is limited to the abstract, and several claims require verification against full methods and results. The mechanistic analysis is intriguing but underspecified. The work could be of interest to the protein structure prediction and drug discovery communities, but the current evidence does not fully establish the case.
+- **Who would be interested in the results, and why** Researchers in computational structural biology, structure-based drug discovery, and protein conformational dynamics would be interested. The deterministic prediction of holo conformations from apo structures has practical relevance for virtual screening and binding site identification. The mechanistic attention analysis may also interest those studying multimodal learning and protein language models.
+- **Major strengths** The deterministic single-trajectory approach is a clear methodological differentiator from stochastic baselines. The reported median Cα RMSD of 0.809 Å on D3PM is compelling if verified. The direct measurement of the transplanted attention mechanism at residue resolution is a novel and valuable contribution.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "A2Holo’s single deterministic trajectory reaches a median C α RMSD of 0.809 Å on the D3PM benchmark, the lowest among existing methods"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract reports a single median RMSD value without any measure of variance, distribution, or statistical comparison to baselines. It is unclear how many test pairs were evaluated, whether the median is robust, and whether the difference from existing methods is statistically significant.
+  - **Why it matters** The central performance claim underpins the paper's contribution. Without distributional or statistical evidence, the reader cannot assess whether the reported advantage is meaningful or due to chance or benchmark selection.
+  - **Resolution test** Provide per-pair RMSD distributions, confidence intervals, and statistical tests (e.g., paired tests) comparing A2Holo to each baseline.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Its TM-score exceeds even the best of 10 samples from every stochastic baseline on at least 144 of 150 pairs"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim is specific but the abstract does not state which baselines were used, how the "best of 10 samples" was selected, or whether the 6 failing pairs are systematically problematic. The threshold of 144/150 is presented without context on pair difficulty.
+  - **Why it matters** This claim is used to argue superiority over stochastic methods. Without baseline details and failure analysis, the reader cannot judge whether the comparison is fair or whether the failures indicate a systematic limitation.
+  - **Resolution test** List all baselines, describe the sampling protocol, and provide a per-pair breakdown including analysis of the 6 pairs where A2Holo does not win.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility and clarity
+  - **Claim pointer** "Within the structure stream, the attention a residue receives recovers moving residues better than the attention it emits, and this asymmetry is learned"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The mechanistic claim is central to the paper's novelty, but the abstract does not define "moving residues," how "recovery" is measured, what the baseline for "learned" is, or how the asymmetry is quantified. The term "reproduces across independently trained model variants" is mentioned but no details are given.
+  - **Why it matters** This is the paper's unique contribution beyond performance. Without precise definitions and validation, the claim is not testable or interpretable.
+  - **Resolution test** Provide formal definitions of moving residues, recovery metrics, and asymmetry measures, along with results across multiple training seeds and statistical significance.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Method description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "dual-stream joint attention of in-context image generation" is not explained. Readers unfamiliar with that specific image generation method will not understand what is being transplanted.
+  - **Required correction** Briefly describe the source method and what "dual-stream joint attention" entails in this context.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Benchmark description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The D3PM benchmark is mentioned but not described. Its size, composition, and relevance to drug discovery are unclear.
+  - **Required correction** Provide a brief description of D3PM, including the number of pairs and the nature of the conformational changes.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** "Residue-aligned" is used but not defined. It is unclear whether this refers to sequence alignment, structural alignment, or a learned correspondence.
+  - **Required correction** Define "residue-aligned" explicitly in the methods or abstract.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3
+- **Assessment against Nature-style criteria** Originality is high, as the methodological transplant and mechanistic analysis are novel. Scientific importance is potentially high for drug discovery, but this depends on the robustness of the performance claims. Interdisciplinary readership is plausible, but the abstract assumes familiarity with both image generation and protein language models. Technical soundness cannot be fully assessed from the abstract alone, and the missing statistical and definitional details are a concern. Readability for nonspecialists is moderate, but the abstract is dense and would benefit from clearer definitions.
+- **Recommendation posture** Supportive if technical concerns are resolved. The core idea is promising, but the current evidence base is insufficient to establish the performance and mechanistic claims.
+
+## Risk / unsupported claims
+- The claim of "lowest among existing methods" for median Cα RMSD is unsupported without full benchmark comparisons and statistical tests.
+- The claim that the attention asymmetry is "learned" is unsupported without ablation or baseline comparisons.
+- The claim of "reproducibility across independently trained model variants" is mentioned but not substantiated with data.
+- The generalizability of the method beyond the D3PM benchmark is not assessable from the abstract.

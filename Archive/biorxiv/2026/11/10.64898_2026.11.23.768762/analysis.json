@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.23.768762",
+  "title": "Alternative splicing edits intrinsically disordered regions across human protein isoforms",
+  "authors": "Tommy Phan; Susie Song; Joshua M. Akey",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 6,
+  "one_liner_zh": "该研究系统分析人类蛋白异构体中可变剪接对无序区域(IDR)的编辑模式，揭示剪接以模块化方式增减IDR片段；虽未直接研究PPI或采用AI/物理模拟方法，但为理解IDR介导互作的结构基础提供了重要背景与可迁移的序列-结构关系建模思路。",
+  "abstract": "Intrinsically disordered regions (IDRs) lack a stable three-dimensional structure, yet they mediate many of the interactions and regulatory functions of proteins. Alternative splicing produces multiple protein isoforms from a single gene, and because individual exons can encode all or part of an IDR, splicing has the potential to add, remove or reshape disordered regions. However, it remains unclear whether splicing preferentially acts on disordered sequence in all kinds of proteins, how it changes an IDR from one isoform to another, and how this relationship arose during evolution. Here, we map predicted disorder onto the coding exons and genomic codons of human protein isoforms, which allows any two isoforms of a gene to be compared directly, and analyse this map across protein classes and families. We find that alternatively spliced exons are more disordered than constitutive exons in every class of protein, from transcription factors to metabolic enzymes, and that splicing usually changes IDRs at their ends, adding or removing disordered segments as modular units rather than cutting through them. The disordered sequence that splicing varies is compositionally distinct from the disorder that all isoforms share. Notably, the apparent loss of disorder over gene evolution reflects differences between protein families rather than change within them, whereas exons whose splice sites are conserved in few mammals encode more disorder than the other exons of the same gene, with a composition resembling that of young genes. Our results suggest that alternative splicing treats intrinsic disorder as a modular, evolvable layer of protein architecture, and that exons with poorly conserved splice sites may be one route by which disordered sequence enters proteins.",
+  "abstract_zh": "固有无序区域（intrinsically disordered regions, IDRs）缺乏稳定的三维结构，却介导了蛋白质的许多相互作用和调控功能。可变剪接从单个基因产生多种蛋白质亚型，由于单个外显子可以编码IDR的全部或部分，剪接有可能添加、移除或重塑无序区域。然而，目前尚不清楚剪接是否优先作用于所有类型蛋白质中的无序序列，它如何在不同亚型之间改变IDR，以及这种关系在进化过程中是如何产生的。在此，我们将预测的无序性映射到人类蛋白质亚型的编码外显子和基因组密码子上，这使得基因的任何两个亚型可以直接比较，并跨蛋白质类别和家族分析这一图谱。我们发现，从转录因子到代谢酶，每一类蛋白质中，可变剪接外显子比组成性外显子更具无序性，且剪接通常改变IDR的末端，以模块化单元的形式添加或移除无序片段，而非切割穿过它们。剪接所变异的无序序列在组成上不同于所有亚型共享的无序性。值得注意的是，基因进化过程中无序性的明显丧失反映了蛋白质家族之间的差异，而非家族内部的变化，而剪接位点在少数哺乳动物中保守的外显子编码比同一基因的其他外显子更多的无序性，其组成类似于年轻基因。我们的结果表明，可变剪接将固有无序视为蛋白质架构的一个模块化、可进化的层次，而剪接位点保守性差的外显子可能是无序序列进入蛋白质的一条途径。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768762",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768762",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.23.768762/index.html"
+}

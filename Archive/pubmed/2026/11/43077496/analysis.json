@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43077496",
+  "title": "Quantifying (de)mixing of disordered proteins in molecular dynamics simulations.",
+  "authors": "Morton, William; Vacha, Robert",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 9,
+  "one_liner_zh": "该文提出域分解方法(DDM)量化MD模拟中无序蛋白IDR的混合/去混合行为，系统预测IDR互作组与凝聚体组成，直接聚焦IDR-PPI机制建模，兼具物理模拟与AI式大规模分析。",
+  "abstract": "Biomolecular condensates control the spatial and temporal organization of cellular biochemistry. Their architectures often arise from complex, multicomponent mixtures governed by weak, multivalent interactions between intrinsically disordered regions (IDRs) of proteins. However, current approaches lack generalizable metrics to determine whether IDRs will mix or segregate within condensates. Here, we present a domain decomposition method (DDM) that accurately determines phase concentrations without identifying condensate interfaces. When tested against 399 IDR simulations, the DDM recovers dense- and dilute-phase concentrations within 1% agreement of established surface-based methods. By calculating spatial variances to map three-dimensional organization, this approach successfully distinguishes homogeneous mixing from surface enrichment, core-shell architectures, and complete segregation. Applying this continuous metric to 2,068 binary mixtures of 32 distinct IDRs, we demonstrate that physicochemical similarity strongly promotes mixing. Hydrophobic IDRs mixed promiscuously across all partner chemistries, whereas charged sequences mixed in a way highly sensitive to charge complementarity, forming the most stable condensates as net charge approached zero. Compared with experimental networks, our IDR-only simulations predicted the partitioning preferences for 10 of 13 proteins, with discrepancies accurately isolating cases where colocalization strictly requires RNA or folded domains. Quantifying mixing in this way provides a robust and reproducible method for predicting IDR interactomes and understanding the composition of complex cellular condensates.",
+  "abstract_zh": "生物分子凝聚体控制着细胞生物化学的时空组织。其结构通常源于由蛋白质内在无序区（IDRs）之间的弱、多价相互作用所支配的复杂多组分混合物。然而，现有方法缺乏通用性指标来确定IDRs在凝聚体内是混合还是分离。在此，我们提出一种域分解方法（DDM），该方法无需识别凝聚体界面即可精确确定相浓度。在对399个IDR模拟进行测试时，DDM恢复的稠密相和稀相浓度与既有基于表面的方法一致性达1%以内。通过计算空间方差以映射三维组织，该方法成功区分了均匀混合、表面富集、核壳结构及完全分离。将此连续指标应用于32种不同IDRs的2,068个二元混合物，我们证明物理化学相似性强烈促进混合。疏水性IDRs在所有伙伴化学性质中混杂混合，而带电序列的混合方式对电荷互补性高度敏感，当净电荷趋近于零时形成最稳定的凝聚体。与实验网络相比，我们的仅含IDR模拟预测了13种蛋白质中10种的分区偏好，差异准确识别出共定位严格需要RNA或折叠结构域的情况。以这种方式量化混合为预测IDR相互作用组和理解复杂细胞凝聚体的组成提供了一种稳健且可重复的方法。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43077496/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43077496/",
+  "paper_page_path": "papers/pubmed/43077496/index.html"
+}

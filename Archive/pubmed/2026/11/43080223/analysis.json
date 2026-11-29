@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43080223",
+  "title": "Ligand-triggered acceleration of anisotropic ordering within G-quadruplex-containing biomolecular condensates.",
+  "authors": "Yamazaki, Ayaka; Hamaguchi, Rei; Sugai, Hiroka; Toyoda, Mariko; Watanuki, Kota; Kajitani, Takashi; Kinbara, Kazushi",
+  "journal": "Journal of materials chemistry. B",
+  "published_date": "2026-11-25",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 6,
+  "one_liner_zh": "该研究通过配体触发G4 DNA折叠，加速凝聚体内各向异性有序化，结合MD模拟与实验揭示相分离凝聚体中的结构调控机制，虽对象为DNA-肽凝聚体而非典型IDP-PPI，但相分离与MD方法对本课题有可迁移启发。",
+  "abstract": "Biomolecular condensates formed via liquid-liquid phase separation (LLPS) provide dense and fluid environments for assembling biomolecules, and most remain isotropic liquids. Introducing anisotropic organization into such condensates represents a promising route to achieving programmable soft materials. However, controlling the timing of the emergence of anisotropic ordered phases remains challenging. In this study, we report a ligand-triggered strategy to accelerate anisotropic ordering in a condensate formed from G-quadruplex (G4) DNA and a peptide. By integrating electrophoretic analysis, molecular dynamics (MD) simulations, X-ray structural analysis, and birefringence imaging, we investigated pyridostatin (PDS), a ligand that promotes G4 DNA folding, as a molecular trigger of anisotropic ordering within condensates. PDS shifted G4-forming DNA toward a folded conformation even under K(+)-free buffer conditions, consistent with partial stabilization of the folded state upon ligand binding. The resulting anisotropic ordering initiated at the solution-condensate interface and propagated toward the condensate interior within minutes. The PDS-induced anisotropic ordered phase retained the same hexagonal columnar organization as the phase formed spontaneously over several hours in the absence of PDS. These results indicate that PDS accelerates the formation of the same anisotropic phase that forms spontaneously in its absence. Collectively, this work establishes ligand-mediated control of G4 stabilization as a strategy for temporally regulating supramolecular ordering within biomolecular condensates, offering a route to programmable soft materials with hierarchically organized internal structures.",
+  "abstract_zh": "通过液-液相分离（LLPS）形成的生物分子凝聚体为生物分子的组装提供了致密且流动的环境，且大多数保持各向同性液体状态。将各向异性组织引入此类凝聚体，代表了实现可编程软材料的一条有前景的途径。然而，控制各向异性有序相出现的时间仍然具有挑战性。在本研究中，我们报告了一种配体触发策略，以加速由G-四链体（G4）DNA和肽形成的凝聚体中的各向异性排序。通过整合电泳分析、分子动力学（MD）模拟、X射线结构分析和双折射成像，我们研究了吡啶并吲哚（PDS）——一种促进G4 DNA折叠的配体——作为凝聚体内各向异性排序的分子触发器。即使在无K(+)缓冲液条件下，PDS也将G4形成DNA转向折叠构象，这与配体结合时折叠态的部分稳定化一致。由此产生的各向异性排序在溶液-凝聚体界面处启动，并在数分钟内传播至凝聚体内部。PDS诱导的各向异性有序相保持了与无PDS时数小时内自发形成的相相同的六方柱状组织。这些结果表明，PDS加速了在无PDS时自发形成的相同各向异性相的形成。总体而言，这项工作确立了通过配体介导的G4稳定化控制作为时间上调节生物分子凝聚体内超分子排序的策略，为具有层级组织内部结构的可编程软材料提供了一条途径。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43080223/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43080223/",
+  "paper_page_path": "papers/pubmed/43080223/index.html"
+}

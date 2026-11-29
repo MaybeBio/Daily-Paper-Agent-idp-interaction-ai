@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43067835",
+  "title": "Predictive all-atom simulations of disordered proteins and biomolecular condensates through osmometry-guided force-field optimization.",
+  "authors": "Ivanovic, Milos T; von Roten, Valentin; Schuler, Benjamin; Best, Robert B",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-11-22",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 8,
+  "one_liner_zh": "该文通过渗透压引导的力场优化，改进全原子模拟对无序蛋白及其凝聚体中残基-残基、残基-离子相互作用的描述，并验证了IDP-折叠域复合物和带电IDP凝聚体的动力学预测，直接服务于无序蛋白介导互作与相分离的机制建模。",
+  "abstract": "All-atom simulations with explicit solvent can provide a detailed and accurate description of dynamics and mechanisms in biomolecular systems, including intrinsically disordered proteins (IDPs) and their condensates. However, interactions involving charged residues and ions remain a persistent source of systematic error. Here we introduce an osmometry-guided optimization strategy that directly targets residue-residue, residue-ion and ion-ion interactions. Osmotic pressure provides key experimental information on molecular interactions and can be calculated directly and rapidly from simulations, enabling iterative force-field optimization. The resulting parameters improve agreement with single-molecule FRET data for IDPs, NMR relaxation data for an IDP-folded-domain complex, and chain dynamics and dimensions in biomolecular condensates of charged IDPs. For such condensates, simulations with our osmometry-optimized force field provide the missing link for predicting condensate dynamics across length and time scales. The strategy is broadly extensible to other interaction classes, including those governing protein-nucleic-acid assemblies.",
+  "abstract_zh": "采用显式溶剂的全程原子模拟能够为生物分子系统（包括固有无序蛋白（IDPs）及其凝聚体）中的动力学和机制提供详细且准确的描述。然而，涉及带电残基和离子的相互作用仍然是系统性误差的持续来源。在此，我们引入一种基于渗透压测量的优化策略，直接针对残基-残基、残基-离子和离子-离子相互作用。渗透压提供了关于分子相互作用的关键实验信息，并且可以直接且快速地从模拟中计算，从而实现迭代力场优化。所得参数改善了对IDPs的单分子FRET数据、IDP折叠域复合物的NMR弛豫数据，以及带电IDPs生物分子凝聚体中链动力学和尺寸的一致性。对于此类凝聚体，使用我们渗透压优化力场的模拟提供了跨长度和时间尺度预测凝聚体动力学的缺失环节。该策略可广泛扩展到其他相互作用类别，包括那些控制蛋白质-核酸组装体的类别。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43067835/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43067835/",
+  "paper_page_path": "papers/pubmed/43067835/index.html"
+}

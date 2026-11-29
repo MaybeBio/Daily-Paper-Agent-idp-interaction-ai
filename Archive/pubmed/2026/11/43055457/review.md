@@ -1,71 +1,86 @@
 ## Review setup
-- **Input scope** Abstract only
-- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or numerical data were available for evaluation
-- **Shared manuscript claim summary** The authors use coarse-grained molecular dynamics simulations to propose that full-length Tau diffuses along microtubules via a partially coordinated, asynchronous mechanism in which proline-rich regions act as persistent anchors, MT-binding repeats contribute most translational displacement, electrostatic perturbations act locally, and C-terminal tail charge and flexibility are essential. They further propose that Tau segments transiently wrap around individual CTTs to reconcile persistent association with efficient one-dimensional exploration.
-- **Visible evidence base** Abstract text only; no simulation details, system setup, force field parameters, statistical analyses, or figures were provided
-- **Missing materials affecting confidence** Full manuscript, methods section, simulation parameters, validation data, statistical error estimates, and all figures and tables
+- **Input scope** Full manuscript text including abstract, introduction, methods, results, discussion, and supplementary material references.
+- **Assessment boundary** Scientific content, methodological soundness, internal consistency, and support of claims by presented evidence. No assessment of formatting or editorial fit.
+- **Shared manuscript claim summary** The authors propose that Tau diffusion along microtubules emerges from the heterogeneous translational behaviors of multiple weakly coupled MT-interacting subdomains, with the proline-rich region acting as a persistent anchor and the MT-binding region contributing most translational displacement, mediated by flexible, charged tubulin C-terminal tails.
+- **Visible evidence base** Coarse-grained molecular dynamics simulations (100 independent replicas) of full-length 2N4R Tau on a single protofilament, with perturbation analyses including ionic strength variation, charge neutralization, phosphorylation, and tail stiffening. Analyses include PCA of conformational states, MSD-based diffusion coefficients, contact probabilities, and electrostatic energy decomposition.
+- **Missing materials affecting confidence** Figures and supplementary figures referenced but not provided. Simulation parameter details beyond those stated are not fully described. No experimental validation data beyond literature comparisons.
 
 ## Reviewer
-- **Overall assessment** The abstract presents a plausible and mechanistically interesting model for Tau diffusion along microtubules, with a clear division of labor among Tau subdomains and a proposed role for CTT flexibility. However, the evidence base available for review is limited to the abstract, which precludes verification of the simulation methodology, the robustness of the conclusions, and the quantitative support for the proposed mechanism. The claims are internally coherent but cannot be assessed for technical soundness or statistical reliability from the supplied material.
-- **Who would be interested in the results, and why** Researchers in biophysics, molecular neuroscience, and computational biology studying intrinsically disordered proteins, microtubule-associated proteins, and one-dimensional diffusion mechanisms. The work may also interest those investigating Tau pathology and the molecular basis of axonal transport, as the diffusion mechanism could relate to Tau's physiological and pathological functions.
-- **Major strengths** The abstract proposes a mechanistic model with subdomain resolution, which goes beyond prior descriptions of Tau diffusion as a bulk phenomenon. The distinction between anchoring and displacement contributions is conceptually useful. The inclusion of CTT charge and flexibility as separate factors, and the proposal of transient wrapping, adds molecular specificity. The framing of multivalent disordered proteins reconciling association and exploration is broadly relevant.
+- **Overall assessment** The manuscript presents a plausible and mechanistically informative computational study addressing an important open question in IDP-microtubule interactions. The central claim that Tau diffusion arises from heterogeneous, weakly coupled subdomain dynamics is supported by the simulation data presented in text, though the absence of figures limits full verification. The work is technically sound in its CG-MD approach and offers a useful conceptual framework. However, several concerns regarding quantitative claims, model limitations, and the strength of certain conclusions need to be addressed before the case is fully established.
+- **Who would be interested in the results, and why** Researchers studying microtubule-associated proteins, intrinsically disordered proteins, facilitated diffusion on biological polymers, and computational biophysics of protein-polymer interactions. The work also has relevance for understanding tau pathology and potential therapeutic targeting of tau-microtubule interactions.
+- **Major strengths** The study addresses a mechanistically unresolved question with a well-designed computational approach. The use of subdomain-resolved analysis is a strength, revealing functional heterogeneity within Tau that bulk measurements would miss. The perturbation experiments (charge neutralization, tail stiffening, phosphorylation) are systematic and provide causal insight. The connection to broader principles of IDP diffusion on charged polymers is conceptually valuable.
 - **Major Concerns**
   - **Concern ID** R1-M1
   - **Severity** Major
   - **Blocking** Yes
-  - **Axis** Technical soundness
-  - **Claim pointer** The claim that "Tau diffusion emerges from the heterogeneous translational behaviors of multiple weakly coupled MT-interacting subdomains" and that "the MT-binding repeats contribute most of the net translational displacement" is presented as a simulation result.
-  - **Evidence pointer** Abstract only; location not provided
-  - **Concern** The abstract provides no information on the coarse-grained model resolution, the mapping of Tau domains to beads, the treatment of electrostatics, the simulation length, the number of replicates, or the statistical methods used to distinguish "persistent anchors" from "net translational displacement" contributions. Without these details, the assignment of distinct dynamic roles to subdomains cannot be evaluated for robustness or convergence.
-  - **Why it matters** The central mechanistic claim depends on a quantitative decomposition of subdomain motion. If the simulation timescales are insufficient or the coarse-graining scheme biases subdomain flexibility, the proposed division of labor could be an artifact. The claim is foundational to the entire paper.
-  - **Resolution test** Provide simulation parameters, convergence checks, and a clear definition of how "net translational displacement" per subdomain was computed, including error bars and replicate variability. Show that the qualitative roles of PRRs and MT-binding repeats are stable across parameter choices.
+  - **Axis** Quantitative claim support
+  - **Claim pointer** The manuscript states that the simulations reproduce the experimental diffusion coefficient to within 2.5-fold and its increase with ionic strength.
+  - **Evidence pointer** Results section, Discussion section, Figure  , Figure S2
+  - **Concern** The quantitative comparison to experimental values is presented without sufficient detail. The simulated diffusion coefficient at 20 mM is reported as 0.061 μm²/s for full-length Tau, while the experimental value at 40 mM is 0.153 μm²/s. The claim of 2.5-fold agreement is made, but the ionic strength mismatch (20 mM vs 40 mM) complicates this comparison. The trend with ionic strength is reported qualitatively, but the magnitude of the experimental increase is not stated, making it impossible to assess whether the "comparable fold increase" claim is justified.
+  - **Why it matters** Quantitative validation against experiment is a key pillar of the manuscript's credibility. If the agreement is coincidental or the comparison is confounded by ionic strength differences, the claim of reproducing experimental behavior is weakened. The ionic strength dependence is also central to the electrostatic mechanism proposed.
+  - **Resolution test** Provide a direct comparison of simulated and experimental diffusion coefficients at matched ionic strengths, including error bars on simulated values. State the experimental fold increase with ionic strength explicitly and compare it quantitatively to the simulated fold increase. If matched ionic strength data are unavailable, acknowledge this limitation and temper the claim accordingly.
   - **Concern ID** R1-M2
   - **Severity** Major
   - **Blocking** Yes
-  - **Axis** Technical soundness
-  - **Claim pointer** The claim that "neutralizing the beta-tubulin tails had the strongest effect on Tau binding and mobility, and stiffening the tails weakened PRR anchoring" is presented as a perturbation result.
-  - **Evidence pointer** Abstract only; location not provided
-  - **Concern** The abstract does not specify how perturbations were implemented, what "strongest effect" means quantitatively, or whether the effects were compared across conditions with appropriate controls. The relative ranking of perturbation effects and the specificity of the PRR anchoring response cannot be assessed without data.
-  - **Why it matters** The local regulation mechanism and the essential role of CTT flexibility are key conclusions. If the perturbation protocol introduces unintended changes (for example, altered overall charge or steric effects), the attribution of effects to specific factors would be invalid.
-  - **Resolution test** Provide a table or figure showing binding affinity and diffusion coefficients under each perturbation, with statistical comparisons. Describe the perturbation protocol in detail and confirm that only the intended property was modified.
+  - **Axis** Model fidelity and generalizability
+  - **Claim pointer** The manuscript claims that the mechanism identified is general for multivalent IDPs reconciling persistent association with efficient one-dimensional diffusion.
+  - **Evidence pointer** Discussion and Conclusions section
+  - **Concern** The simulations use a single protofilament, not a full microtubule lattice, and a single Tau molecule. The authors acknowledge this limitation but still generalize to a "general framework" for IDP diffusion. The absence of lattice geometry could affect diffusion behavior, particularly the ability to transfer between protofilaments, which is acknowledged but not tested. The claim of generality rests on a single protein system under simplified conditions.
+  - **Why it matters** The conceptual contribution of the paper depends on the generality of the proposed mechanism. If the mechanism is an artifact of the simplified model or specific to Tau, the broader significance is reduced. The "monkey-bar" analogy to DNA-binding proteins is suggestive but not tested here.
+  - **Resolution test** Either temper the generality claim to be explicitly hypothesis-generating, or provide additional simulations with a full lattice or a second IDP system to demonstrate generality. At minimum, clearly state what aspects of the mechanism are expected to be Tau-specific versus general.
   - **Concern ID** R1-M3
   - **Severity** Major
-  - **Blocking** Yes
-  - **Axis** Technical soundness
-  - **Claim pointer** The claim that "Tau segments transiently wrap around individual CTTs, allowing them to remain attached while rearranging" is presented as a mechanistic observation.
-  - **Evidence pointer** Abstract only; location not provided
-  - **Concern** The abstract does not define "transiently wrap" in structural or temporal terms, nor does it provide evidence that wrapping is a distinct state rather than a generic contact. The functional link between wrapping and the ability to "remain attached while rearranging" is asserted without quantitative support.
-  - **Why it matters** This wrapping mechanism is a novel proposal that could explain how Tau maintains association during diffusion. If the wrapping events are rare or short-lived relative to the simulation timescale, the claim may be overinterpreted.
-  - **Resolution test** Provide a definition of wrapping based on geometric criteria, a distribution of wrapping lifetimes, and a demonstration that wrapping correlates with reduced detachment probability or altered diffusion behavior.
+  - **Blocking** No
+  - **Axis** Mechanistic interpretation
+  - **Claim pointer** The manuscript claims that the PRR acts as a persistent anchor while the MTBR contributes most translational displacement, and that these roles are locally regulated.
+  - **Evidence pointer** Results sections "Tau Domains Contribute Unequally to Diffusion" and "Changing the Charge of the PRR or MTBR"
+  - **Concern** The interpretation of the PRR as an "anchor" and MTBR as the "motor" for diffusion is inferred from diffusion coefficients and contact probabilities. However, the causal relationship between these observations and the proposed division of labor is not directly demonstrated. The neutralization experiments show local effects, but the mechanism by which the MTBR achieves higher mobility while the PRR remains anchored is not explained at a mechanistic level. Is the MTBR hopping between sites while the PRR remains bound? Or is there a conformational change that propagates?
+  - **Why it matters** The central mechanistic claim of the paper is the division of labor between PRR and MTBR. Without a mechanistic explanation of how this division arises, the claim remains descriptive rather than explanatory.
+  - **Resolution test** Provide additional analysis showing the temporal correlation between PRR and MTBR movements, or a detailed analysis of the conformational changes that accompany MTBR displacement while PRR remains bound. Alternatively, present a clear mechanistic model supported by the trajectory data.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Parameter sensitivity
+  - **Claim pointer** The manuscript claims that the CG model with Debye-Hückel electrostatics captures the essential physics of Tau-MT interactions.
+  - **Evidence pointer** Methods section "Simulation Setup"
+  - **Concern** The sensitivity of the results to key model parameters is not explored. The Debye-Hückel screening length depends on ionic strength, but the mapping between simulation ionic strength and experimental ionic strength is not discussed. The effective time unit of ~50 ps is stated but its derivation or validation is not provided. The choice of 10 protofilament dimers and the periodic boundary conditions could introduce finite-size effects.
+  - **Why it matters** CG models involve significant approximations. Without parameter sensitivity analysis, it is unclear whether the qualitative conclusions are robust or depend on specific parameter choices. The ionic strength mapping is particularly important given the central role of electrostatics.
+  - **Resolution test** Provide a parameter sensitivity analysis for key parameters (e.g., screening length, dielectric constant, time mapping). Discuss the ionic strength mapping explicitly and justify the system size choice. If computational cost precludes extensive sensitivity analysis, acknowledge this and state which parameters are expected to be most influential.
 - **Minor Comments**
   - **Concern ID** R1-m1
   - **Severity** Minor
-  - **Axis** Readability for nonspecialists
-  - **Affected element** Abstract terminology
-  - **Evidence pointer** Abstract text
-  - **Issue** The phrase "partially coordinated yet asynchronous diffusion mechanism" is somewhat vague and could be interpreted in multiple ways.
-  - **Required correction** Define "partially coordinated" and "asynchronous" in operational terms, for example, by referring to correlation times or coordination metrics between subdomain motions.
+  - **Axis** Clarity
+  - **Affected element** Abstract
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract states that Tau diffusion "emerges from the heterogeneous translational behaviors of multiple weakly coupled MT-interacting subdomains" but does not define what "weakly coupled" means in this context.
+  - **Required correction** Briefly define or clarify the meaning of "weakly coupled" in the abstract or refer to the results section where this is quantified.
   - **Concern ID** R1-m2
   - **Severity** Minor
-  - **Axis** Scientific importance
-  - **Affected element** Contextual framing
-  - **Evidence pointer** Abstract text
-  - **Issue** The abstract does not state how the proposed mechanism differs from or advances prior models of Tau diffusion, beyond noting that the mechanism was "unresolved."
-  - **Required correction** Add one sentence contrasting the proposed mechanism with earlier descriptions, for example, whether prior work assumed a single diffusing unit or uniform electrostatic interactions.
+  - **Axis** Completeness
+  - **Affected element** Methods
+  - **Evidence pointer** Methods section "Simulation Setup"
+  - **Issue** The manuscript states that "additional details of the model can be found in ref" but does not specify which reference or what details are omitted.
+  - **Required correction** Specify the reference and briefly summarize the key model details that are relevant for reproducing the simulations.
   - **Concern ID** R1-m3
   - **Severity** Minor
-  - **Axis** Technical soundness
-  - **Affected element** Perturbation scope
-  - **Evidence pointer** Abstract text
-  - **Issue** The abstract mentions neutralizing beta-tubulin tails and stiffening tails but does not state whether alpha-tubulin tails were also tested or why beta-tubulin was prioritized.
-  - **Required correction** Clarify the rationale for targeting beta-tubulin tails and state whether alpha-tubulin tail perturbations were performed or are planned.
-- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract alone does not provide sufficient methodological detail to establish the simulation-based claims. Specifically, the subdomain decomposition, perturbation protocol, and wrapping observation all require supporting data and methods.
-- **Assessment against Nature-style criteria** Originality: the proposed subdomain-level mechanism with distinct anchoring and displacement roles is conceptually novel. Scientific importance: potentially high for understanding Tau function and disordered protein diffusion, but the significance depends on the robustness of the simulation results. Interdisciplinary readership: the topic bridges biophysics, cell biology, and computational chemistry, and the abstract is written accessibly. Technical soundness: not assessable from the abstract; the lack of methodological detail is a major limitation. Readability for nonspecialists: the abstract is clear and well structured, though some terms could be defined more precisely.
-- **Recommendation posture** Currently not established from the provided evidence. The mechanistic claims are interesting and plausible, but the abstract alone does not permit verification of the simulation methodology or the quantitative support for the conclusions. A full review of the manuscript with methods and figures would be required to determine whether the case is made.
+  - **Axis** Statistical reporting
+  - **Affected element** Results
+  - **Evidence pointer** Results section "Diffusion Analysis along the Protofilament"
+  - **Issue** Diffusion coefficients are reported as mean ± standard deviation across replicas, but the number of replicas contributing to each estimate and the distribution of values are not shown.
+  - **Required correction** Report the number of replicas and consider showing the distribution of diffusion coefficients (e.g., box plots) to demonstrate reproducibility.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Discussion
+  - **Evidence pointer** Discussion and Conclusions section
+  - **Issue** The speculation about "kiss-and-hop behavior" in living neurons is presented without sufficient caveat that this is purely speculative and not supported by the simulation data.
+  - **Required correction** Clearly label this as speculation and distinguish it from the simulation-based findings.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (quantitative comparison to experiment), R1-M2 (generality claim), R1-M3 (mechanistic explanation of division of labor), R1-M4 (parameter sensitivity).
+- **Assessment against Nature-style criteria** Originality: The work addresses a genuine gap in understanding the molecular mechanism of Tau diffusion, and the subdomain-resolved perspective is a novel contribution. Scientific importance: The question of how IDPs reconcile stable binding with rapid diffusion is of broad significance for understanding protein-polymer interactions. Interdisciplinary readership: The work bridges biophysics, cell biology, and computational chemistry, and should appeal to a broad audience. Technical soundness: The CG-MD approach is appropriate, but the lack of parameter sensitivity analysis and the simplified model limit confidence in quantitative claims. Readability for nonspecialists: The manuscript is generally well-written and accessible, though some technical details in the methods could be clarified for a broader audience.
+- **Recommendation posture** Supportive if technical concerns are resolved. The core conceptual framework is valuable and the simulation approach is appropriate, but the quantitative claims need strengthening and the generality claim needs tempering or additional support.
 
 ## Risk / unsupported claims
-- The claim that PRRs act as "persistent anchors" while MT-binding repeats contribute "most of the net translational displacement" is unsupported without quantitative subdomain motion data.
-- The claim that "electrostatic perturbations primarily altered the dynamics of the directly perturbed domain" is unsupported without perturbation-specific results.
-- The claim that "neutralizing the beta-tubulin tails had the strongest effect" is unsupported without comparative data across perturbations.
-- The claim that "Tau segments transiently wrap around individual CTTs" is unsupported without structural or temporal definitions and evidence.
-- The general statement that the findings "illustrate how multivalent intrinsically disordered proteins can reconcile persistent substrate association with efficient one-dimensional exploration" is a reasonable interpretation but is not independently verifiable from the abstract.
+- The claim of reproducing experimental diffusion coefficients to within 2.5-fold is not fully supported due to ionic strength mismatch and lack of error analysis.
+- The claim of a general framework for multivalent IDP diffusion is not supported by the single-system, simplified-model evidence presented.
+- The mechanistic interpretation of PRR as anchor and MTBR as translational driver is descriptive rather than explanatory without additional trajectory analysis.
+- The speculation about kiss-and-hop behavior in neurons is unsupported by the simulation data and should be clearly labeled as hypothesis.

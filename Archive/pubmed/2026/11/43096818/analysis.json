@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43096818",
+  "title": "Phosphorylation Alters Long-Range Intramolecular Interactions in Tau.",
+  "authors": "Fan, Yujing; Schick, Sarah C; Brue, Christopher R; Venkatesh, Yarra; Petersson, E James; Rhoades, Elizabeth",
+  "journal": "The journal of physical chemistry. B",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 8,
+  "one_liner_zh": "该研究结合smFRET和粗粒化分子动力学模拟，揭示磷酸化通过改变Tau蛋白NTD与PRR/MTBR间的长程静电相互作用来调控其构象，属于无序蛋白内部互作机制建模，虽非典型PPI但机制可迁移至IDR介导的互作研究。",
+  "abstract": "Tau is an intrinsically disordered microtubule-associated protein with a role in modulating microtubule stability and growth in the axons of neurons. In Alzheimer's disease and other tauopathies, tau forms fibrillar aggregates. Phosphorylation within tau's proline rich region (PRR) is widely used as a biomarker in disease, but also has an important role in regulating tau's functional interactions with tubulin and microtubules. Here, we use a \"hyperphosphorylated\" tau phosphomimic to investigate how intramolecular electrostatic interactions between tau's N-terminal domain (NTD) and its PRR and microtubule binding region (MTBR) are impacted by phosphorylation. We use single-molecule Forster resonance energy transfer (smFRET) to characterize the interaction between the NTD and the PRR/MTBR in unmodified and 'hyperphosphorylated' tau. We find that phosphomimics in the PRR diminish long-range intramolecular electrostatic interactions between the NTD and PRR/MTBR. Donor lifetime analysis of smFRET bursts reveals fast (ns to mus) dynamics between the NTD and PRR/MTBR that are screened with increasing salt. Coarse-grained molecular dynamics simulations demonstrate that ionic screening shifts the NTD-PRR from compact to expanded conformational ensembles. Overall, our findings suggest that PRR phosphorylation may contribute to regulation of tau function by reshaping electrostatically driven interactions with the NTD.",
+  "abstract_zh": "Tau是一种 intrinsically disordered 微管相关蛋白，在神经元轴突中调节微管稳定性和生长方面发挥作用。在阿尔茨海默病及其他 tau蛋白病中，tau形成纤维状聚集体。tau的脯氨酸富集区（PRR）内的磷酸化在疾病中广泛用作生物标志物，但在调节tau与微管蛋白及微管的功能性相互作用中也具有重要作用。在此，我们使用一种“过度磷酸化”的tau磷酸化模拟物，研究tau的N端结构域（NTD）与其PRR及微管结合区（MTBR）之间的分子内静电相互作用如何受磷酸化影响。我们采用单分子福斯特共振能量转移（smFRET）来表征未修饰和“过度磷酸化”tau中NTD与PRR/MTBR之间的相互作用。我们发现，PRR中的磷酸化模拟物减弱了NTD与PRR/MTBR之间的长程分子内静电相互作用。smFRET脉冲的供体寿命分析揭示了NTD与PRR/MTBR之间的快速（纳秒至微秒）动力学，这些动力学随盐浓度增加而被屏蔽。粗粒化分子动力学模拟表明，离子屏蔽将NTD-PRR从紧凑构象集合转变为扩展构象集合。总体而言，我们的发现表明，PRR磷酸化可能通过重塑与NTD的静电驱动相互作用，参与调节tau功能。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43096818/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43096818/",
+  "paper_page_path": "papers/pubmed/43096818/index.html"
+}

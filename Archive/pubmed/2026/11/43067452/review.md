@@ -1,0 +1,68 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract, without access to full methods, figures, or supplementary data
+- **Shared manuscript claim summary** The authors report all-atom molecular dynamics simulations of DNAJB6b showing progressive oligomerization involving the S/T and G/F domains, preservation of J-domain autoinhibition, a mechanistic link between oligomerization and substrate binding via the S/T domain, and trimer conformations with hydrodynamic radii matching experimental values near the critical micelle concentration.
+- **Visible evidence base** Abstract text only; no methods, simulation parameters, force fields, convergence criteria, or experimental data are provided
+- **Missing materials affecting confidence** Full methods, simulation setup and validation, force field parameters, system size and timescales, convergence analysis, experimental hydrodynamic radius data and measurement conditions, structural figures, and any statistical analysis
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting computational study linking oligomerization to chaperone function in DNAJB6b. However, the claims as stated cannot be adequately evaluated from the abstract alone. The central mechanistic assertion, that oligomerization and substrate binding share the S/T domain, is plausible but requires substantial supporting evidence from the full manuscript. The comparison to experimental hydrodynamic radii is promising but lacks methodological detail. The study addresses a relevant question in chaperone biology, but the current evidence base is insufficient to establish the case.
+- **Who would be interested in the results, and why** Researchers studying molecular chaperones, particularly the Hsp40/DNAJ family, and those interested in the mechanisms of protein aggregation prevention in neurodegenerative diseases. The potential link between oligomerization and substrate binding would also interest biophysicists studying protein self-assembly and computational biologists developing methods for simulating large oligomeric systems.
+- **Major strengths** The study addresses a mechanistically important question about the relationship between chaperone oligomerization and function. The use of all-atom molecular dynamics to investigate oligomerization is technically ambitious. The comparison of simulated conformations to experimental hydrodynamic radii provides a useful validation approach. The finding that J-domain autoinhibition is preserved during oligomerization is a specific and testable claim.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that DNAJB6b "progressively forms oligomeric assemblies involving the S/T and G/F domains" based on all-atom molecular dynamics simulations
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract provides no information about simulation timescales, system size, force field choice, or how oligomerization was initiated and observed. All-atom simulations of oligomerization are computationally demanding, and the timescales accessible are typically limited. Without details on simulation length, number of replicas, and convergence criteria, it is impossible to assess whether the observed oligomerization is physically meaningful or an artifact of the simulation setup.
+  - **Why it matters** The central claim of the study depends entirely on the reliability of the simulations. If the oligomerization observed is not converged or is force field dependent, the mechanistic conclusions would be unsupported.
+  - **Resolution test** Provide simulation details including total simulation time, number of independent runs, system composition, force field and water model, and demonstrate convergence of oligomer size distributions and domain contacts across replicas.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence strength
+  - **Claim pointer** The claim that "the same S/T domain responsible for oligomer formation also mediates substrate binding, suggesting a mechanistic link between DNAJB6b oligomerization and chaperone function"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract states that the S/T domain is involved in both oligomerization and substrate binding, but no evidence is presented for how substrate binding was assessed in the simulations. It is unclear whether substrate was included in the simulations, whether binding was observed directly, or whether this is inferred from prior experimental data. The mechanistic link is asserted rather than demonstrated.
+  - **Why it matters** This is the key mechanistic claim of the study. If substrate binding was not directly simulated or experimentally validated in the same system, the link between oligomerization and chaperone function remains speculative.
+  - **Resolution test** Clarify whether substrate was present in the simulations and show direct evidence of substrate binding to the S/T domain in oligomeric versus monomeric states, or provide experimental validation of the proposed link.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "the simulated trimer conformations exhibit hydrodynamic radii comparable to the experimental ensemble-average value measured near the critical micelle concentration"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The comparison between simulated and experimental hydrodynamic radii is presented as a validation, but the abstract does not specify how hydrodynamic radii were calculated from the simulations, what experimental method was used, or what the actual values were. The phrase "comparable" is vague and does not indicate the degree of agreement or the uncertainty in either measurement.
+  - **Why it matters** This comparison is used to support the biological relevance of the simulated oligomers. Without quantitative details, the strength of this validation cannot be assessed.
+  - **Resolution test** Provide the calculated and experimental hydrodynamic radius values with uncertainties, describe the method used to compute radii from simulations, and specify the experimental technique and conditions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Abstract background
+  - **Evidence pointer** Abstract, first sentence
+  - **Issue** The abstract does not define what S/T, G/F, and J domains are or their functional roles in DNAJB6b, which may limit accessibility for nonspecialist readers.
+  - **Required correction** Briefly define the domain architecture of DNAJB6b and the function of each domain in one sentence.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Simulation methodology
+  - **Evidence pointer** Abstract, methods description
+  - **Issue** The abstract states "all-atom molecular dynamics simulations" but does not specify the simulation temperature, salt conditions, or whether the simulations were performed on a monomer that self-associates or on preformed oligomers.
+  - **Required correction** Specify the simulation conditions and the initial configuration used for oligomerization studies.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Evidence strength
+  - **Affected element** Experimental comparison
+  - **Evidence pointer** Abstract, final sentence
+  - **Issue** The abstract mentions "critical micelle concentration" but does not explain why this concentration is relevant to DNAJB6b oligomerization or how it relates to physiological conditions.
+  - **Required correction** Provide context for why the critical micelle concentration is the relevant reference point for comparison.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The simulation methodology and convergence must be demonstrated, and the direct evidence for the S/T domain mediating both oligomerization and substrate binding must be provided. R1-M3 requires quantitative detail but is not blocking if the full manuscript provides the missing information.
+
+## Risk / unsupported claims
+- The claim of a mechanistic link between oligomerization and chaperone function via the S/T domain is unsupported from the abstract alone, as no direct evidence of substrate binding in the simulations is presented.
+- The claim that J-domain autoinhibition is "largely preserving" is vague and cannot be evaluated without structural data showing the autoinhibitory conformation over the simulation trajectory.
+- The comparison of simulated trimer hydrodynamic radii to experimental values is unquantified and cannot be assessed without numerical values and methodological details.
+- The statement that oligomerization is "progressive" implies a kinetic process, but no kinetic analysis or time evolution data are described in the abstract.

@@ -1,0 +1,78 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full manuscript, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors use coarse-grained and all-atom molecular dynamics simulations to show that 12E phosphomimetic substitutions in the FUS prion-like domain preserve the global chain conformational ensemble and overall dense-phase interaction capacity while redistributing intermolecular interactions along the sequence, rerouting interactions away from the amyloidogenic fibril-core region, depleting backbone-backbone hydrogen bonds, and destabilizing beta-sheet-rich fibrillar ordering. They propose sequence-patterned cooperative interaction-network remodeling as a microscopic mechanism for aggregation resistance with preserved multivalent interaction capacity.
+- **Visible evidence base** Abstract text only; no figures, tables, methods details, or simulation parameters provided
+- **Missing materials affecting confidence** Full manuscript, simulation methodology details (force fields, system sizes, sampling times, convergence criteria), quantitative results, figures, and any experimental validation
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting mechanistic hypothesis for how phosphomimetic substitutions alter aggregation propensity in FUS PLD. The claim that charge repulsion alone cannot explain the observed behavior, and that interaction-network remodeling is the operative mechanism, is intellectually appealing. However, the abstract provides no quantitative evidence, no methodological detail, and no direct demonstration of the key claims. The central assertions about preserved global conformation and interaction capacity, and about rerouting of interactions, are stated without supporting numbers or statistical measures. As presented, the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying intrinsically disordered proteins, phase separation, and aggregation, particularly those focused on FUS and related ALS-linked proteins. The proposed mechanism of interaction-network remodeling could interest biophysicists and computational chemists working on IDP simulations and on the molecular basis of post-translational modification effects. The potential link to condensate properties and aggregation resistance may also appeal to cell biologists studying stress granules and neurodegeneration.
+- **Major strengths** The conceptual framing is clear and goes beyond a trivial charge-repulsion explanation. The focus on sequence-patterned redistribution of interactions is a nuanced perspective that could offer a generalizable principle. The combination of coarse-grained and all-atom simulations is appropriate for addressing both global and local interaction features.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "12E preserves the global chain conformational ensemble and overall dense-phase interaction capacity while redistributing intermolecular interactions along the sequence"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract states that 12E preserves global conformational ensemble and interaction capacity, but no quantitative measures are given. No radii of gyration, end-to-end distances, interaction energies, or comparison metrics are reported. Without numbers and statistical comparisons to the wild-type system, this claim cannot be evaluated.
+  - **Why it matters** This is the foundational claim of the paper. If the global properties are not truly preserved, the entire narrative of "remodeling without loss of capacity" collapses. The distinction between preservation and modest change is critical and requires quantitative support.
+  - **Resolution test** Provide quantitative values for conformational ensemble descriptors (e.g., Rg distributions, shape anisotropy) and interaction capacities (e.g., total interchain contact energies or numbers) for both wild-type and 12E systems, with error bars and statistical significance tests.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "rerouting interactions away from the amyloidogenic fibril-core region, depleting backbone-backbone hydrogen bonds, and thereby destabilizing beta-sheet-rich fibrillar ordering"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract claims a specific mechanistic pathway from interaction rerouting to hydrogen bond depletion to destabilization of fibrillar ordering. No data are shown for residue-level contact maps, hydrogen bond counts, or fibril stability measures. The causal chain is asserted but not demonstrated.
+  - **Why it matters** This is the central mechanistic claim. Without direct evidence of where interactions are rerouted, how much backbone hydrogen bonding is reduced, and how this correlates with fibril stability, the mechanism remains speculative.
+  - **Resolution test** Show residue-resolved contact probability maps for wild-type and 12E, quantify backbone-backbone hydrogen bond occupancies, and provide free energy or stability measures for fibril-like assemblies in both systems.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** "we combine coarse-grained and all-atom molecular dynamics simulations"
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No methodological details are provided. Force fields, simulation lengths, system compositions, temperature, salt conditions, and convergence criteria are absent. Without this information, the reliability of the simulations cannot be assessed.
+  - **Why it matters** Simulation results are only as credible as the methods used. Different force fields can yield qualitatively different IDP behaviors. The absence of methodological detail prevents any assessment of technical soundness.
+  - **Resolution test** Provide full methods in the manuscript, including force field versions, water models, simulation box sizes, number of chains, equilibration and production times, and convergence checks.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract, "unsaturated Q/Y/S-rich interaction network"
+  - **Issue** The term "unsaturated" is not defined. It is unclear whether this refers to the number of potential interaction sites, the occupancy of those sites, or something else.
+  - **Required correction** Define "unsaturated" explicitly in the context of the interaction network, or use a more standard term such as "partially occupied" or "low-occupancy."
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Generalizability
+  - **Affected element** Claim of general principle
+  - **Evidence pointer** Abstract, "suggesting a physical principle for regulating IDP function"
+  - **Issue** The abstract extrapolates from a single system (FUS PLD with 12E substitutions) to a general physical principle. This is a large conceptual leap without comparative evidence from other IDPs or other modification patterns.
+  - **Required correction** Soften the language to indicate that this is a hypothesis to be tested in other systems, or provide comparative simulations for at least one additional IDP or modification pattern.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Experimental context
+  - **Affected element** Connection to experimental observations
+  - **Evidence pointer** Abstract, "phosphorylation regulates the phase behavior"
+  - **Issue** The abstract does not mention any comparison to experimental data on phosphorylated FUS. It is unclear whether the simulation results are consistent with known experimental observations.
+  - **Required correction** Add a sentence in the abstract or introduction noting agreement or disagreement with relevant experimental findings on FUS phosphorylation.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, mechanistic evidence, and methodological detail means the core claims are currently unsupported.
+- **Assessment against Nature-style criteria** 
+  - Originality: The idea of interaction-network remodeling as opposed to simple charge repulsion is somewhat original and could be a valuable contribution if substantiated.
+  - Scientific importance: The topic is of interest to the IDP and phase separation communities, but the importance of this specific finding is not yet clear from the abstract.
+  - Interdisciplinary readership: The work could appeal to biophysicists, computational chemists, and cell biologists, but the abstract is written in a specialized manner that may limit broader accessibility.
+  - Technical soundness: Cannot be assessed from the abstract alone. The lack of methodological detail is a significant concern.
+  - Readability for nonspecialists: The abstract is dense and uses specialized terminology without sufficient context. It is not accessible to a broad scientific audience.
+- **Recommendation posture** Currently not established from the provided evidence. The hypothesis is interesting and worth pursuing, but the abstract alone does not provide sufficient quantitative or methodological support for the central claims. Supportive if technical concerns are resolved with full data and methods.
+
+## Risk / unsupported claims
+- The claim that 12E preserves the global chain conformational ensemble is unsupported without quantitative conformational data.
+- The claim that overall dense-phase interaction capacity is preserved is unsupported without interaction energy or contact number data.
+- The claim that interactions are rerouted away from the fibril-core region is unsupported without residue-resolved contact maps.
+- The claim that backbone-backbone hydrogen bonds are depleted is unsupported without hydrogen bond occupancy data.
+- The claim that beta-sheet-rich fibrillar ordering is destabilized is unsupported without fibril stability measures.
+- The claim of a general physical principle for IDP regulation is not supported by evidence from a single system.
+- The methodological reliability of the simulations is not assessable from the abstract.

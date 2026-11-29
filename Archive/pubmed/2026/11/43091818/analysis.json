@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43091818",
+  "title": "Form and Function in Flux: Molecular Ensembles from Structure to Therapy.",
+  "authors": "Patarca, Roberto; Haseltine, William Alan",
+  "journal": "International journal of molecular sciences",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-22",
+    "end": "2026-11-28"
+  },
+  "score": 5,
+  "one_liner_zh": "这是一篇关于分子构象集合体（含蛋白质/RNA等）与功能关系的叙述性综述，强调结构动态和互作状态，但未聚焦无序蛋白/IDR或具体PPI机制建模，且无AI/物理模拟方法贡献，仅部分涉及互作状态与治疗，故为中档。",
+  "abstract": "Molecular structure, revealed by crystallography, cryo-electron microscopy, imaging, and prediction, remains foundational to biology and drug design, yet function also depends on how structures flex, adapt, and interact. Proteins and RNA populate alternative conformations and binding states, while chromatin, membranes, glycans, metabolites, water, ions, and biominerals vary in composition and organization. This narrative review treats form and function as interdependent properties of molecular ensembles: structure constrains which states are accessible, whereas regulatory inputs, partners, and cellular environments determine which states are occupied, exchanged, and used. Without assuming a shared physical mechanism, we compare these systems and propose a cross-class evidence map that links each claimed state variable to its regulatory input, matched measurement, causal test, and organismal or clinical outcome. Examples from cancer, neurodegeneration, infection, and metabolic disease show how specific states become dysregulated, and why restored binding, assembly, or imaging readouts need not indicate functional recovery. Therapies are compared by primary mode of action-direct state modulation, target-abundance reduction, or genetic and RNA-level correction-with clinical successes, failures, and safety limits reported separately. The synthesis identifies where measurement methods must advance to resolve interrelated ensembles in native contexts and to determine when targeting them yields meaningful patient benefit.",
+  "abstract_zh": "分子结构，通过晶体学、冷冻电子显微镜、成像和预测揭示，仍然是生物学和药物设计的基础，但功能还取决于结构如何弯曲、适应和相互作用。蛋白质和RNA占据替代构象和结合状态，而染色质、膜、聚糖、代谢物、水、离子和生物矿物在组成和组织上各不相同。这篇叙述性综述将形态和功能视为分子集合体的相互依赖属性：结构约束了哪些状态是可及的，而调控输入、伙伴和细胞环境决定了哪些状态被占据、交换和利用。在不假设共享物理机制的前提下，我们比较这些系统，并提出一个跨类别证据图谱，将每个声称的状态变量与其调控输入、匹配测量、因果测试以及生物体或临床结果联系起来。来自癌症、神经退行性疾病、感染和代谢疾病的例子展示了特定状态如何失调，以及为什么恢复结合、组装或成像读数不一定表明功能恢复。治疗按主要作用模式进行比较——直接状态调节、靶标丰度降低或遗传和RNA水平校正——并分别报告临床成功、失败和安全限制。综合分析确定了测量方法必须在哪些方面取得进展，以解析天然环境中的相互关联集合体，并确定靶向它们何时能带来有意义的患者获益。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43091818/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43091818/",
+  "paper_page_path": "papers/pubmed/43091818/index.html"
+}

@@ -1,0 +1,85 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors map predicted disorder onto human protein isoforms at exon and codon resolution, and report that alternatively spliced exons are more disordered than constitutive exons across all protein classes; splicing tends to add or remove disordered segments at IDR ends as modular units; splicing-variable disorder is compositionally distinct from shared disorder; apparent evolutionary loss of disorder reflects inter-family differences; exons with poorly conserved splice sites encode more disorder with composition resembling young genes.
+- **Visible evidence base** Abstract text only; no quantitative results, statistical tests, datasets, or methodological details are available
+- **Missing materials affecting confidence** Full manuscript, methods, all figures and tables, supplementary information, statistical analyses, and data availability statements
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting and broad claim about the relationship between alternative splicing and intrinsically disordered regions in human proteins. The central observations, if robustly supported, could be of value to researchers studying splicing, protein evolution, and disorder-function relationships. However, the abstract alone provides no quantitative evidence, no description of the prediction method, no statistical framework, and no validation of the key claims. The strength of the conclusions cannot be assessed from the supplied material, and several statements appear to require substantial supporting analysis that is not visible here.
+- **Who would be interested in the results, and why** Researchers in RNA biology and alternative splicing, protein biophysics and disorder prediction, evolutionary genomics, and human genetics would be interested. The claim that splicing treats disorder as a modular and evolvable layer could inform studies of isoform-specific function, regulatory evolution, and the origins of novel protein features.
+- **Major strengths** The question is clearly framed and addresses a gap in understanding how splicing and disorder interact. The proposed analytical approach, comparing isoforms at exon and codon resolution, is conceptually sensible. The abstract makes specific and testable claims, including a distinction between modular addition or removal versus internal cutting, and a compositional difference between splicing-variable and shared disorder.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that alternatively spliced exons are more disordered than constitutive exons in every class of protein.  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The abstract states this finding as a universal result across all protein classes, but no statistical measures, effect sizes, or class-level breakdowns are provided. It is unclear how disorder was predicted, what threshold was used, how exon classification was performed, and how confounders such as exon length, GC content, or gene expression level were handled.  
+  - **Why it matters** A claim of universality across all protein classes requires rigorous statistical testing and correction for multiple comparisons. Without visible evidence, the claim cannot be evaluated for robustness or biological meaning.  
+  - **Resolution test** Provide the full methods and results, including per-class effect sizes, confidence intervals, and multiple-testing corrections. Show that the finding holds after controlling for relevant covariates.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that splicing usually changes IDRs at their ends, adding or removing disordered segments as modular units rather than cutting through them.  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The abstract does not define what constitutes a modular unit, how boundaries were determined, or what fraction of events fall into each category. The distinction between end modification and internal cutting is central to the conceptual message, but no quantitative support is visible.  
+  - **Why it matters** This claim underpins the modularity interpretation. If the classification is subjective or the majority is not large, the conclusion would be substantially weakened.  
+  - **Resolution test** Provide a clear operational definition of modular versus cutting events, the distribution of event types, and a sensitivity analysis showing the result is robust to parameter choices.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that the apparent loss of disorder over gene evolution reflects differences between protein families rather than change within them.  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** This is a strong evolutionary statement, but no phylogenetic method, branch model, or family-level analysis is described. It is unclear how disorder was traced along a tree, how family boundaries were defined, and how within-family change was measured.  
+  - **Why it matters** The conclusion directly contradicts a naive expectation of within-lineage loss and requires a careful comparative framework. Without visible methods, the claim is not assessable.  
+  - **Resolution test** Describe the phylogenetic approach, show family-level and within-family results separately, and provide statistical support for the distinction.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that exons with poorly conserved splice sites encode more disorder than other exons of the same gene, with a composition resembling that of young genes.  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The definition of poorly conserved splice sites, the threshold for conservation, and the comparison to young genes are not specified. The compositional resemblance is stated without quantitative support.  
+  - **Why it matters** This claim links splicing conservation to disorder content and evolutionary novelty. Without clear definitions and statistical comparisons, the finding cannot be interpreted.  
+  - **Resolution test** Provide conservation metrics, thresholds, and compositional analyses with appropriate statistical tests.  
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Readability for nonspecialists  
+  - **Affected element** Abstract framing  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract uses terms such as modular units and evolvable layer without defining them in a way accessible to a broad readership.  
+  - **Required correction** Briefly define these terms or rephrase to make the conceptual claims more accessible.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Scientific importance  
+  - **Affected element** Contextualization  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract does not state how these findings change current understanding beyond what is already known about splicing and disorder.  
+  - **Required correction** Add a sentence that explicitly frames the advance relative to prior work.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Technical soundness  
+  - **Affected element** Disorder prediction  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract refers to predicted disorder but does not specify the predictor or its accuracy.  
+  - **Required correction** Name the predictor and cite validation or benchmarking in the full manuscript.  
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4. The abstract provides no quantitative or methodological support for any of the four central claims. Without the full manuscript, the case is not established.
+- **Assessment against Nature-style criteria**  
+  - Originality: The question of how splicing edits IDRs is not entirely new, but the specific framing of modularity and the evolutionary distinction between family-level and within-family change could be original. This cannot be fully assessed from the abstract.  
+  - Scientific importance: If the claims hold, the work could be important for understanding isoform diversity and disorder evolution. The importance is plausible but not demonstrated.  
+  - Interdisciplinary readership: The topic bridges splicing, protein biophysics, and evolution, which could attract a broad audience. The abstract is written in a way that is largely accessible.  
+  - Technical soundness: Not assessable from the abstract. The absence of any quantitative detail is a major limitation.  
+  - Readability for nonspecialists: The abstract is generally readable, though some terms could be clarified.  
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents interesting hypotheses, but the absence of methods, results, and statistical support means the claims cannot be evaluated. A supportive recommendation would require the full manuscript to address the technical concerns listed above.
+
+## Risk / unsupported claims
+- The claim that alternatively spliced exons are more disordered than constitutive exons in every protein class is unsupported without statistical evidence.
+- The claim that splicing modifies IDRs at their ends as modular units is unsupported without an operational definition and event distribution.
+- The claim that apparent disorder loss reflects inter-family rather than intra-family differences is unsupported without a phylogenetic analysis.
+- The claim that exons with poorly conserved splice sites encode more disorder with young-gene-like composition is unsupported without conservation thresholds and compositional statistics.
+- The general statement that splicing treats disorder as a modular, evolvable layer is an interpretation that extends beyond the visible evidence.

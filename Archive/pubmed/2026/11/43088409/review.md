@@ -1,0 +1,98 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, main text, figure legends, tables, references)
+- **Assessment boundary** Scientific content, technical soundness, and clarity of the review as presented; no assessment of editorial fit or publication decision
+- **Shared manuscript claim summary** The manuscript is a narrative review comparing recombinant expression systems and molecular strategies for producing difficult-to-express parasite proteins, with emphasis on linking target features to construct and host choices, and on distinguishing parasite-specific evidence from general recombinant-protein findings. It also discusses structural biology applications and computational tools, and provides guidance on quality checks before functional or structural conclusions.
+- **Visible evidence base** Abstract, introduction, sections 2–7, tables 1–3, figures 1–3 (legends only), reference list (numbers cited but full list not provided)
+- **Missing materials affecting confidence** Full reference list, figure images, table contents, any supplementary materials, and author responses to prior reviews
+
+## Reviewer
+- **Overall assessment** This is a well-structured and thoughtfully written review that addresses a genuine and practical problem in parasite protein production. The authors are careful to distinguish between evidence derived from parasite-specific studies and that from general recombinant-protein research, which is a notable strength. The review is comprehensive in scope, covering expression hosts, construct design, fusion partners, chaperones, and computational tools, and it consistently emphasizes the need for experimental validation. However, the manuscript would benefit from a more critical and quantitative synthesis of the literature, clearer guidance on decision-making when multiple strategies are available, and a more explicit discussion of limitations and failure rates. The absence of the full reference list and figure content limits a complete assessment of evidence quality and visual clarity.
+- **Who would be interested in the results, and why** Researchers in molecular parasitology, protein biochemistry, and structural biology who work on recombinant production of parasite proteins for functional, structural, or translational studies. The review is also relevant to those developing expression strategies for other difficult-to-express eukaryotic proteins, as many principles are transferable. The practical, target-focused approach will appeal to graduate students and postdocs entering the field, as well as to established investigators seeking a comparative overview of available options.
+- **Major strengths** 1. Clear and consistent distinction between parasite-specific evidence and general recombinant-protein findings, which enhances the reliability of the recommendations. 2. Comprehensive coverage of expression systems, from bacterial to cell-free, with balanced discussion of advantages and limitations. 3. Emphasis on linking target features (e.g., disordered regions, transmembrane segments, PTM requirements) to initial construct and host choices, providing a practical framework. 4. Appropriate caution regarding computational predictions, clearly stating they are hypothesis-generating tools, not substitutes for experimental validation. 5. Use of experimentally determined Plasmodium falciparum structures to illustrate complementary structural methods, with correct identification of the ribosome as a parasite-derived complex rather than a recombinant product.
+- **Major Concerns**  
+  - **R1-M1**  
+    - **Severity** Major  
+    - **Blocking** No  
+    - **Axis** Evidence quality and synthesis  
+    - **Claim pointer** The review states that "codon harmonization is a related but distinct approach that seeks to preserve aspects of the relative translation-rate pattern of the native coding sequence rather than simply replacing less-preferred codons with host-preferred alternatives" and that "the literature on codon usage and recombinant membrane-protein production also indicates that synonymous-sequence design can be considered alongside transcriptional regulation and other expression variables."  
+    - **Evidence pointer** Section 4.1, location not provided  
+    - **Concern** The discussion of codon harmonization versus optimization is descriptive but does not critically evaluate the evidence for or against each approach in the context of parasite proteins. The authors note that "neither approach is universally superior," but they do not provide a comparative analysis of studies that have directly tested these strategies on parasite targets. The claim that "the outcome depends on the target sequence, host, and design method" is reasonable but under-supported by specific examples or data.  
+    - **Why it matters** Readers seeking practical guidance on whether to use codon optimization or harmonization for a particular parasite gene will not find a clear evidence-based recommendation. The review risks being seen as a list of options without a decision framework.  
+    - **Resolution test** Provide a comparative summary of published studies (parasite-specific if available) that have tested codon optimization versus harmonization, including outcomes on expression level, solubility, and activity. If such studies are scarce, state this explicitly and suggest criteria for choosing between approaches based on target features.  
+  - **R1-M2**  
+    - **Severity** Major  
+    - **Blocking** No  
+    - **Axis** Technical soundness and practical applicability  
+    - **Claim pointer** The review states that "Leishmania tarentolae is a eukaryotic platform used for recombinant protein expression and has been proposed as an alternative to bacterial, yeast, and mammalian hosts" and that "its trypanosomatid background may make it worth testing for selected targets, but the available evidence does not establish that it consistently improves solubility, structure, or activity for parasite proteins."  
+    - **Evidence pointer** Section 3.5, location not provided  
+    - **Concern** The section on L. tarentolae is brief and does not provide a critical assessment of the evidence base. The authors correctly note that results from viral-vaccine production or unrelated targets should not be treated as direct evidence, but they do not cite or discuss any parasite-specific studies that have used L. tarentolae, nor do they address potential limitations such as glycosylation differences, protease activity, or the availability of genetic tools. The claim that it "may be worth testing" is vague and does not help the reader decide when to consider this host.  
+    - **Why it matters** L. tarentolae is often promoted as a promising host for kinetoplastid proteins, but without a critical evaluation of its actual track record, readers may over- or under-estimate its utility. The review should provide a balanced, evidence-based assessment to guide host selection.  
+    - **Resolution test** Add a summary of published parasite proteins expressed in L. tarentolae, including success rates, yields, and any reported issues with folding or PTMs. If the literature is sparse, state this and suggest criteria for when L. tarentolae might be a reasonable choice compared to other eukaryotic hosts.  
+  - **R1-M3**  
+    - **Severity** Major  
+    - **Blocking** No  
+    - **Axis** Completeness and balance  
+    - **Claim pointer** The review states that "computational tools can help prioritize constructs for experimental testing by identifying candidate domains, regions of uncertain structure, and sequence features associated with solubility or aggregation" and that "their outputs depend on the prediction task, training data, and target; they do not establish that a construct will express as a soluble, active protein."  
+    - **Evidence pointer** Section 4.6, location not provided  
+    - **Concern** The section on computational tools is largely descriptive and does not critically evaluate the performance or limitations of specific tools (e.g., AlphaFold, solubility predictors) in the context of parasite proteins. The authors mention pLDDT scores but do not discuss how these scores have been validated for parasite proteins, many of which have low sequence identity to proteins in training sets. The claim that "low-confidence regions should not be deleted solely based on their scores" is sensible but is not supported by examples or a discussion of when such deletions might be justified.  
+    - **Why it matters** Computational tools are increasingly used in construct design, and readers need guidance on their reliability and limitations, especially for under-studied parasite proteins. Without a critical evaluation, the review may inadvertently encourage over-reliance on predictions.  
+    - **Resolution test** Provide a critical assessment of the evidence for or against using specific computational tools for parasite protein construct design, including any benchmarks or case studies. Discuss known failure modes and suggest how to combine predictions with experimental screening.  
+  - **R1-M4**  
+    - **Severity** Major  
+    - **Blocking** No  
+    - **Axis** Evidence quality and synthesis  
+    - **Claim pointer** The review states that "three experimentally determined Plasmodium falciparum structures illustrate the use of different methods" and lists the dihydrofolate reductase–thymidylate synthase complex (X-ray, PDB 1J3I), the PFE0790c BolA-like protein (NMR, PDB 2KDN), and the cytoplasmic 80S ribosome (cryo-EM, PDB 3J7A).  
+    - **Evidence pointer** Section 5.1, location not provided  
+    - **Concern** The three examples are presented as illustrations of complementary methods, but the authors do not discuss the specific challenges overcome in each case, nor do they explain why these particular structures were chosen. The ribosome example is correctly identified as not being a recombinant product, but the authors do not use this contrast to draw broader lessons about when recombinant expression is or is not the appropriate route.  
+    - **Why it matters** The examples are intended to guide readers on method selection, but without context on the difficulties encountered and how they were addressed, the illustrations are of limited practical value.  
+    - **Resolution test** Expand the discussion of each example to include the expression system used, the main challenges (e.g., solubility, stability, complex assembly), and how they were overcome. Use the ribosome example to discuss when native purification or other approaches may be preferable to recombinant expression.
+- **Minor Comments**  
+  - **R1-m1**  
+    - **Severity** Minor  
+    - **Axis** Clarity and precision  
+    - **Affected element** Section 2.2, statement on intrinsically disordered regions  
+    - **Evidence pointer** Section 2.2, location not provided  
+    - **Issue** The statement "Intrinsically disordered regions can contribute to protein interactions and regulation, but their presence may complicate the production and characterization of some recombinant targets" is somewhat redundant with the preceding paragraph and could be more concise.  
+    - **Required correction** Consider merging this statement with the preceding discussion to avoid repetition and improve flow.  
+  - **R1-m2**  
+    - **Severity** Minor  
+    - **Axis** Completeness  
+    - **Affected element** Section 3.6, cell-free protein synthesis  
+    - **Evidence pointer** Section 3.6, location not provided  
+    - **Issue** The section on cell-free systems mentions "Leishmania-derived cell-free systems have also been investigated as an option for selected kinetoplastid targets" but does not provide any details or citations.  
+    - **Required correction** Add a brief description of the reported findings or state that the evidence is limited and requires further evaluation.  
+  - **R1-m3**  
+    - **Severity** Minor  
+    - **Axis** Clarity and precision  
+    - **Affected element** Section 4.5, promoter selection  
+    - **Evidence pointer** Section 4.5, location not provided  
+    - **Issue** The statement "Generally, these promoters produce abundant messenger RNA, leading to rapid translation and high protein accumulation" is vague and could be misinterpreted as a universal claim.  
+    - **Required correction** Specify which promoters are being referred to and note that the relationship between mRNA levels and protein yield is not always linear.  
+  - **R1-m4**  
+    - **Severity** Minor  
+    - **Axis** Completeness  
+    - **Affected element** Section 5.2, computational drug discovery  
+    - **Evidence pointer** Section 5.2, location not provided  
+    - **Issue** The section mentions "machine-learning methods may also rank compounds for testing" but does not discuss any specific methods or their limitations.  
+    - **Required correction** Add a brief description of the types of machine-learning approaches used and note the need for independent validation.  
+  - **R1-m5**  
+    - **Severity** Minor  
+    - **Axis** Clarity and precision  
+    - **Affected element** Section 6, current limitations  
+    - **Evidence pointer** Section 6, location not provided  
+    - **Issue** The statement "An important priority to consider before scaling up production should be to compare candidate constructs and expression conditions" is grammatically awkward.  
+    - **Required correction** Rephrase to "A key priority before scaling up production is to compare candidate constructs and expression conditions."  
+  - **R1-m6**  
+    - **Severity** Minor  
+    - **Axis** Completeness  
+    - **Affected element** Section 7, conclusions  
+    - **Evidence pointer** Section 7, location not provided  
+    - **Issue** The conclusion mentions "more consistent reporting of both successful and unsuccessful expression attempts" but does not suggest how this might be achieved (e.g., journals, databases).  
+    - **Required correction** Add a brief suggestion for how the field could improve reporting, such as through standardized protocols or community databases.
+
+## Risk / unsupported claims
+- The claim that "codon harmonization" preserves "relative translation-rate pattern" is presented as established, but the review does not provide specific evidence or examples to support this for parasite proteins. This is a general claim that may not hold universally.
+- The statement that "Leishmania tarentolae has been developed as a recombinant expression platform" is supported by a citation, but the review does not provide any parasite-specific examples or data, making the practical utility of this host unassessable from the provided material.
+- The assertion that "computational tools can help prioritize constructs" is reasonable, but the review does not provide evidence of their predictive accuracy for parasite proteins, which are often under-represented in training datasets.
+- The three structural examples (PDB 1J3I, 2KDN, 3J7A) are cited, but the review does not discuss the expression systems or challenges involved, so the reader cannot assess the relevance of these examples to the stated purpose.
+- The review states that "no single expression platform or optimization method can be expected to provide a reliable solution for every difficult-to-express parasite protein," which is a reasonable conclusion, but it is not supported by a systematic comparison of success rates across platforms.
