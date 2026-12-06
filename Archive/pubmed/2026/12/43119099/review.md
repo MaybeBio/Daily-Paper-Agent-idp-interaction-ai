@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors present an XL-MS-informed integrative computational workflow, termed INTEGRATOR, combining available structural information, AlphaFold-based subunit models, molecular docking, and coarse-grained AWSEM MD refinement to produce a structural model of the S. cerevisiae INO80 complex. The model reportedly resolves the spatial and dynamic organization of the ARP8, ARP5, NHP10, and RVB1/2 modules, including a previously uncharacterized NHP10 module, and is consistent with crosslinking constraints used during construction. The authors further claim that the workflow is generalizable to other large, flexible protein assemblies and can predict the role of disordered modules in recruiting dynamic components.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data were supplied
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods description, crosslinking data, model validation metrics, and any comparison to existing structural data; without these, the central claims cannot be independently assessed
+
+## Reviewer
+- **Overall assessment** The abstract describes a potentially valuable integrative modeling approach for a biologically important complex, and the focus on the previously uncharacterized NHP10 module is timely. However, the abstract alone provides insufficient detail to evaluate the technical soundness of the workflow, the quality of the resulting model, or the strength of the validation. Several claims, particularly regarding the predictive role of disordered modules and the generalizability of the framework, appear to exceed what can be supported by the evidence described. The work may be of interest to the structural biology and chromatin remodeling communities, but the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Structural biologists studying large multi-subunit complexes, particularly those using integrative approaches combining crosslinking mass spectrometry and molecular simulation; researchers in the chromatin remodeling field interested in INO80 architecture and function; method developers in computational structural biology seeking workflows for flexible assemblies.
+- **Major strengths** The abstract addresses a significant gap in understanding INO80 architecture, specifically the dynamic NHP10 module. The proposed workflow integrates multiple complementary data types, which is a sensible strategy for flexible complexes. The emphasis on experimentally guided modeling and the potential generalizability of the approach are conceptually appealing.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The resulting structural model agrees with crosslinking constraints used during model construction and highlights the architecture of the previously uncharacterized NHP10 module.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that the model agrees with crosslinking constraints, but this agreement is not quantified. No metrics such as violation rates, distance thresholds, or comparison to a null model are provided. Furthermore, the use of the same constraints for model construction and validation is circular unless an independent test set was employed.
+  - **Why it matters** Without quantitative validation metrics and an independent assessment strategy, the reader cannot determine whether the model is genuinely informative or merely overfit to the input data. This is a core issue for any integrative modeling study.
+  - **Resolution test** Provide quantitative crosslinking satisfaction statistics, including violation counts and distances, and demonstrate that the model outperforms a randomized or decoy model set. If possible, include an independent validation set of crosslinks not used in construction.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The resulting models provide a framework for further structural and functional investigation. Our findings demonstrate that integrative modeling can predict the role of highly disordered protein complexes, such as the NPH10 module, in recruiting other dynamic modules into large protein assemblies.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim that the model can predict the role of the NHP10 module in recruiting other modules is a functional assertion that goes beyond structural description. No functional experiments, mutational analysis, or dynamical simulations supporting this recruitment role are described in the abstract. The word "predict" is used, but the basis for this prediction is unclear.
+  - **Why it matters** This claim elevates the work from a structural model to a functional hypothesis. Without supporting evidence, the statement risks overinterpretation and may mislead readers about the level of functional insight provided.
+  - **Resolution test** Clarify whether the recruitment role is a hypothesis derived from the model or a tested conclusion. If the former, rephrase as a hypothesis. If the latter, provide experimental or simulation-based evidence in the full manuscript.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Generalizability
+  - **Claim pointer** The workflow offers a generalizable framework for predicting the architecture of other complex and heterogeneous molecular machines.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract presents INTEGRATOR as a generalizable framework, but only a single application to INO80 is described. No evidence is provided that the workflow has been tested on other complexes or that its parameters and steps are transferable without significant re-tuning.
+  - **Why it matters** Generalizability is a strong claim that requires demonstration across multiple systems. Without such evidence, the statement is speculative and may overstate the utility of the method.
+  - **Resolution test** Either provide additional case studies in the full manuscript or temper the claim to indicate that the framework is designed for general use but has been demonstrated on one system.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Workflow name and description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The acronym INTEGRATOR is defined, but the components of the workflow are listed without detail on how they are integrated. The phrase "experimentally guided" is used, but the specific experimental inputs beyond XL-MS are not enumerated.
+  - **Required correction** Briefly specify which experimental data types are used and how they are weighted or combined in the modeling pipeline.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** "NPH10 module" versus "NHP10 module"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract uses both "NPH10" and "NHP10" spellings. This inconsistency is confusing and may reflect a typographical error.
+  - **Required correction** Standardize the spelling to "NHP10" throughout the abstract and manuscript.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Software availability
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract introduces INTEGRATOR as a workflow package but does not state whether the code, parameters, or input files are publicly available.
+  - **Required correction** Add a statement on data and code availability, including a repository link or accession number.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (lack of quantitative validation and circularity concern) and R1-M2 (unsupported functional claim) are the primary technical failings. R1-M3 is a secondary issue regarding scope of claims.
+- **Assessment against Nature-style criteria** Originality: The integrative approach is not entirely novel, as similar strategies exist, but the specific application to the NHP10 module may offer new insight. Scientific importance: The INO80 complex is biologically significant, and resolving its architecture is valuable. Interdisciplinary readership: The work bridges structural biology, computational biology, and chromatin biology, which could attract a broad audience. Technical soundness: Cannot be assessed from the abstract; the lack of validation details is a major concern. Readability for nonspecialists: The abstract is reasonably clear but uses jargon without sufficient context for a general reader.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially useful workflow and a biologically relevant model, but the absence of quantitative validation, the circularity concern, and the unsupported functional claim prevent a supportive recommendation. The authors should address these issues in the full manuscript and resubmit for a complete review.
+
+## Risk / unsupported claims
+- The claim that the model "agrees with crosslinking constraints" is unquantified and potentially circular.
+- The claim that the model can "predict the role" of the NHP10 module in recruiting other modules is unsupported by any functional evidence described.
+- The claim that the workflow is "generalizable" to other complexes is not demonstrated.
+- The statement that the model "highlights the architecture" of the NHP10 module is plausible but cannot be verified without structural figures or coordinates.

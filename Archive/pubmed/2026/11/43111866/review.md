@@ -1,0 +1,84 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the supplied abstract; no figures, tables, methods, or supplementary material were provided
+- **Shared manuscript claim summary** The authors use residue-level coarse-grained simulations of complex coacervates formed by prothymosin alpha with four cationic partners to show that equilibrium observables are reproduced, but that dynamics are accelerated and require a composition-specific, observable-dependent, and phase-dependent time-rescaling factor that is not transferable. They further report a correlation between the required time rescaling and protein interaction energy, which they interpret as evidence for internal friction arising from protein-protein interactions.
+- **Visible evidence base** Abstract text only; no numerical data, simulation details, or experimental comparisons are visible
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, simulation protocols, force field parameters, analysis methods, and experimental data sources
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually important and timely question about the validity of time rescaling in coarse-grained simulations of biomolecular condensates. The central finding, that equilibrium agreement does not guarantee dynamic fidelity and that time rescaling is not universal, is valuable and likely of broad interest. However, the abstract alone provides insufficient detail to assess the robustness of the methods, the statistical significance of the results, or the strength of the proposed internal friction interpretation. The claim of a correlation between time rescaling and interaction energy is intriguing but under-specified. The work appears potentially significant, but the evidence base provided is too limited to establish the case.
+- **Who would be interested in the results, and why** Researchers in computational biophysics, particularly those developing and using coarse-grained models for intrinsically disordered proteins and biomolecular condensates. The findings are also relevant to experimentalists studying phase separation and material properties of condensates, as they highlight the need for dynamic calibration in interpreting simulation-derived transport properties. The internal friction interpretation may interest those studying protein dynamics in crowded or condensed environments.
+- **Major strengths** The question addressed is timely and of high practical importance. The study spans multiple protein partners with markedly different dynamics, which strengthens the generality of the conclusions. The explicit demonstration that time rescaling is not transferable across phases, compositions, or observables is a cautionary and useful result. The proposed link between time rescaling and interaction energy offers a physically motivated hypothesis for the origin of missing friction.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The abstract claims that "a composition-specific time-rescaling factor captures the ionic-strength dependence of chain reconfiguration times within a given complex coacervate" and that "time rescaling is not transferable between dense and dilute phases or across condensate compositions."  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The abstract does not provide any quantitative information about the magnitude of the time-rescaling factors, the range of ionic strengths tested, the number of independent simulations, or the statistical uncertainty in the reconfiguration times. Without these details, it is impossible to evaluate whether the claimed composition specificity and non-transferability are robust or could arise from insufficient sampling or systematic errors.  
+  - **Why it matters** The central conclusion of the paper rests on the reliability of the time-rescaling factors and the comparisons across conditions. If the underlying dynamics measurements are noisy or the simulation lengths are inadequate, the claimed non-transferability could be an artifact.  
+  - **Resolution test** Provide the time-rescaling factors with confidence intervals for each system and condition, specify the number of replicates and total simulation lengths, and show that the non-transferability persists when accounting for statistical uncertainty.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The abstract claims that "the required time rescaling strongly correlates with the interaction energy of the protein chains, suggesting that missing frictional effects arise from protein-protein interactions rather than solely from protein-solvent interactions, reminiscent of internal friction."  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The abstract does not specify how interaction energy was computed, which interaction energy (e.g., total protein-protein, electrostatic, hydrophobic) was used, or the strength and statistical significance of the correlation. The interpretation of internal friction is plausible but requires that alternative explanations, such as solvent viscosity artifacts or force field inaccuracies, be ruled out.  
+  - **Why it matters** This correlation is the mechanistic core of the paper and the basis for the internal friction hypothesis. If the correlation is weak, driven by a single outlier, or confounded by other variables, the interpretation would not be supported.  
+  - **Resolution test** Report the correlation coefficient, p-value, and number of data points; define the interaction energy metric precisely; and show that the correlation holds when controlling for other variables such as chain length or charge density.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Reproducibility and completeness  
+  - **Claim pointer** The abstract claims that "coexistence simulations using the residue-level coarse-grained model reproduce key equilibrium observables from experiments, including dense-phase concentrations, ionic-strength-dependent phase behavior, and chain dimensions in the dense and dilute phases."  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** No quantitative comparison with experimental data is provided. The abstract does not state the level of agreement, the experimental references, or the uncertainty in the simulation estimates. Without this, the claim of reproduction is unverifiable.  
+  - **Why it matters** The paper's premise is that equilibrium agreement is achieved but dynamic agreement is not. If the equilibrium agreement is only qualitative or within a narrow range of conditions, the contrast with dynamics would be less compelling.  
+  - **Resolution test** Provide a quantitative comparison (e.g., percent error or overlap metrics) between simulation and experiment for each observable, with experimental uncertainties and simulation standard errors.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Generalizability  
+  - **Claim pointer** The abstract implies that the findings apply broadly to "coarse-grained simulations" and "biomolecular condensates," but the study is limited to one protein (prothymosin alpha) and four cationic partners.  
+  - **Evidence pointer** Abstract only; location not provided  
+  - **Concern** The abstract does not discuss whether the non-transferability of time rescaling is expected to hold for other coarse-grained models, other protein sequences, or other types of condensates. The conclusions may be specific to the residue-level model used here.  
+  - **Why it matters** The title and framing suggest a general principle, but the evidence is from a narrow set of systems. Overgeneralization could mislead readers.  
+  - **Resolution test** Add a discussion of the expected model dependence and, if possible, show preliminary data for at least one additional model or system to support generality.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Clarity  
+  - **Affected element** Abstract wording  
+  - **Evidence pointer** Abstract, first sentence  
+  - **Issue** The phrase "relative timescales of molecular dynamics" is vague. It is unclear whether this refers to ratios of timescales within a simulation or comparison to experimental timescales.  
+  - **Required correction** Clarify the meaning, for example, "the extent to which coarse-grained models reproduce the relative ordering and ratios of molecular timescales observed experimentally."  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Completeness  
+  - **Affected element** Abstract  
+  - **Evidence pointer** Abstract, methods description  
+  - **Issue** The abstract does not specify the type of coarse-grained model used (e.g., MARTINI, AWSEM, or a custom model), the resolution (one bead per residue is implied), or the simulation software.  
+  - **Required correction** Add a brief specification of the model and simulation platform in the abstract or methods.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Interpretation  
+  - **Affected element** Abstract, final sentence  
+  - **Evidence pointer** Abstract, last sentence  
+  - **Issue** The statement that "the need to combine thermodynamic validation with dynamic calibration" is reasonable but does not specify what form dynamic calibration should take or how it could be achieved in practice.  
+  - **Required correction** Provide a brief suggestion for how dynamic calibration might be performed, such as using experimental reconfiguration times or diffusion coefficients as targets.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The lack of quantitative detail on time-rescaling factors, the interaction energy correlation, and the equilibrium comparisons prevents verification of the central claims. R1-M4 is important but not blocking.
+- **Assessment against Nature-style criteria**  
+  - Originality: High. The question of time rescaling transferability in coarse-grained condensate simulations is not new in isolation, but the systematic demonstration across multiple partners and the proposed internal friction mechanism offer a fresh perspective.  
+  - Scientific importance: High. The findings have direct implications for how simulation results on condensate dynamics are interpreted, which is a growing area of interest.  
+  - Interdisciplinary readership: Moderate. The topic is primarily of interest to computational and biophysical chemists; the broader biological community may find the conclusions relevant but the methods less accessible.  
+  - Technical soundness: Not assessable from the abstract alone. The claims require detailed methods and statistical analysis to evaluate.  
+  - Readability for nonspecialists: The abstract is reasonably clear but uses jargon (e.g., "coacervates," "time rescaling") without sufficient context for a general scientific audience.
+- **Recommendation posture** Supportive if technical concerns are resolved. The question is important and the findings are potentially significant, but the current evidence base is insufficient to establish the case. The authors should provide quantitative details on the time-rescaling factors, the interaction energy correlation, and the equilibrium comparisons, and address the generalizability concern.
+
+## Risk / unsupported claims
+- The claim that time rescaling is not transferable across phases, compositions, or observables is unsupported without quantitative data and statistical analysis.
+- The claim that missing frictional effects arise from protein-protein interactions rather than protein-solvent interactions is unsupported without a defined interaction energy metric and a demonstrated correlation with appropriate controls.
+- The claim that equilibrium observables are reproduced from experiments is unsupported without quantitative comparison data.
+- The general applicability of the findings to other coarse-grained models or condensate systems is not supported by the evidence presented.

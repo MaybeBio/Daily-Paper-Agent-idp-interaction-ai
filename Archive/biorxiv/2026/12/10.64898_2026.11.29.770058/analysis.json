@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.29.770058",
+  "title": "CGLR-PLA: Chemistry-Guided Local Rewiring and Geometry-Aware Interaction Representation for Protein–Ligand Binding Affinity Prediction",
+  "authors": "Jingzhuo Ding; Marko Zolo Gozano Untalan; Xueer Zhang; Danilo Vasconcellos Vargas",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 4,
+  "one_liner_zh": "该文提出CGLR-PLA，用化学引导局部重连和几何感知图编码预测蛋白-配体结合亲和力，对象为折叠蛋白与小分子配体，非无序蛋白/IDR，且无PPI机制建模，仅亲和力预测，方法虽为AI但对本课题启发有限。",
+  "abstract": "Predicting protein–ligand binding affinity is an important task in drug discovery. However, effectively combining chemical compatibility and spatial proximity in graph construction, while retaining distinct molecular and interaction representations, remains a modeling challenge. In this study, we propose CGLR-PLA, a structure-based framework integrating chemistry-guided local rewiring, geometry-aware graph encoding, and decoupled molecular and interaction readout. The proposed rewiring strategy uses chemical compatibility to determine ligand-specific intermolecular degrees and spatial proximity to select neighboring pocket atoms, so that contacts associated with recognized interaction patterns and contacts selected by proximity alone coexist in the same graph. A geometry-aware graph encoder learns atom-level representations from the resulting unified complex graph. A decoupled readout then separately aggregates ligand, pocket, and intermolecular contact representations for binding affinity prediction. Experimental results on CASF-2016, CASF-2013, and CSAR-HiQ subset show that CGLR-PLA performs favorably against the evaluated baseline methods in both predictive accuracy and affinity ranking. Ablation studies further support the contributions of chemistry-guided graph construction, geometry-aware encoding, and decoupled readout to the overall predictive performance.",
+  "abstract_zh": "预测蛋白质-配体结合亲和力是药物发现中的一项重要任务。然而，在图构建中有效结合化学兼容性和空间邻近性，同时保留不同的分子和相互作用表示，仍然是一个建模挑战。在本研究中，我们提出了CGLR-PLA，一种基于结构的框架，整合了化学引导的局部重连、几何感知的图编码以及解耦的分子和相互作用读出。所提出的重连策略利用化学兼容性来确定配体特异性的分子间度，并利用空间邻近性来选择邻近的袋原子，从而使与已识别相互作用模式相关的接触和仅由邻近性选择的接触共存于同一图中。几何感知的图编码器从生成的统一复合图中学习原子级表示。随后，解耦的读出分别聚合配体、袋和分子间接触表示，以进行结合亲和力预测。在CASF-2016、CASF-2013和CSAR-HiQ子集上的实验结果表明，CGLR-PLA在预测准确性和亲和力排序方面均优于评估的基线方法。消融研究进一步支持了化学引导的图构建、几何感知编码和解耦读出对整体预测性能的贡献。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770058",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.770058",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.29.770058/index.html"
+}

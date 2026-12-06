@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43137996",
+  "title": "Deciphering the structural and dynamic basis of RIPK1 interactivity: linking intrinsic disorder, biomolecular condensation, and oligomerization.",
+  "authors": "Rezaei, Shokouh; Sefidbakht, Yahya; Uversky, Vladimir N; Hosseinkhani, Saman",
+  "journal": "Journal of biomolecular structure & dynamics",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文整合无序预测、LLPS倾向分析与AlphaFold建模，系统解析RIPK1通过IDR介导的相分离与寡聚化互作机制，高度契合无序蛋白PPI机制建模主题。",
+  "abstract": "Receptor-interacting protein kinase 1 (RIPK1) is a central regulator of inflammation, cell survival, apoptosis, and necroptosis. However, the structural features underlying its dynamic interactions and higher-order assembly remain incompletely understood. Here, we employed an integrative computational approach to investigate the structural organization, phase-separation propensity, and oligomerization behavior of mouse RIPK1. Disorder prediction using RIDAO and D(2)P(2) identified a prominent intrinsically disordered region (IDR) within the central portion of RIPK1, enriched in molecular recognition features (MoRFs) and potential post-translational modification sites, suggesting a capacity for dynamic and multivalent interactions. Consistently, FuzDrop analysis revealed a high propensity for liquid-liquid phase separation (LLPS), suggesting that RIPK1 may contribute to biomolecular condensate formation. Furthermore, protein-protein interaction network analysis using STRING demonstrated extensive connectivity with key regulators of apoptosis, necroptosis, and inflammatory signaling. Comparative disorder profiling also revealed elevated intrinsic disorder among several RIPK1 interaction partners. To investigate the structural basis of RIPK1 self-association, AlphaFold modeling and RING v4.0 interaction analysis were performed. The predicted oligomeric assembly suggested a tetramer stabilized by intermolecular interactions with distinct physicochemical properties. Electrostatic interactions and salt bridges were predominantly concentrated at kinase-domain interfaces, whereas hydrophobic and aromatic interactions were enriched within the RHIM-containing region. These patterns are consistent with established mechanisms of RHIM-mediated oligomerization and necrosome assembly. Collectively, our findings suggest that intrinsic disorder, phase-separation propensity, and multivalent intermolecular interactions may jointly regulate RIPK1 oligomerization and signaling-complex function, providing a structural framework linking RIPK1 assembly, biomolecular condensation, and necroptotic signaling.",
+  "abstract_zh": "受体相互作用蛋白激酶1（RIPK1）是炎症、细胞存活、凋亡和坏死性凋亡的核心调控因子。然而，其动态相互作用和高阶组装所依赖的结构特征仍未完全阐明。在此，我们采用整合计算方法研究小鼠RIPK1的结构组织、相分离倾向和寡聚化行为。使用RIDAO和D(2)P(2)进行的无序预测识别出RIPK1中央部分一个显著的内在无序区域（IDR），该区域富含分子识别特征（MoRFs）和潜在翻译后修饰位点，提示其具有动态和多价相互作用的能力。一致地，FuzDrop分析揭示了高液体-液体相分离（LLPS）倾向，表明RIPK1可能参与生物分子凝聚体的形成。此外，使用STRING进行的蛋白质-蛋白质相互作用网络分析显示，RIPK1与凋亡、坏死性凋亡和炎症信号的关键调控因子具有广泛连接性。比较性无序分析还揭示，多个RIPK1相互作用伙伴中内在无序程度升高。为研究RIPK1自关联的结构基础，进行了AlphaFold建模和RING v4.0相互作用分析。预测的寡聚组装提示一个由具有不同理化性质的分子间相互作用稳定的四聚体。静电相互作用和盐桥主要集中于激酶结构域界面，而疏水和芳香相互作用富集于含RHIM区域。这些模式与RHIM介导的寡聚化和坏死体组装的已知机制一致。总体而言，我们的发现表明，内在无序、相分离倾向和多价分子间相互作用可能共同调控RIPK1寡聚化和信号复合体功能，为连接RIPK1组装、生物分子凝聚和坏死性凋亡信号提供结构框架。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137996/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137996/",
+  "paper_page_path": "papers/pubmed/43137996/index.html"
+}

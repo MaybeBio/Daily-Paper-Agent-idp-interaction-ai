@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43117812",
+  "title": "Molecular origins of heterogeneous aging and spatial organization in RNA condensates.",
+  "authors": "Mohanta, Dibyajyoti; Zhang, Heyang; Thirumalai, D; Nguyen, Hung T",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 7,
+  "one_liner_zh": "该文用粗粒化分子模拟研究RNA凝聚体的老化与空间组织，揭示序列编码的碱基配对驱动动态停滞与核-壳结构，虽对象为RNA而非蛋白IDR，但凝聚体老化机制建模对无序蛋白相分离PPI研究有可迁移启发。",
+  "abstract": "The molecular origins of aging of biomolecular condensates, which play a central role in cellular organization, is poorly understood. Here, we use coarse-grained molecular simulations to investigate how RNA sequence and chain connectivity govern condensate aging over extended timescales. Condensates formed by CAG-repeat RNA undergo pronounced aging characterized by progressive dynamical slowing, loss of ergodicity, and the emergence of two distinct relaxation timescales. Aging proceeds heterogeneously in space, giving rise to a dynamically arrested, solid-like core surrounded by a more fluid shell. We demonstrate that aging is driven by sequence-encoded base pairing that favors RNA expansion, alignment, and the formation of a dense interchain interaction network. These structural changes lead to increased topological entanglement, stabilizing long-lived conformations and reinforcing dynamic arrest in the condensate interior. Strikingly, a scrambled sequence with identical composition remains largely liquid-like. Our results establish RNA sequence patterning as a key determinant not only of phase separation but also of condensate aging and spatial organization. These findings provide a molecular framework for understanding the persistence and solidification of repeat RNA assemblies observed in diseases and suggest general physical principles by which entangled polymer networks drive aging in biomolecular condensates.",
+  "abstract_zh": "生物分子凝聚体在细胞组织中发挥核心作用，但其老化的分子起源尚不清楚。在此，我们使用粗粒化分子模拟来研究RNA序列和链连接性如何在长时间尺度上控制凝聚体老化。由CAG重复RNA形成的凝聚体经历显著老化，其特征为动态减慢、遍历性丧失以及两种不同弛豫时间尺度的出现。老化在空间上不均匀进行，产生一个动态停滞的类固体核心，周围环绕着更流动的外壳。我们证明，老化由序列编码的碱基配对驱动，这种配对有利于RNA扩展、对齐以及形成密集的链间相互作用网络。这些结构变化导致拓扑缠结增加，稳定长寿命构象并增强凝聚体内部的动态停滞。引人注目的是，具有相同组成但序列打乱的RNA在很大程度上保持液体状。我们的结果确立RNA序列模式不仅是相分离的关键决定因素，也是凝聚体老化和空间组织的关键决定因素。这些发现为理解疾病中观察到的重复RNA组装体的持久性和固化提供了分子框架，并提出了缠结聚合物网络驱动生物分子凝聚体老化的一般物理原理。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43117812/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117812/",
+  "paper_page_path": "papers/pubmed/43117812/index.html"
+}

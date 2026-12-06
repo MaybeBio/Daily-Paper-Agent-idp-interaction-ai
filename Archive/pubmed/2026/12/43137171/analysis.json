@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43137171",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+  "authors": "de Araujo, Mateus Veiga; Lourenco, Mychael Vinicius; Torres, Pedro Henrique Monteiro",
+  "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 8,
+  "one_liner_zh": "该研究结合多尺度分子动力学模拟与实验，探究ApoE异构体如何通过特异性蛋白-蛋白界面调节Abeta42在脂膜上的液-液相分离（LLPS）及凝聚体形成，直接聚焦无序蛋白相关相分离中的互作机制建模，对本课题有高度启发。",
+  "abstract": "BACKGROUND: Liquid-liquid phase separation (LLPS) has emerged as an organizing principle in cell biology, a phenomenon where a particular composition of molecules forms biocondensates associated with processes such as transcriptional control, stress responses, and cytoskeletal organization. Among amyloidogenic proteins associated with LLPS (e.g. tau, TDP-43, alpha-synuclein, hIAPP, and FUS), amyloid-beta (Abeta) has recently been shown to undergo LLPS. In particular, the 42-residue variant (Abeta42) can form dynamic condensates on lipid surfaces and cellular membranes, providing a potential microenvironment that concentrates monomers, accelerates nucleation through liquid-to-solid transition of biocondensates, and may precede fibril formation. In the central nervous system, ApoE4 has been reported to increase Abeta fibrillation and deposition. Recent studies further indicate that Abeta42 can phase-separate at lipid interfaces, raising the possibility that ApoE-containing lipoprotein surfaces may modulate LLPS behavior. However, whether ApoE3 or ApoE4 isoforms participate in condensates or influence Abeta42 phase separation remains unknown. Here, we explore whether ApoE isoforms modulate the formation, stability, and molecular organization of Abeta42 condensates, with emphasis on lipid composition, isoform-specific interfaces, and the potential for co-condensation. METHODS: We combine exploratory computational and experimental strategies to interrogate ApoE-Abeta42 condensate formation. Multiscale molecular dynamics simulations (coarse-grained, all-atom, and metadynamics) are used to probe complex formation under high local concentrations and variable lipid compositions. RESULTS: Preliminary simulations reveal two preferential ApoE-Abeta42 interfaces involving the C-terminal and hinge regions of ApoE, with ApoE4 displaying stronger electrostatic complementarity to the Abeta42 C-terminus. These features may modulate multivalency and local enrichment, favoring LLPS. CONCLUSION: This work provides an initial mechanistic framework for how ApoE isoforms may influence Abeta42 LLPS at membrane surfaces. By linking isoform-specific protein-protein and protein-lipid interactions to condensate behavior, we aim to identify early molecular events that precede fibrillation and may contribute to ApoE4-associated vulnerability in AD.",
+  "abstract_zh": "背景：液-液相分离（liquid-liquid phase separation, LLPS）已成为细胞生物学中的一种组织原理，即特定分子组成形成生物凝聚体，与转录调控、应激反应和细胞骨架组织等过程相关。在与LLPS相关的淀粉样蛋白（如tau、TDP-43、α-突触核蛋白、hIAPP和FUS）中，淀粉样β蛋白（amyloid-beta, Abeta）最近被证明可发生LLPS。特别是，42残基变体（Abeta42）能在脂质表面和细胞膜上形成动态凝聚体，提供一个潜在微环境，浓缩单体、通过生物凝聚体的液-固转变加速成核，并可能先于纤维形成。在中枢神经系统中，ApoE4已被报道可增加Abeta纤维化和沉积。近期研究进一步表明，Abeta42能在脂质界面发生相分离，提示含ApoE的脂蛋白表面可能调节LLPS行为。然而，ApoE3或ApoE4亚型是否参与凝聚体或影响Abeta42相分离仍未知。在此，我们探讨ApoE亚型是否调节Abeta42凝聚体的形成、稳定性和分子组织，重点研究脂质组成、亚型特异性界面及共凝聚的可能性。方法：我们结合探索性计算和实验策略，研究ApoE-Abeta42凝聚体形成。采用多尺度分子动力学模拟（粗粒化、全原子和元动力学）探测高局部浓度和可变脂质组成下的复合物形成。结果：初步模拟揭示两个优先的ApoE-Abeta42界面，涉及ApoE的C端和铰链区，其中ApoE4对Abeta42 C端表现出更强的静电互补性。这些特征可能调节多价性和局部富集，有利于LLPS。结论：本研究为ApoE亚型如何影响膜表面Abeta42 LLPS提供了初步机制框架。通过将亚型特异性蛋白-蛋白和蛋白-脂质相互作用与凝聚体行为联系起来，我们旨在识别纤维化前的早期分子事件，这些事件可能促成AD中ApoE4相关的易感性。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43137171/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137171/",
+  "paper_page_path": "papers/pubmed/43137171/index.html"
+}

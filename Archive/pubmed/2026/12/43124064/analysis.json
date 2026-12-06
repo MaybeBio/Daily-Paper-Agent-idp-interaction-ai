@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43124064",
+  "title": "Conformational Dynamics and Disorder of HPV-16 E6.",
+  "authors": "Kwak, Liam; Garza-Lopez, Roberto A",
+  "journal": "The journal of physical chemistry. B",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用全原子MD、元动力学、马尔可夫模型和BioEmu生成模型刻画HPV-16 E6无序区域动态及其与LxxLL结合沟槽的耦合，揭示无序-有序转变机制，为无序蛋白互作机制建模和凝聚体相关PPI研究提供高度可迁移的方法范式。",
+  "abstract": "Persistent infection with high-risk human papillomaviruses drives oncogenesis through the E6 oncoprotein (16E6), which engages diverse host partners through its LxxLL-binding groove. How partner-free 16E6 behaves in solution remains poorly characterized. Here, we combine 35 mus of all-atom molecular dynamics, well-tempered metadynamics, Markov state modeling, and BioEmu ensemble generation to describe apo-16E6. Across all four approaches, the interdomain linker E6HL and the C-terminal tail emerge as intrinsically disordered regions whose dynamics are coupled with LxxLL-groove geometry. A Markov state model resolves open and closed conformational states that differ in E6HL helicity, C-terminal tail extension and groove aperture, interconverting on time scales of at least tens of microseconds. Metadynamics samples three interdomain-separation regions extending to approximately 36 A, each recurring across the three Q107 rotamers, and BioEmu generates conformers from compact to highly extended. These results are consistent with coupled linker and tail fluctuations underlying a disorder-to-order transition upon partner binding and motivate ensemble-aware inhibitor discovery.",
+  "abstract_zh": "持续感染高危型人乳头瘤病毒通过E6癌蛋白（16E6）驱动肿瘤发生，该蛋白通过其LxxLL结合沟槽与多种宿主伙伴相互作用。伴侣蛋白缺失状态下16E6在溶液中的行为仍缺乏充分表征。在此，我们结合35微秒的全原子分子动力学（molecular dynamics）、温和回火元动力学（well-tempered metadynamics）、马尔可夫状态建模（Markov state modeling）以及BioEmu系综生成，来描述apo-16E6。在所有四种方法中，结构域间连接子E6HL和C端尾部被识别为 intrinsically disordered regions（内在无序区域），其动态与LxxLL沟槽几何结构相耦合。马尔可夫状态模型解析出开放和闭合两种构象状态，它们在E6HL螺旋度、C端尾部延伸及沟槽开口上存在差异，并以至少数十微秒的时间尺度相互转换。元动力学采样了三个结构域间分离区域，延伸至约36 Å，每个区域在三种Q107旋转异构体中重复出现，而BioEmu则生成从紧凑到高度延伸的构象体。这些结果与连接子和尾部波动的耦合一致，该耦合支撑了伴侣结合时的无序到有序转变，并激励了系综感知的抑制剂发现。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43124064/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124064/",
+  "paper_page_path": "papers/pubmed/43124064/index.html"
+}

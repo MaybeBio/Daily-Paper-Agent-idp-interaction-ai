@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.01.770446",
+  "title": "Metastable Helices Balance Interactions and Fluidity in Biomolecular Condensates",
+  "authors": "Yoda T; Tan C; Niitsu A; Tochio N; Im H; Kigawa T; Shichino Y; Iwasaki S; Sugita Y",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文以无序蛋白Hero9的亚稳态α-螺旋为对象，结合NMR与全原子/粗粒化模拟，揭示IDR通过相互作用-流动性权衡调控凝聚体性质，直接命中无序蛋白、PPI机制与物理模拟三轴，且聚焦相分离中的互作机制建模。",
+  "abstract": "Biomolecular condensates play essential cellular roles but can also precede irreversible pathogenic aggregation. Their functions depend on a balance between interactions that stabilize condensates and mobility that maintains their fluidity and facilitates dissolution. However, the molecular mechanisms governing this balance remain poorly understood. Hero (heat-resistant obscure) proteins are a class of proteins that act as molecular shields to prevent aberrant protein aggregation. Here, using Hero proteins as a model, we investigate how transient secondary structures in intrinsically disordered proteins regulate client condensate properties. Circular dichroism spectroscopy, NMR spectroscopy, and all-atom molecular dynamics simulations of single-chain Hero7, Hero9, and Hero11 revealed that only Hero9 forms a metastable α-helix in solution. Coarse-grained simulations of polyglutamine (polyQ) condensates with different helix lengths of Hero9 revealed two competing effects of helix formation on Hero9's anti-condensation function. A long α-helix enhances Hero9-polyQ interactions both in solution and within condensates, whereas an excessively long helix reduces Hero9 mobility and condensate fluidity. Thus, metastable helices in Hero9 provide a balance between client interactions and molecular mobility. Our results suggest that transient secondary structures in intrinsically disordered proteins can tune condensate properties through an interaction-fluidity tradeoff, providing a molecular principle for understanding the dynamic regulation of biomolecular condensates.",
+  "abstract_zh": "生物分子凝聚体在细胞中发挥重要作用，但也可能先于不可逆的致病性聚集。其功能依赖于稳定凝聚体的相互作用与维持其流动性并促进解离的移动性之间的平衡。然而，调控这一平衡的分子机制仍知之甚少。Hero（耐热模糊）蛋白是一类作为分子屏障以防止异常蛋白聚集的蛋白质。在此，我们以Hero蛋白为模型，研究 intrinsically disordered proteins（内在无序蛋白）中的瞬时二级结构如何调控客户凝聚体特性。通过圆二色光谱、核磁共振光谱以及单链Hero7、Hero9和Hero11的全原子分子动力学模拟，发现仅Hero9在溶液中形成亚稳态α-螺旋。对不同螺旋长度的Hero9进行polyglutamine（polyQ）凝聚体的粗粒化模拟，揭示了螺旋形成对Hero9抗凝聚功能的两种竞争效应。长α-螺旋增强Hero9-polyQ在溶液中和凝聚体内的相互作用，而过长的螺旋则降低Hero9的移动性和凝聚体流动性。因此，Hero9中的亚稳态螺旋在客户相互作用与分子移动性之间提供了平衡。我们的结果表明，内在无序蛋白中的瞬时二级结构可通过相互作用-流动性权衡来调节凝聚体特性，为理解生物分子凝聚体的动态调控提供了分子原理。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770446",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770446",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.01.770446/index.html"
+}

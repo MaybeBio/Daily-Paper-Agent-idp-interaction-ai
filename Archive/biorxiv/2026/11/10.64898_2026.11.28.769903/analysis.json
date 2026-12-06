@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.28.769903",
+  "title": "Tubulin Tails Tether Tau to Microtubules as Its Repeats Detach and Rebind",
+  "authors": "Metin Akkaya R; Golcuk M; Abu-Juam FE; Yildiz A; Gur M",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该研究结合冷冻电镜锚定建模、全原子分子动力学与自适应拉伸模拟，揭示tau无序蛋白与微管无序C末端尾部(CTT)的动态多价互作及逐步剥离释放机制，构建了有序核心与无序层协同的两层结合模型，是IDR介导PPI机制建模的典范。",
+  "abstract": "<h4>ABSTRACT</h4> Microtubules (MTs) are not passive cytoskeletal rails but information-rich α/β-tubulin tracks whose isotype composition and post-translational modifications (the “tubulin code”), together with MT-associated protein (MAP) decoration (the “MAP code”), govern how effectors bind, move, and signal. Their intrinsically disordered C-terminal tails (CTTs) are major carriers of the tubulin code, yet their conformational heterogeneity obscures their regulatory mechanisms in structural studies and static AI-based structure predictions. This problem becomes more acute for MAPs such as tau, whose binding interfaces span multiple αβ-tubulin heterodimers, because helical averaging in cryo-EM attenuates features that do not share the lattice periodicity, obscuring repeat-specific structural detail. Here we combine cryo-EM–anchored modeling, explicit-solvent all-atom molecular dynamics, covariance-based interaction mapping, and adaptive steered molecular dynamics ( in silico force spectroscopy) to resolve tau–lattice and tau–CTT interactions during bound-state dynamics and forced release. The continuous four-repeat tau MTBD samples distinct bound conformations while retaining repeat-specific lattice anchors. Neighboring CTTs repeatedly cross the solvent-exposed face of tau and generate a dynamic electrostatic interaction field, engaging basic and polar surfaces through transient, multivalent interactions rather than a single fixed interface. During force-induced release, tau detaches through diverse stepwise peeling pathways rather than single-step rupture. CTTs maintain attractive interactions with partially detached tau, including after lattice-tau attractive interactions are lost, and recapture disengaged repeats, providing a mechanism for resisting release and delaying complete escape. These results support a two-layer model in which the ordered tubulin core defines tau’s binding register and the disordered acidic CTT layer provides mechanical resistance and kinetic retention. More broadly, this CTT-resolved framework connects cryo-EM-invisible tail dynamics to the tubulin code and MAP residence on MTs.",
+  "abstract_zh": "<h4>摘要</h4> 微管（MTs）并非被动的细胞骨架轨道，而是信息丰富的α/β-微管蛋白轨道，其同型组成和翻译后修饰（“微管蛋白密码”），连同微管相关蛋白（MAP）装饰（“MAP密码”），共同调控效应物如何结合、移动和信号传导。其本质上无序的C末端尾部（CTTs）是微管蛋白密码的主要载体，然而其构象异质性在结构研究和静态AI-based结构预测中掩盖了其调控机制。这一问题对于tau等MAPs尤为突出，因为其结合界面跨越多个αβ-微管蛋白异二聚体，而冷冻电镜中的螺旋平均会衰减不共享晶格周期性的特征，从而掩盖重复特异性结构细节。在此，我们结合冷冻电镜锚定建模、显式溶剂全原子分子动力学、基于协方差的相互作用映射，以及自适应牵引分子动力学（计算机模拟力谱），以解析结合态动力学和强制释放过程中的tau-晶格和tau-CTT相互作用。连续四重复tau MTBD在保留重复特异性晶格锚点的同时，采样不同的结合构象。相邻CTTs反复跨越tau的溶剂暴露面，产生动态静电相互作用场，通过瞬态多价相互作用而非单一固定界面，与碱性及极性表面结合。在力诱导释放过程中，tau通过多样化的逐步剥离路径而非单步断裂进行脱离。CTTs与部分脱离的tau保持吸引性相互作用，包括在晶格-tau吸引性相互作用丧失后，并重新捕获脱离的重复单元，从而提供抵抗释放和延迟完全逃逸的机制。这些结果支持一个双层模型，其中有序微管蛋白核心定义tau的结合寄存器，而无序酸性CTT层提供机械阻力和动力学保留。更广泛地，这一CTT解析框架将冷冻电镜不可见的尾部动力学与微管蛋白密码及MAP在MTs上的驻留联系起来。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769903",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769903",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.28.769903/index.html"
+}

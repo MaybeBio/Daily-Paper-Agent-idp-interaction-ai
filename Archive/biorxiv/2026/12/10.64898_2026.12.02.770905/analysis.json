@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.02.770905",
+  "title": "AlphaFold Confidence Metrics Differentiate Homogeneous and Heterogeneous Dynamic and Multivalent Protein Complexes",
+  "authors": "Walker DR; Zare A; Vanegas JM; Barbar EJ",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-03",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文利用AlphaFold的PAE置信度指标区分同质与异质动态多价蛋白复合物，聚焦无序区域介导的PPI构象异质性，为无序蛋白互作机制建模提供了可迁移的AI方法框架。",
+  "abstract": "The scope of AlphaFold applications continues to expand as efforts increasingly focus on identifying the physical and biological information that can be reliably extracted from its predictions. A particularly challenging problem is the characterization of ensembles of protein complexes involving intrinsically disordered regions, and the conformational heterogeneity underlying their biological function. Here, we demonstrate that AlphaFold can generate actionable insights into protein-protein interactions and ensemble behavior through systematic analysis of its predicted aligned error (PAE) values which measures confidence in predicted amino acid pairwise aligned positions. By tracking PAE values across an in-silico titration of two multivalent interacting proteins, we find that high-confidence predictions are maintained for binders forming homogeneous complexes, whereas confidences scale with complex size differently for heterogeneous binders than for non-binders. These results indicate that signatures of conformational heterogeneity are encoded in AlphaFold's confidence metrics, even when they are not readily apparent from the predicted structures themselves. Our findings establish a framework for leveraging AlphaFold confidence estimates to formulate testable hypotheses about the heterogeneity of protein-protein interaction ensembles and highlight the broader application of AlphaFold-derived metrics for investigating dynamic and multivalent protein interactions.",
+  "abstract_zh": "AlphaFold应用的范围持续扩展，研究重点日益聚焦于从其预测中可靠提取的物理和生物学信息。一个特别具有挑战性的问题是涉及固有无序区域的蛋白质复合物 ensembles 的表征，以及其生物学功能背后的构象异质性。在此，我们证明，通过系统分析其预测的比对误差（PAE）值（该值衡量预测氨基酸成对比对位置的置信度），AlphaFold能够为蛋白质-蛋白质相互作用和ensemble行为提供可操作的见解。通过对两种多价相互作用蛋白进行计算机模拟滴定并追踪PAE值，我们发现，对于形成均质复合物的结合体，高置信度预测得以维持，而置信度随复合物大小的变化方式在异质结合体与非结合体之间有所不同。这些结果表明，构象异质性的特征编码于AlphaFold的置信度指标中，即使这些特征在预测结构本身中并不显而易见。我们的发现建立了一个框架，利用AlphaFold置信度估计来提出关于蛋白质-蛋白质相互作用ensemble异质性的可测试假设，并突显了AlphaFold衍生指标在研究动态和多价蛋白质相互作用中的更广泛应用。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770905",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.02.770905",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.02.770905/index.html"
+}

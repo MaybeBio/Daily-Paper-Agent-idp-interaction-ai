@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43111866",
+  "title": "Beyond equilibrium ensembles: Time rescaling in coarse-grained simulations across single-molecule and condensate regimes.",
+  "authors": "Gopi, Soundhararajan; Qin, Hanling; Best, Robert B; Schuler, Benjamin",
+  "journal": "The Journal of chemical physics",
+  "published_date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用残基级粗粒化模拟研究无序蛋白prothymosin alpha与多种阳离子伴侣形成的凝聚体，聚焦平衡相行为与动力学时间尺度的重标定，揭示PPI驱动的内摩擦效应，对无序蛋白介导互作与凝聚体的机制建模有直接启发。",
+  "abstract": "Coarse-grained simulations provide a powerful route for modeling biomolecular condensates over length and time scales that are difficult to access with atomistic molecular dynamics. Coarse-grained models reproduce many aspects of equilibrium phase behavior, but it remains unclear to what extent they can reproduce the relative timescales of molecular dynamics. Here, we examine this question for complex coacervates with markedly different dynamics, formed by the intrinsically disordered anionic protein prothymosin alpha with four cationic partners: linker histone H1, protamine, polylysine, and polyarginine. Coexistence simulations using the residue-level coarse-grained model reproduce key equilibrium observables from experiments, including dense-phase concentrations, ionic-strength-dependent phase behavior, and chain dimensions in the dense and dilute phases. Dynamics are accelerated in these simulations, and a composition-specific time-rescaling factor captures the ionic-strength dependence of chain reconfiguration times within a given complex coacervate. However, time rescaling is not transferable between dense and dilute phases or across condensate compositions, and it can depend on the chosen observable. Agreement with measured equilibrium observables, therefore, does not imply a universal time rescaling for conformational dynamics in coarse-grained simulations. Interestingly, we find that the required time rescaling strongly correlates with the interaction energy of the protein chains, suggesting that missing frictional effects arise from protein-protein interactions rather than solely from protein-solvent interactions, reminiscent of internal friction. Our findings highlight the value of residue-level coarse-grained simulations for modeling biomolecular condensates but also the need to combine thermodynamic validation with dynamic calibration when interpreting chain relaxation, molecular diffusion, and material properties.",
+  "abstract_zh": "粗粒化模拟为在原子级分子动力学难以触及的长度和时间尺度上模拟生物分子凝聚体提供了一条强大途径。粗粒化模型再现了平衡相行为的许多方面，但尚不清楚它们在多大程度上能再现分子动力学的相对时间尺度。在此，我们针对具有显著不同动力学的复杂凝聚体研究这一问题，这些凝聚体由 intrinsically disordered 阴离子蛋白 prothymosin alpha 与四种阳离子伙伴形成：连接组蛋白 H1、鱼精蛋白、聚赖氨酸和聚精氨酸。使用残基级粗粒化模型的共存模拟再现了实验中的关键平衡观测量，包括稠密相浓度、离子强度依赖性相行为以及稠密和稀薄相中的链尺寸。这些模拟中的动力学被加速，一个特定于组成的时间重标因子捕捉了给定复杂凝聚体内链重构时间的离子强度依赖性。然而，时间重标在稠密相和稀薄相之间或跨凝聚体组成时不可转移，并且可能依赖于所选观测量。因此，与测量的平衡观测量一致并不意味着粗粒化模拟中构象动力学存在普遍的时间重标。有趣的是，我们发现所需的时间重标与蛋白链的相互作用能强烈相关，这表明缺失的摩擦效应源于蛋白-蛋白相互作用，而非仅源于蛋白-溶剂相互作用，类似于内摩擦。我们的发现强调了残基级粗粒化模拟在建模生物分子凝聚体中的价值，同时也表明在解释链松弛、分子扩散和材料性质时，需将热力学验证与动力学校准相结合。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43111866/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43111866/",
+  "paper_page_path": "papers/pubmed/43111866/index.html"
+}

@@ -1,0 +1,69 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or supplementary materials were provided for evaluation
+- **Shared manuscript claim summary** The authors propose a two-layer model of tau-microtubule interaction in which the ordered tubulin core sets the binding register of tau's four-repeat microtubule-binding domain, while disordered C-terminal tails (CTTs) provide mechanical resistance and kinetic retention through transient, multivalent electrostatic interactions. The model is derived from cryo-EM-anchored modeling, all-atom molecular dynamics, covariance-based interaction mapping, and adaptive steered molecular dynamics.
+- **Visible evidence base** Abstract text only; no figures, tables, methods sections, or supplementary data were supplied
+- **Missing materials affecting confidence** Full methods, simulation parameters, force spectroscopy protocols, convergence analyses, experimental validation data, and all figures/tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually appealing framework that addresses a genuine gap in the field, namely the role of disordered tubulin CTTs in modulating tau residence on microtubules. The proposed two-layer model is plausible and would be of interest to the cytoskeleton and intrinsically disordered protein communities. However, the abstract alone provides insufficient evidence to evaluate the technical rigor of the simulations, the statistical significance of the observed interaction patterns, or the robustness of the steered molecular dynamics results. The claim that CTTs "recapture disengaged repeats" is particularly consequential and would require strong quantitative support. At this stage, the case is not established from the provided material.
+- **Who would be interested in the results, and why** Researchers studying microtubule-associated proteins, the tubulin code, intrinsically disordered protein function, and molecular dynamics simulations of protein-lattice interactions. The work could also interest those developing therapeutic strategies targeting tau-microtubule interactions in neurodegenerative disease, given the relevance of tau detachment mechanisms.
+- **Major strengths** The abstract identifies a real methodological limitation in the field, namely the cryo-EM invisibility of disordered CTTs, and proposes a multi-scale computational strategy to address it. The two-layer model is conceptually elegant and testable. The emphasis on dynamic, multivalent interactions rather than a single fixed interface is consistent with emerging views of disordered protein function.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "CTTs maintain attractive interactions with partially detached tau, including after lattice-tau attractive interactions are lost, and recapture disengaged repeats, providing a mechanism for resisting release and delaying complete escape."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The recapture mechanism is presented as a central finding, but the abstract provides no quantitative information about the frequency, duration, or energetic favorability of these recapture events. It is unclear whether recapture is a statistically robust phenomenon across multiple simulation replicates or a rare event highlighted for narrative purposes. The steered molecular dynamics protocol, including pulling speeds, force constants, and the number of independent trajectories, is not described.
+  - **Why it matters** The recapture mechanism is the key mechanistic novelty that distinguishes this work from prior models of tau detachment. If recapture is rare or force-protocol-dependent, the biological relevance of the claim is substantially weakened. Without convergence and replicate information, the reader cannot assess whether the observed pathways are representative.
+  - **Resolution test** Provide the number of independent steered MD trajectories, the distribution of detachment pathways, the frequency of recapture events per trajectory, and a statistical comparison of recapture rates against a null model. Show that recapture events are reproducible across different initial conditions and pulling protocols.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that "The continuous four-repeat tau MTBD samples distinct bound conformations while retaining repeat-specific lattice anchors."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract states that tau samples "distinct bound conformations" but provides no information on the timescales sampled, the equilibration protocol, the force field used, or the criteria for defining a "distinct conformation." Without convergence analysis or free energy estimates, it is impossible to determine whether the observed conformational diversity is physically meaningful or an artifact of insufficient sampling.
+  - **Why it matters** The conformational sampling claim underpins the entire dynamic model. If the simulations are not converged, the observed conformations and the derived interaction maps may not represent the true ensemble. This would invalidate the covariance-based interaction mapping and the subsequent steered MD interpretations.
+  - **Resolution test** Provide RMSD and cluster population convergence plots, show that the conformational ensemble is stable over extended simulation time, and report the force field and water model used. Ideally, compare the sampled ensemble against experimental data such as NMR chemical shifts or FRET measurements.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality
+  - **Claim pointer** The claim that "Neighboring CTTs repeatedly cross the solvent-exposed face of tau and generate a dynamic electrostatic interaction field, engaging basic and polar surfaces through transient, multivalent interactions rather than a single fixed interface."
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The abstract describes a "dynamic electrostatic interaction field" but provides no quantitative measure of interaction occupancy, residence times, or the relative contribution of specific tau residues to CTT binding. The term "multivalent" is used without defining the valency or the degree of cooperativity. The covariance-based interaction mapping is mentioned but its output is not described.
+  - **Why it matters** The transient multivalent interaction model is the core of the proposed CTT-resolved framework. Without quantitative interaction metrics, the model remains qualitative and could be consistent with several alternative interpretations, including non-specific electrostatic screening rather than specific multivalent engagement.
+  - **Resolution test** Provide per-residue interaction maps, occupancy histograms, and residence time distributions for CTT-tau contacts. Show that the interaction pattern is non-random and that the multivalent character is statistically distinguishable from a simple electrostatic tethering model.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Abstract structure
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract is dense and combines methodological description, mechanistic findings, and a broad conceptual framework in a single paragraph. The transition from the cryo-EM limitation to the simulation results to the two-layer model is abrupt.
+  - **Required correction** Consider restructuring the abstract to separate the methodological approach, the key findings, and the conceptual model into distinct sentences or short sections to improve readability for a broad audience.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Methodological description
+  - **Evidence pointer** Abstract
+  - **Issue** The abstract mentions "adaptive steered molecular dynamics (in silico force spectroscopy)" but does not specify the pulling coordinate, the number of repeats, or the range of pulling speeds tested. This makes it difficult to assess the physiological relevance of the detachment simulations.
+  - **Required correction** Add a brief description of the pulling protocol, including the direction of force application and the range of loading rates used, in the abstract or methods.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Broader implications
+  - **Evidence pointer** Abstract
+  - **Issue** The final sentence claims the framework "connects cryo-EM-invisible tail dynamics to the tubulin code and MAP residence on MTs," but the abstract does not explicitly link the findings to specific tubulin code elements such as particular post-translational modifications or isotypes.
+  - **Required correction** Either specify which aspects of the tubulin code are addressed by the simulations or temper the claim to reflect the actual scope of the study.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative simulation metrics, convergence analyses, and replicate information means that the central mechanistic claims cannot be evaluated from the provided material.
+- **Assessment against Nature-style criteria** 
+  - Originality: The two-layer model is a novel conceptual contribution that integrates disordered CTT dynamics into tau-microtubule binding. This is a meaningful advance over static structural models.
+  - Scientific importance: The work addresses a fundamental question in cytoskeletal biology and has potential implications for understanding tau pathology. The importance is high if the claims are technically sound.
+  - Interdisciplinary readership: The topic bridges structural biology, computational biophysics, and cell biology. The abstract is written in a way that is accessible to these communities, though the density of the text may limit broader appeal.
+  - Technical soundness: Not assessable from the abstract alone. The lack of methodological detail and quantitative results prevents evaluation of the simulation quality and the robustness of the conclusions.
+  - Readability for nonspecialists: The abstract assumes familiarity with cryo-EM, molecular dynamics, and tau biology. It is not written for a general scientific audience, which is acceptable for a specialized journal but would need revision for a broader venue.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is promising and the methodological approach is appropriate, but the abstract does not provide sufficient quantitative detail to assess the technical validity of the simulations or the statistical robustness of the key claims. A full evaluation would require the complete manuscript, including methods, figures, and supplementary data. If the full manuscript addresses the concerns raised above, the work could be supportive of publication in a specialized journal.

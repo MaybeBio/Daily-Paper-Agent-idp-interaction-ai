@@ -1,0 +1,92 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the supplied abstract; no figures, tables, methods, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors present ANM-LD Path, an implementation combining anisotropic network model (ANM)-guided deformations with all-atom Langevin dynamics (LD), available as a Google Colab notebook and Python package. They claim applicability across seven proteins of diverse architectures, sizes, and transition types, and for three proteins (adenylate kinase, SERCA1a, adenosine A1 receptor) they compare bidirectional pathways with eight deep-learning (DL) approaches. They conclude that DL models sample broad conformational diversity but lack temporal ordering and intermediate coverage along specific pathways, whereas ANM-LD Path generates continuous, directional, and mechanistically plausible pathways.
+- **Visible evidence base** Abstract text only; no quantitative results, figures, tables, or methodological details
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, quantitative performance metrics, DL model specifications, pathway validation criteria, and code documentation
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful computational tool for generating protein conformational transition pathways. The conceptual combination of ANM-guided deformation with Langevin dynamics relaxation is reasonable and builds on prior work. However, the abstract provides no quantitative evidence to support the central claims of physical plausibility, pathway quality, or superiority over DL approaches. The comparison with DL methods is described only qualitatively, and no metrics are given for pathway continuity, directionality, or mechanistic plausibility. As presented, the case is not established from the supplied material.
+- **Who would be interested in the results, and why** Computational biophysicists and structural biologists studying protein conformational transitions, allostery, and functional dynamics would be the primary audience. Researchers developing or benchmarking deep-learning methods for conformational sampling may also find the comparison relevant. The Google Colab and Python package availability could attract users seeking accessible tools for pathway generation.
+- **Major strengths** The tool addresses a real need for accessible, physics-based pathway generation between functional states. The choice of seven diverse proteins spanning different transition types is appropriate for demonstrating general applicability. The explicit comparison with eight DL approaches addresses a timely question about the complementary roles of physics-based and learning-based methods. The open implementation as a Colab notebook and Python package lowers barriers to adoption.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Evidence sufficiency  
+  - **Claim pointer** The abstract claims that ANM-LD Path generates "continuous, directional, and mechanistically plausible pathways between specified functional states" and that DL models "generally lack temporal ordering" and have "considerable" variation in intermediate coverage.  
+  - **Evidence pointer** Abstract only; no figures, tables, or quantitative results provided  
+  - **Concern** No quantitative evidence is presented to support the central claims. There are no metrics for pathway continuity, directionality, physical plausibility, or comparison with DL methods. Terms such as "mechanistically plausible" and "considerable variation" are undefined and unquantified.  
+  - **Why it matters** The core contribution of the manuscript is the claim that ANM-LD Path produces superior or complementary pathways relative to DL approaches. Without quantitative benchmarks, such as RMSD progression, energy profiles, transition state identification, or overlap with experimentally known intermediates, the claims cannot be evaluated.  
+  - **Resolution test** Provide quantitative comparisons for the three proteins, including metrics such as pathway length, smoothness, energy barriers, and agreement with known intermediate structures. Report DL model performance on the same metrics and define criteria for "mechanistically plausible."  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Methodological transparency  
+  - **Claim pointer** The abstract states that the method "iteratively deforms structures along ANM modes toward a target state, interleaving short LD relaxation cycles."  
+  - **Evidence pointer** Abstract only; methods section not provided  
+  - **Concern** Critical methodological details are absent. The abstract does not specify how ANM modes are selected, how deformation step sizes are determined, how LD relaxation durations are chosen, how convergence is assessed, or how bidirectional pathways are generated. Without these details, reproducibility cannot be evaluated.  
+  - **Why it matters** The manuscript presents a tool intended for community use. Reproducibility and parameter sensitivity are essential for such a contribution. The absence of methodological detail prevents assessment of whether the approach is robust or whether results depend on arbitrary parameter choices.  
+  - **Resolution test** Provide a complete methods section describing all parameters, convergence criteria, and implementation details. Include sensitivity analysis for key parameters.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Validation rigor  
+  - **Claim pointer** The abstract claims applicability across seven proteins and detailed comparison for three proteins representing distinct transition types.  
+  - **Evidence pointer** Abstract only; no validation results provided  
+  - **Concern** No validation against experimental data or known conformational ensembles is described. For the three highlighted proteins, there is no mention of comparison with experimentally determined intermediate states, NMR ensembles, or molecular dynamics simulations.  
+  - **Why it matters** The claim of "physically grounded" pathways requires validation against independent evidence. Without such validation, the pathways could be artifacts of the ANM-LD procedure rather than representations of real conformational transitions.  
+  - **Resolution test** Compare generated pathways with experimentally known intermediates or ensembles for at least the three highlighted proteins. Report quantitative agreement metrics.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** DL comparison fairness  
+  - **Claim pointer** The abstract states that DL models "have the potential to sample broad conformational diversity" but "their coverage of intermediate conformations along specific ANM-LD pathways varies considerably, and sampled structures generally lack temporal ordering."  
+  - **Evidence pointer** Abstract only; DL model details not provided  
+  - **Concern** The comparison with DL approaches is described without specifying which eight models were used, how they were run, whether they were used under their intended conditions, or how sampling was converted to pathways. The claim that DL outputs "lack temporal ordering" may reflect the nature of the DL models chosen rather than a general limitation.  
+  - **Why it matters** A fair comparison is essential for the conclusion that ANM-LD Path is complementary to DL-based sampling. If the DL models were not designed for temporal ordering, the comparison may be inappropriate.  
+  - **Resolution test** Specify the eight DL models, their input requirements, and how their outputs were processed. Justify the comparison protocol and discuss whether temporal ordering is expected from these models.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Clarity  
+  - **Affected element** Abstract wording  
+  - **Evidence pointer** Abstract, first sentence  
+  - **Issue** The phrase "physically grounded" is used without definition or supporting evidence.  
+  - **Required correction** Define what constitutes "physically grounded" in this context and provide evidence supporting this characterization.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Completeness  
+  - **Affected element** Protein selection rationale  
+  - **Evidence pointer** Abstract, protein list  
+  - **Issue** The abstract lists seven proteins but does not explain why these were chosen or what criteria define "diverse architectures, sizes, and types of conformational transitions."  
+  - **Required correction** Briefly state the selection criteria and how the set covers the intended diversity.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Accessibility  
+  - **Affected element** Tool availability statement  
+  - **Evidence pointer** Abstract, tool description  
+  - **Issue** The abstract states the tool is available as a Colab notebook and Python package but does not provide a repository URL or version information.  
+  - **Required correction** Include a repository URL and version number in the abstract or indicate where this information can be found.  
+  - **Concern ID** R1-m4  
+  - **Severity** Minor  
+  - **Axis** Terminology  
+  - **Affected element** "Bidirectional pathways"  
+  - **Evidence pointer** Abstract, comparison description  
+  - **Issue** The term "bidirectional pathways" is used without explanation of what this means in practice.  
+  - **Required correction** Clarify whether this refers to forward and reverse transitions, and how these are generated and compared.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no quantitative evidence for central claims), R1-M2 (insufficient methodological detail for reproducibility), R1-M3 (no validation against independent data), R1-M4 (DL comparison protocol not specified)
+- **Assessment against Nature-style criteria**  
+  - **Originality** The combination of ANM-guided deformation with Langevin dynamics relaxation is not entirely novel, as the abstract itself notes "expanding previous applications." The contribution appears to be primarily an accessible implementation and broader application rather than a fundamentally new method.  
+  - **Scientific importance** Understanding conformational transitions is important, and accessible tools for pathway generation have value. However, the importance of this specific contribution depends on demonstrated performance advantages, which are not presented in the abstract.  
+  - **Interdisciplinary readership** The topic bridges structural biology, biophysics, and computational method development. The abstract is written in a way that is broadly accessible, though the lack of quantitative detail limits its utility for specialists.  
+  - **Technical soundness** Cannot be assessed from the abstract alone. The absence of methodological detail and quantitative results prevents evaluation of technical correctness.  
+  - **Readability for nonspecialists** The abstract is clearly written and avoids excessive jargon. The conceptual description of the method is understandable. However, the qualitative nature of the claims may mislead nonspecialists about the strength of the evidence.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially useful tool, but the central claims of pathway quality, physical plausibility, and complementarity to DL methods are unsupported by quantitative data. A full manuscript with methods, results, and validation would be required to assess whether the case can be made.
+
+## Risk / unsupported claims
+- The claim that ANM-LD Path generates "mechanistically plausible pathways" is unsupported without validation against experimental or simulation data.
+- The claim that DL models "generally lack temporal ordering" is presented as a general statement but is only supported by an unspecified comparison with eight models.
+- The claim of applicability across "seven proteins spanning diverse architectures, sizes, and types of conformational transitions" is unverifiable without results for all seven.
+- The characterization of the tool as "accessible" and "interpretable" is plausible but not demonstrated in the abstract.
+- The statement that DL models "have the potential to sample broad conformational diversity" is presented without evidence or citation.

@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or quantitative data were available for verification
+- **Shared manuscript claim summary** The authors use all-atom molecular dynamics simulations to characterize the three-dimensional distributions of alpha- and beta-tubulin C-terminal tails (CTTs) on the microtubule (MT) outer surface. They report that alphaCTT adheres to the MT surface and contributes to MT stability, while betaCTT extends approximately 4 nm from the surface, creating a large capture radius for MT-binding proteins. They further report longitudinal and azimuthal biases in betaCTT distribution that explain kinesin motility, and differential sensitivities of CTT distributions to salt concentration, pH, and position within the MT. The authors attribute the alpha/beta difference to local electrostatic environment and highlight the importance of electrostatics for understanding post-translational modification effects.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials were provided
+- **Missing materials affecting confidence** Full manuscript, simulation protocols, force field parameters, system setup details, convergence criteria, statistical analyses, and all quantitative results
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting computational study addressing a relevant question in microtubule biology, namely the conformational behavior of intrinsically disordered tubulin CTTs on the MT surface. The central claims, however, cannot be evaluated from the abstract alone. The reported distinction between alphaCTT adhesion and betaCTT extension, the quantitative 4 nm extension value, and the proposed link to kinesin motility are presented without supporting data or methodological detail. The claim that alphaCTT contributes to MT stability is particularly problematic, as no stability measurements or free energy calculations are described. The study may be of interest to the biophysics and cytoskeleton communities, but the evidence base provided is insufficient to assess technical soundness or establish the stated conclusions.
+- **Who would be interested in the results, and why** Researchers in cytoskeleton biophysics, molecular motor mechanism, and intrinsically disordered protein behavior would be interested. The potential link between CTT conformational preferences and kinesin motility, as well as the electrostatic basis for alpha/beta differences, could inform experimental studies on microtubule regulation and post-translational modification effects.
+- **Major strengths** The research question is well motivated and addresses a technically challenging problem. The comparative treatment of alphaCTT and betaCTT within the same simulation framework is a sensible design. The consideration of environmental factors such as salt concentration and pH adds a useful dimension.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that alphaCTT adheres to the MT outer surface and contributes to MT stability.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim that alphaCTT contributes to MT stability is not supported by any evidence described in the abstract. No stability measurements, free energy calculations, or comparative simulations with and without alphaCTT are mentioned. Adhesion to the surface does not by itself establish a stabilizing role.
+  - **Why it matters** This is a central mechanistic claim that goes beyond describing conformational distributions. If the stability claim is not backed by appropriate calculations, the conclusion overreaches the simulation data.
+  - **Resolution test** Provide free energy calculations, systematic truncation or mutation simulations, or other quantitative measures that directly link alphaCTT behavior to MT stability.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The authors claim that betaCTT extends from the MT outer surface by approximately 4 nm, preparing a large capture radius for MT-binding proteins, and that its distribution exhibits longitudinal and azimuthal biases explaining kinesin motility.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The quantitative 4 nm extension value and the distributional biases are presented without any indication of how they were computed, over what time scales, with what force field, or with what statistical uncertainty. The link to kinesin motility is correlative at best and requires a mechanistic model connecting CTT distribution to motor behavior.
+  - **Why it matters** The quantitative claims are the core results of the study. Without methodological detail and uncertainty estimates, the reader cannot assess whether the 4 nm value is robust or an artifact of the specific simulation setup. The kinesin motility link is a strong functional claim that requires more than a spatial correlation.
+  - **Resolution test** Provide detailed methods for distribution calculations, convergence assessments, error bars, and a clearly articulated mechanistic model for how betaCTT distribution affects kinesin motility, ideally with supporting simulations or comparison to experimental data.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The authors claim that the sensitivity of CTT distribution to salt concentration is relatively weak, whereas sensitivities to pH and position within MT are high, especially for betaCTT.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No information is provided about the range of salt concentrations and pH values tested, the number of replicates, the simulation length, or the statistical methods used to compare conditions. The claim of differential sensitivity cannot be evaluated without these details.
+  - **Why it matters** Environmental sensitivity is a central theme of the study. Without knowing the parameter ranges and statistical treatment, the relative sensitivity claims are unverifiable and may not generalize beyond the specific conditions tested.
+  - **Resolution test** Provide a complete description of the conditions tested, replicate numbers, statistical comparison methods, and quantitative measures of distribution changes with associated uncertainties.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "capture radius" is used without definition. It is unclear whether this refers to a geometric measure of the CTT reach, a kinetic capture cross-section, or an effective interaction range.
+  - **Required correction** Define "capture radius" explicitly and state how it was computed from the simulation data.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Post-translational modification claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The final sentence states that the study "serves as the basis for understanding the effects of post-translational modifications," but no post-translational modification is simulated or discussed in the abstract.
+  - **Required correction** Either clarify how the current results directly inform post-translational modification effects or soften the claim to indicate a future direction.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Comparison to prior work
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not situate the findings relative to previous computational or experimental studies of CTT behavior, making it difficult to assess novelty.
+  - **Required correction** Add a brief statement in the abstract or introduction indicating how these results differ from or extend prior work.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract does not provide sufficient methodological or quantitative detail to establish any of the central claims. The stability claim (R1-M1) is particularly unsupported, and the quantitative distribution claims (R1-M2) and environmental sensitivity claims (R1-M3) lack the necessary statistical and methodological context.
+- **Assessment against Nature-style criteria** Originality cannot be fully assessed from the abstract alone, though the comparative alpha/beta CTT analysis and the environmental sensitivity focus suggest a potentially novel angle. Scientific importance is moderate to high given the relevance to microtubule regulation and motor protein function, but the strength of the importance claim depends on the validity of the kinesin motility link, which is not established. Interdisciplinary readership is plausible, spanning biophysics, cell biology, and computational chemistry, but the abstract is written in a way that is accessible to specialists rather than a broad audience. Technical soundness is not assessable from the abstract; the absence of methodological detail and statistical treatment is a major limitation. Readability for nonspecialists is adequate at the level of the narrative, but the lack of definitions and quantitative context reduces accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents interesting hypotheses and a reasonable study design, but the central quantitative and mechanistic claims cannot be verified without the full manuscript. A supportive recommendation would require the full methods, convergence analyses, statistical treatment, and a more carefully qualified link between CTT distribution and kinesin motility.
+
+## Risk / unsupported claims
+- The claim that alphaCTT contributes to MT stability is unsupported by any evidence described in the abstract.
+- The quantitative 4 nm extension of betaCTT is unverifiable without methodological detail and uncertainty estimates.
+- The claim that betaCTT distribution biases explain kinesin motility is unsupported; no mechanistic model or direct evidence is provided.
+- The relative sensitivities to salt, pH, and position are unverifiable without information on tested ranges, replicates, and statistical methods.
+- The statement that the study serves as a basis for understanding post-translational modification effects is not supported by any simulation or analysis described in the abstract.

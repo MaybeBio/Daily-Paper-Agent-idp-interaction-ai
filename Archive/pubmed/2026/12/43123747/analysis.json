@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43123747",
+  "title": "ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines.",
+  "authors": "Feng, Yue-Hua; Ji, Hui; Yan, Xiao-Ying; Zhang, Shao-Wu; Shi, Jian-Yu",
+  "journal": "IEEE journal of biomedical and health informatics",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 3,
+  "one_liner_zh": "该文提出LLM增强的原型元学习框架ProtoSynNet，用于少样本细胞系中的药物协同预测，对象为药物组合而非无序蛋白/IDR，且无PPI机制建模或AI/物理模拟方法，仅与AI方法有弱关联。",
+  "abstract": "Drug combination therapy has demonstrated significant advantages over monotherapy in personalized oncology by reducing drug resistance and toxicity. However, existing methods predominantly rely on large datasets, leading to limited generalization to data-scarce cell lines. Furthermore, the few existing meta-learning methods often suffer from architectural complexity, optimization difficulty, and poor interpretability. Here, we propose ProtoSynNet, a prototype-driven episodic meta learning framework, designed to learn transferable discriminative embedding spaces and stable class representation mechanisms, enabling accurate drug synergy prediction in data-scarce cell lines through effective cross-cell-line knowledge transfer. First, drug semantic representations derived from BioBERT, a biomedical large language model (LLM), are combined with molecular structural features and cell-line features to construct enriched tri-modal representations. To enhance knowledge-level consistency between semantic and molecular drug information, a knowledge graph (KG) guided alignment mechanism is incorporated into feature learning. Since these heterogeneous modalities may exhibit different noise levels and missing patterns, a Reliability-aware Dynamic Tri-modal Gated Fusion Encoder (RDTGFE) is further proposed to learn sample specific modality weights, adaptively suppressing unreliable inputs during fusion. We further design a prototype network enhanced by intra-class distance reweighting (IDR) and a Prototype Margin Constraint (PMC): IDR refines prototype estimation by adaptively weighting support samples, mitigating outlier sensitivity and improving prototype representations, while PMC explicitly enforces a separation margin between class prototypes in the embedding space to strengthen discriminability. Consequently, for data-scarce cell lines, ProtoSynNet can rapidly construct prototypes and make predictions without task-specific fine-tuning, improving robustness to noise and distribution shifts. Experimental results demonstrate that ProtoSynNet outperforms existing baseline methods under few-shot and low similarity settings, while ablation studies verify the contribution of each core component. Additionally, interpretability analyses link performance differences to metric distances in the prototype space, providing a geometry-based explanation for cross-cell-line transfer efficacy. Furthermore, ProtoSynNet identifies novel synergistic drug combinations in several understudied malignancies, highlighting its practical value for precision oncology.",
+  "abstract_zh": "联合用药治疗在个性化肿瘤学中相较于单一疗法展现出显著优势，通过降低耐药性和毒性。然而，现有方法主要依赖大型数据集，导致对数据稀缺细胞系的泛化能力有限。此外，少数现有的元学习方法常面临架构复杂、优化困难及可解释性差的问题。在此，我们提出ProtoSynNet，一种原型驱动的情景元学习框架，旨在学习可迁移的判别性嵌入空间和稳定的类表示机制，通过有效的跨细胞系知识迁移，实现对数据稀缺细胞系的药物协同作用准确预测。首先，源自BioBERT（一种生物医学大型语言模型（LLM））的药物语义表示与分子结构特征及细胞系特征相结合，构建丰富的三模态表示。为增强语义与分子药物信息之间的知识级一致性，在特征学习中引入知识图谱（KG）引导的对齐机制。由于这些异质模态可能表现出不同的噪声水平和缺失模式，我们进一步提出一种可靠性感知的动态三模态门控融合编码器（RDTGFE），以学习样本特定的模态权重，在融合过程中自适应抑制不可靠输入。我们进一步设计了一种由类内距离重加权（IDR）和原型边界约束（PMC）增强的原型网络：IDR通过自适应加权支持样本来细化原型估计，减轻离群点敏感性并改善原型表示，而PMC则在嵌入空间中显式强制类原型之间的分离边界，以增强判别性。因此，对于数据稀缺细胞系，ProtoSynNet无需任务特定微调即可快速构建原型并进行预测，提高了对噪声和分布偏移的鲁棒性。实验结果表明，ProtoSynNet在少样本和低相似性设置下优于现有基线方法，而消融研究验证了每个核心组件的贡献。此外，可解释性分析将性能差异与原型空间中的度量距离联系起来，为跨细胞系迁移效果提供了基于几何的解释。进一步地，ProtoSynNet在几种研究不足的恶性肿瘤中识别出新的协同药物组合，突显了其在精准肿瘤学中的实际价值。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43123747/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123747/",
+  "paper_page_path": "papers/pubmed/43123747/index.html"
+}

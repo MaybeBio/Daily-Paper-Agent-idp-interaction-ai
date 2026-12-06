@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43107718",
+  "title": "CircaNet: a circadian biology atlas.",
+  "authors": "Pandey, Shweta; Bajetha, Harsh; Sankhdher, Raghav; Kumar, Prasun; Kumawat, Rounak; Bhardwaj, Anshu",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-29",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 5,
+  "one_liner_zh": "CircaNet是一个昼夜节律生物学知识图谱资源，整合了基因表达、变异、互作网络及LLPS/IDR预测，虽涉及IDR和互作数据，但作为数据库资源缺乏对无序蛋白介导PPI机制的实质建模。",
+  "abstract": "The circadian rhythm contributes to physiological homeostasis by coordinating biological processes across tissues and temporal scales. Disruption of circadian rhythm has been associated with a broad spectrum of human diseases, highlighting the need for an integrated framework to understand the molecular basis of circadian function. Towards this, CircaNet is designed as a gene-centric circadian biology atlas integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources-the source being explicitly mentioned for data provenance. CircaNet has three core modules: Base, Integrative and Search, each offering curated data, including data analysed with custom-built pipelines. The Base module has three submodules: Gene Catalog, Gene Profile, and Orthologs. The Integrative module comprises six submodules, namely, Variants, Structure, Rhythmicity, Network, Disease, and Expression. The Search module has three submodules, namely, Simple, Comparative, and Advanced search. These modules integrate information spanning rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships. The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs. CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology. CircaNet is freely available at: https://datascience.imtech.res.in/anshu/circanet.",
+  "abstract_zh": "昼夜节律通过协调跨组织和时间尺度的生物过程，有助于生理稳态的维持。昼夜节律的紊乱与多种人类疾病相关，凸显了建立综合框架以理解昼夜节律功能分子基础的必要性。为此，CircaNet被设计为一个以基因为中心的昼夜节律生物学图谱，整合了核心时钟组件及参与昼夜节律和日节律的基因，数据来源于已发表的资源——并明确注明来源以确保数据可追溯性。CircaNet包含三个核心模块：基础（Base）、整合（Integrative）和搜索（Search），每个模块均提供精选数据，包括使用定制流程分析的数据。基础模块包含三个子模块：基因目录（Gene Catalog）、基因谱（Gene Profile）和直系同源（Orthologs）。整合模块由六个子模块组成，即变异（Variants）、结构（Structure）、节律性（Rhythmicity）、网络（Network）、疾病（Disease）和表达（Expression）。搜索模块包含三个子模块，即简单（Simple）、比较（Comparative）和高级（Advanced）搜索。这些模块整合了节律性基因表达、遗传变异、分子相互作用、共表达网络、疾病关联及直系同源关系等信息。该资源还纳入了群体水平变异频率和变异效应的计算预测，包括来自语言模型、AlphaMissense、液-液相分离（LLPS）倾向及内在无序区域（IDRs）的预测。CircaNet是一个符合FAIR原则的增值知识资源，支持昼夜节律生物学中的候选基因和变异优先级排序及假设生成。CircaNet可免费访问：https://datascience.imtech.res.in/anshu/circanet。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107718/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107718/",
+  "paper_page_path": "papers/pubmed/43107718/index.html"
+}

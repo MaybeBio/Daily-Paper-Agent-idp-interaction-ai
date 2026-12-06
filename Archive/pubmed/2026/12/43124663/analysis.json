@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43124663",
+  "title": "Environment-Sensitive Extension and Retraction of Intrinsically Disordered Tubulin C-Terminal Tails.",
+  "authors": "Adachi, Koki; Takano, Mitsunori",
+  "journal": "The journal of physical chemistry. B",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用全原子分子动力学模拟研究微管上无序微管蛋白C末端尾巴(CTT)的构象分布及其环境敏感性，揭示alphaCTT贴附表面而betaCTT伸展捕获互作蛋白的机制，属于无序蛋白区域介导蛋白互作机制建模，方法为物理模拟，对象与互作机制高度相关。",
+  "abstract": "Microtubule (MT) is a cylindrical assembly of alphabeta-tubulin heterodimers, providing the track for MT-based molecular motors, and its own stability is controlled by GTP hydrolysis in beta-tubulin. Tubulin C-terminal tails (CTTs) are considered to be involved in both the interaction with MT-binding proteins and MT stability. However, due to the intrinsic disorder of CTT and the large size of MT, even elucidating the structural properties of CTT on the MT surface remains challenging. Here, using all-atom molecular dynamics simulation, we investigated the 3D distribution of CTT and its sensitivity to the surrounding environment. We show that alphaCTT (CTT of alpha-tubulin) tends to adhere to the MT outer surface, contributing to MT stability, whereas betaCTT extends from the MT outer surface by  approximately 4 nm, preparing a large capture radius for MT-binding proteins. The distribution of betaCTT exhibits longitudinal and azimuthal biases, explaining the characteristic motility of the kinesin motor. The sensitivity of the CTT distribution to the salt concentration is relatively weak, whereas the sensitivities to pH and the position within MT are high, especially for betaCTT. The observed difference between alphaCTT and betaCTT comes from the difference in the local electrostatic environment around CTTs. The present study highlights the importance of electrostatic interactions in the structural properties of CTT, which serves as the basis for understanding the effects of post-translational modifications.",
+  "abstract_zh": "微管（MT）是由αβ-微管蛋白异二聚体组成的圆柱形组装体，为基于微管的分子马达提供轨道，其自身稳定性受β-微管蛋白中GTP水解的调控。微管蛋白C末端尾巴（CTTs）被认为既参与与微管结合蛋白的相互作用，也影响微管稳定性。然而，由于CTT的固有无序性和微管的大尺寸，即使阐明微管表面CTT的结构特性也仍具挑战性。在此，我们利用全原子分子动力学模拟，研究了CTT的三维分布及其对周围环境的敏感性。我们表明，αCTT（α-微管蛋白的CTT）倾向于附着于微管外表面，有助于微管稳定性，而βCTT从微管外表面延伸约4纳米，为微管结合蛋白准备了较大的捕获半径。βCTT的分布表现出纵向和方位角偏差，解释了驱动蛋白马达的特征性运动。CTT分布对盐浓度的敏感性相对较弱，而对pH和微管内位置的敏感性较高，尤其是βCTT。观察到的αCTT与βCTT之间的差异源于CTT周围局部静电环境的差异。本研究强调了静电相互作用在CTT结构特性中的重要性，这为理解翻译后修饰的影响奠定了基础。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43124663/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43124663/",
+  "paper_page_path": "papers/pubmed/43124663/index.html"
+}

@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, or supplementary material were provided
+- **Shared manuscript claim summary** The authors report a high-throughput microfluidic platform (STAMPPPING) used to measure >1,500 direct interactions between disordered activation domains (ADs) and coactivators. They identify 336 detectable direct interactions, over 100 of which are new. They report that coactivators bind specific AD subsets via distinct mechanisms, and that p300 binds over 100 ADs through multivalent interactions with affinities correlating with cellular activation strengths. Two p300 recognition modes are described.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data provided
+- **Missing materials affecting confidence** Full methods, all quantitative data, statistical analyses, figure panels, validation experiments, and any comparison with prior datasets
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially valuable resource and a technically ambitious approach to a long-standing problem in transcriptional regulation. The scale of the interaction matrix and the focus on disordered activation domains are timely. However, the abstract alone does not provide sufficient detail to evaluate the robustness of the measurements, the statistical thresholds used to define "detectable" interactions, or the strength of the claimed correlation between binding affinity and activation strength. The mechanistic claims regarding two p300 recognition modes are intriguing but under-specified. The work is likely of interest to the transcription and gene regulation community, but the case for its central conclusions is not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers studying transcriptional activation mechanisms, intrinsically disordered proteins, coactivator biology, and high-throughput protein interaction technologies. The resource of >1,500 AD-coactivator measurements and the focus on p300 recruitment would be of direct use to those investigating gene activation specificity and the molecular basis of transcriptional dysregulation in disease.
+- **Major strengths** The scale of the interaction dataset (>1,500 pairs) is substantial and addresses a gap in direct, quantitative measurements for disordered AD-coactivator interactions. The identification of over 100 previously unreported interactions suggests the platform can expand the known interaction space. The link between biophysical affinity and cellular activation strength, if robust, would provide a valuable quantitative framework. The description of distinct recognition modes for p300 offers a mechanistic hypothesis that is testable and conceptually useful.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The platform measures "direct interactions" and identifies "336 detectable direct interactions" among >1,500 pairs.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not describe how "detectable" is defined, what the dynamic range of the affinity measurements is, what the false positive and false negative rates are, or how the platform was validated against established methods such as ITC, MST, or SPR. Without these details, the reliability of the 336 interactions and the quantitative affinity values cannot be assessed.
+  - **Why it matters** The central value of the manuscript rests on the accuracy and reproducibility of the interaction measurements. If the threshold for detection is permissive or the affinity range is narrow, the biological conclusions about specificity and correlation with activation strength could be artifacts of the assay.
+  - **Resolution test** Provide validation data against orthogonal methods for a representative subset of interactions, define the detection threshold with a statistical model, and report the dynamic range and error of the affinity measurements.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Support for claims
+  - **Claim pointer** "p300 directly binds over 100 ADs through multivalent interactions with affinities that can correlate with cellular activation strengths."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states a correlation between p300 binding affinity and cellular activation strength but does not report the correlation coefficient, the number of data points, the statistical significance, or whether the correlation holds across different AD classes or activation assays. The phrase "can correlate" is ambiguous and does not establish a generalizable relationship.
+  - **Why it matters** The claim that affinity predicts activation strength is a key conceptual advance. If the correlation is weak, limited to a subset, or confounded by other factors such as expression level or nuclear localization, the conclusion would be substantially weakened.
+  - **Resolution test** Report the correlation statistics, the range of affinities and activation strengths, and a discussion of potential confounders. Show whether the correlation is preserved when controlling for AD length, hydrophobicity, or other sequence features.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Mechanistic support
+  - **Claim pointer** "Two p300 recognition modes are depicted: helix-driven binding through one dominant interface, and helix plus intrinsically disordered region-driven binding through multiple contacts."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract describes two recognition modes but does not provide structural, mutational, or biophysical evidence that distinguishes them. It is unclear whether these modes are inferred from sequence features, from binding kinetics, or from mutagenesis. The claim that one mode involves "one dominant interface" versus "multiple contacts" requires direct evidence.
+  - **Why it matters** The mechanistic distinction is central to the claim that coactivators use "distinct mechanisms" to bind ADs. Without supporting data, this remains a speculative interpretation rather than an established finding.
+  - **Resolution test** Provide mutagenesis data, structural models, or binding experiments that directly test the proposed interfaces and contact stoichiometry for representative ADs in each mode.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Platform name
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The acronym STAMPPPING is introduced without expansion or explanation of what it stands for.
+  - **Required correction** Define the acronym at first use and briefly describe the platform's core principle.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Interaction dataset
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract states that >1,500 pairs were assayed and 336 interactions were detected, but does not specify how many coactivators and how many ADs were included, or whether the matrix was complete or sparse.
+  - **Required correction** Report the number of ADs and coactivators tested and the coverage of the interaction matrix.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Context
+  - **Affected element** Comparison to prior work
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract notes that >100 interactions are "not previously reported" but does not reference the prior datasets used for comparison.
+  - **Required correction** Cite the databases or studies used to define previously known interactions and state the criteria for "previously reported."
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The detection threshold and validation of the platform must be documented, and the correlation between affinity and activation strength must be quantified with appropriate statistics. R1-M3 is important but not blocking if the mechanistic claims are framed as hypotheses.
+- **Assessment against Nature-style criteria** Originality: High. The scale of direct AD-coactivator affinity measurements is novel and addresses a gap in the field. Scientific importance: Potentially high, as the link between affinity and activation strength could inform models of transcriptional regulation. Interdisciplinary readership: Moderate. The work will appeal primarily to biochemists, biophysicists, and molecular biologists; the abstract is accessible but the broader cell biology impact is not yet demonstrated. Technical soundness: Not assessable from the abstract alone. The platform's accuracy and reproducibility are not documented. Readability for nonspecialists: The abstract is clear and well-structured, though the acronym and the mechanistic description could be more accessible.
+- **Recommendation posture** Supportive if technical concerns are resolved. The conceptual advance and resource value are clear, but the current abstract does not provide enough evidence to establish the central claims. A revised version with validation data, statistical details, and a more precise description of the mechanistic evidence would be needed to support publication.
+
+## Risk / unsupported claims
+- The claim of "336 detectable direct interactions" is unsupported without a defined detection threshold and validation data.
+- The claim that "affinities can correlate with cellular activation strengths" is unsupported without correlation statistics and control for confounders.
+- The claim of "distinct mechanisms" for coactivator binding is unsupported without direct mechanistic evidence.
+- The claim that p300 binds "over 100 ADs" is unsupported without a clear definition of binding and the assay's false positive rate.
+- The two p300 recognition modes are described as "depicted" but no figure is available for assessment.

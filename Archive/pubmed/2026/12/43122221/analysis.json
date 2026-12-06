@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43122221",
+  "title": "Molecular View on the Heterogeneous Structure and Dynamics of a P‑Body Condensate.",
+  "authors": "Wang, Liguo; Bozoflu, Mert; Marrink, Siewert J",
+  "journal": "ACS central science",
+  "published_date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用Martini3-IDP粗粒化模型对多组分P-body凝聚体进行MD模拟，揭示其内部异质结构与IDR构象动态及RNA客户分配机制，直接聚焦无序蛋白介导的凝聚体互作机制建模，与课题高度契合。",
+  "abstract": "Biomolecular condensates are multicomponent organelles that orchestrate diverse cellular functions, yet their emergent internal structures remain poorly understood. Here we use the recently developed coarse-grained Martini3-IDP model to perform a molecular dynamics simulation of a multicomponent P-body condensate with a realistic composition, comprising six different scaffold proteins and both short and long client RNA mimics. We reveal the interior structure and dynamics of this condensate to be highly heterogeneous, featuring local solvent cavities with enhanced mobility. Furthermore, we uncover component-specific differences in conformation behavior. Whereas the terminal intrinsically disordered regions (IDRs) of Xrn1 display limited conformation sampling due to strong interactions with the scaffold proteins, the Dhh1 C-terminal IDR and Pat1 N-terminal IDR retain substantially greater flexibility. For client dynamics, length-dependent client partitioning is observed, arising from increased interaction valency of the long RNA mimic compared to the short one. For the latter, two client states were identified, characterized by distinct exchange behavior between the dilute and condensate phase. Together, this study establishes a heterogeneous picture of multicomponent condensate internal architecture and dynamics, advancing our understanding of how complex condensate architectures emerge from intricate molecular interactions in realistic condensates.",
+  "abstract_zh": "生物分子凝聚体是多组分细胞器，协调多种细胞功能，但其涌现的内部结构仍知之甚少。在此，我们使用最近开发的粗粒化Martini3-IDP模型，对具有现实组成的多组分P体凝聚体进行分子动力学模拟，该凝聚体包含六种不同的支架蛋白以及短和长两种客户RNA模拟物。我们揭示该凝聚体的内部结构和动力学高度异质，特征为具有增强流动性的局部溶剂腔。此外，我们发现了组分特异性的构象行为差异。Xrn1的末端 intrinsically disordered regions (IDRs) 因与支架蛋白的强相互作用而表现出有限的构象采样，而Dhh1 C端IDR和Pat1 N端IDR则保留显著更大的灵活性。对于客户动力学，观察到长度依赖的客户分配，这源于长RNA模拟物相比短RNA模拟物具有更高的相互作用价态。对于后者，识别出两种客户状态，其特征为在稀释相和凝聚相之间具有不同的交换行为。综合来看，本研究建立了多组分凝聚体内部结构和动力学的异质图景，推进了我们对复杂凝聚体结构如何从现实凝聚体中复杂分子相互作用中涌现的理解。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122221/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43122221/",
+  "paper_page_path": "papers/pubmed/43122221/index.html"
+}

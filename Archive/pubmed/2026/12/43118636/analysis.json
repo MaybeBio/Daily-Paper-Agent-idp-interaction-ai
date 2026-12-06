@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43118636",
+  "title": "RNA G-quadruplex-binding proteins: emerging biological principles and discovery strategies.",
+  "authors": "Feng, Ying; Zhou, Yicen; Yan, Jian; Kwok, Chun Kit",
+  "journal": "Current opinion in chemical biology",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 6,
+  "one_liner_zh": "综述RNA G-四链体结合蛋白的发现策略与机制原理，涉及相分离和深度学习预测，但对象为RNA结构而非无序蛋白，互作机制建模深度有限。",
+  "abstract": "RNA G-quadruplexes (rG4s) are dynamic non-canonical RNA structures that recruit rG4-binding proteins (rG4BPs) to orchestrate post-transcriptional gene regulation through structural remodeling, effector recruitment, and multivalent interactions. Dysregulated rG4BP-RNA networks drive pathological processes, including aberrant translation, toxic protein aggregation, and pathological phase transitions in cancer, neurodegeneration, and viral infections. Recent methodological advances, including proximity labeling strategies, degradation-based profiling, and deep learning prediction frameworks, have enabled the systematic discovery of rG4BPs across species, cell types, and subcellular compartments. These approaches have revealed functionally diverse rG4BPs that regulate translation, RNA stability, alternative splicing, and biomolecular phase separation, thereby revealing context-dependent roles in chromatin-associated RNA metabolism and stress-responsive condensate assembly in cells. This review first explores the emerging mechanistic principles governing rG4-rG4BP interactions and their therapeutic potential in disease-associated RNA networks, followed by a comprehensive summary of state-of-the-art experimental and computational strategies for rG4BP identification.",
+  "abstract_zh": "RNA G-四链体 (RNA G-quadruplexes, rG4s) 是非经典动态RNA结构，通过招募rG4结合蛋白 (rG4-binding proteins, rG4BPs) 来协调转录后基因调控，其机制涉及结构重塑、效应器招募及多价相互作用。失调的rG4BP-RNA网络驱动病理过程，包括异常翻译、毒性蛋白聚集及癌症、神经退行性疾病和病毒感染中的病理性相转变。近期方法学进展，包括邻近标记策略、基于降解的谱分析及深度学习预测框架，已实现跨物种、细胞类型及亚细胞区室中rG4BPs的系统性发现。这些方法揭示了功能多样的rG4BPs，它们调控翻译、RNA稳定性、选择性剪接及生物分子相分离，从而揭示其在染色质相关RNA代谢和细胞应激响应凝聚体组装中的情境依赖性作用。本综述首先探讨了调控rG4-rG4BP相互作用的新兴机制原理及其在疾病相关RNA网络中的治疗潜力，随后全面总结了用于rG4BP鉴定的前沿实验和计算策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43118636/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118636/",
+  "paper_page_path": "papers/pubmed/43118636/index.html"
+}

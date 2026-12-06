@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and resource description as presented in the abstract
+- **Shared manuscript claim summary** The authors describe CircaNet, a gene-centric circadian biology atlas integrating curated data on core clock components, rhythmic gene expression, genetic variants, molecular interactions, co-expression networks, disease associations, and orthologous relationships, with three core modules (Base, Integrative, Search) and submodules, incorporating population-level variant frequencies and computational predictions, and claim FAIR compliance and utility for candidate-gene and variant prioritization.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** Full manuscript, methods description, data sources with versioning, validation analyses, web interface details, FAIR compliance documentation, and any quantitative performance metrics
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful resource concept for circadian biology, but the provided material is insufficient to evaluate the scientific rigor, data completeness, or functional utility of CircaNet. The description is largely structural, listing modules and submodules without evidence of data quality, coverage, or validation. The claim of FAIR compliance and the value for hypothesis generation are not substantiated by any data or analysis in the abstract.
+- **Who would be interested in the results, and why** Researchers in circadian biology, chronobiology, and related fields such as sleep medicine, metabolic disorders, and cancer biology would be interested if the resource delivers on its described integration of genomic, transcriptomic, and variant data. Clinicians and geneticists studying circadian-related diseases might also find value in variant prioritization features, provided the underlying data and predictions are validated.
+- **Major strengths** The concept of a gene-centric atlas integrating multiple data types (expression, variants, interactions, disease associations) is timely and potentially valuable. The explicit mention of data provenance and the inclusion of modern prediction tools (AlphaMissense, language models, LLPS propensity) suggest awareness of current bioinformatics standards. The modular design (Base, Integrative, Search) could facilitate user navigation if implemented well.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The resource "integrating core clock components and genes involved in circadian and diurnal rhythms, sourced from published resources" and "data analysed with custom-built pipelines"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No information is provided on the criteria for gene inclusion, the specific published resources used, the versioning of those resources, or the nature of the custom-built pipelines. Without this, the completeness and accuracy of the gene catalog cannot be assessed.
+  - **Why it matters** A gene-centric atlas is only as reliable as its gene list and data provenance. If inclusion criteria are arbitrary or pipelines are not validated, downstream analyses and user conclusions could be compromised.
+  - **Resolution test** Provide a detailed methods section describing gene selection criteria, source databases with access dates, and validation of custom pipelines against gold-standard datasets.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "The resource further incorporates population-level variant frequencies and computational predictions of variant effects, including predictions from language models, AlphaMissense, propensity for LLPS and IDRs"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract does not specify which population-level datasets are used (e.g., gnomAD), how variant effect predictions are aggregated or scored, or whether any benchmarking against known circadian disease variants was performed. The inclusion of language model predictions is intriguing but unvalidated in this context.
+  - **Why it matters** Variant prioritization is a core claimed utility. Without clarity on data sources and prediction integration, users cannot interpret the reliability of variant-level outputs.
+  - **Resolution test** Specify the population databases and versions, describe the prediction integration framework, and provide benchmarking results against curated circadian variant sets.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** "CircaNet is a FAIR compliant value-added knowledge resource supporting candidate-gene and variant prioritization and hypothesis generation in circadian biology"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim of FAIR compliance is stated without any evidence, such as a FAIR assessment or adherence to specific standards. The claim of supporting hypothesis generation is also unsupported by any use case or example.
+  - **Why it matters** FAIR compliance is a specific, verifiable standard. Unsubstantiated claims of compliance undermine credibility. Similarly, the utility for hypothesis generation needs demonstration, not assertion.
+  - **Resolution test** Provide a FAIR self-assessment or external evaluation, and include at least one worked example showing how CircaNet leads to a novel hypothesis or prioritizes a known circadian disease variant.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract structure
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract is a dense list of modules and submodules without a clear narrative of what a user can do with the resource or what unique value it offers over existing circadian databases.
+  - **Required correction** Add a sentence describing a typical user workflow or a key differentiating feature compared to existing resources.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Interdisciplinary readership
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** Terms such as "LLPS" and "IDRs" are used without definition, which may alienate readers from clinical or non-computational backgrounds.
+  - **Required correction** Define these terms at first use or provide a brief parenthetical explanation.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Data coverage
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not state the number of genes, variants, or interactions included, making it impossible to gauge the scale of the resource.
+  - **Required correction** Include summary statistics (e.g., number of genes, variants, tissues) in the abstract or main text.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract lacks methodological detail, validation evidence, and FAIR compliance documentation, all of which are essential to establish the resource's reliability and utility.
+- **Assessment against Nature-style criteria**  
+  - Originality: The concept of a circadian-specific gene-centric atlas is not entirely novel, as other circadian databases exist, but the integration of modern variant effect predictors (language models, AlphaMissense) may offer some novelty. This cannot be fully assessed from the abstract.  
+  - Scientific importance: Potentially high for the circadian community, but the importance is not demonstrated without evidence of data quality or unique capabilities.  
+  - Interdisciplinary readership: The resource could appeal to molecular biologists, geneticists, and clinicians, but the abstract's technical density may limit accessibility.  
+  - Technical soundness: Not assessable from the abstract; no methods, validation, or benchmarking provided.  
+  - Readability for nonspecialists: The abstract is structured but jargon-heavy and lacks a clear user-oriented narrative.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a potentially useful resource, but the absence of methodological detail, validation, and FAIR evidence means the core claims cannot be evaluated. Supportive if the full manuscript addresses the major concerns with rigorous data and analysis.
+
+## Risk / unsupported claims
+- FAIR compliance is claimed but not evidenced.
+- The utility for candidate-gene and variant prioritization is asserted without demonstration.
+- The integration of "data analysed with custom-built pipelines" is unverifiable without pipeline descriptions.
+- The completeness of the gene catalog and variant data is unquantified.
+- The value for hypothesis generation is not illustrated with any example.

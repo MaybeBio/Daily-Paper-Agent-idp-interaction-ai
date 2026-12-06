@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43119099",
+  "title": "INTEGRATOR: structural elucidation of the INO80 chromatin remodeler via experimentally guided molecular simulations.",
+  "authors": "Nde, Jules; Panapitiya, Gihan; Cheung, Margaret S; Maupin, C Mark; Sardiu, Mihaela E",
+  "journal": "Journal of structural biology",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用XL-MS约束、AlphaFold模型、分子对接和粗粒化AWSEM MD的整合建模流程，解析INO80染色质重塑复合物中高度动态/无序的NHP10模块结构，揭示其招募其他动态模块的机制，属于无序蛋白复合物互作机制建模，方法上AI与物理模拟并用，高度契合本课题。",
+  "abstract": "The INO80 chromatin remodeling complex plays a central role in DNA repair, transcription, and replication. Yet, a comprehensive understanding of its structural organization remains incomplete because several subunits are dynamic and are shared with related remodeling complexes. Here, we present an XL-MS-informed computational modeling workflow for the Saccharomyces cerevisiae INO80 complex that integrates available structural information, AlphaFold-based subunit models, molecular docking, and coarse-grained AWSEM molecular dynamics (MD) refinement. Our results reveal the spatial and dynamic organization of key modules, ARP8, ARP5, NHP10, and RVB1/2, within the complex. The resulting structural model agrees with crosslinking constraints used during model construction and highlights the architecture of the previously uncharacterized NHP10 module. This module, including the C-terminal region of the Ino80 scaffolding protein, has remained elusive due to its intrinsic flexibility and lack of high-resolution structural data. To facilitate this integrative modeling, we also present INTEGRATOR (INTEGRAtive TempOral and stRuctural Analysis of protein modules), a workflow package for generating experimentally informed structural hypotheses for large, flexible protein assemblies. The resulting models provide a framework for further structural and functional investigation. Our findings demonstrate that integrative modeling can predict the role of highly disordered protein complexes, such as the NPH10 module, in recruiting other dynamic modules into large protein assemblies, and offer a generalizable framework for predicting the architecture of other complex and heterogeneous molecular machines, a prerequisite for understanding the associated diseases.",
+  "abstract_zh": "INO80染色质重塑复合物在DNA修复、转录和复制中发挥核心作用。然而，由于其多个亚基具有动态性，并与其他相关重塑复合物共享，对其结构组织的全面理解仍不完整。在此，我们提出了一种基于XL-MS信息的计算建模流程，用于酿酒酵母（Saccharomyces cerevisiae）INO80复合物，该流程整合了现有结构信息、基于AlphaFold的亚基模型、分子对接以及粗粒化AWSEM分子动力学（molecular dynamics, MD）精化。我们的结果揭示了复合物内关键模块ARP8、ARP5、NHP10和RVB1/2的空间及动态组织。所得结构模型与建模过程中使用的交联约束一致，并突出了先前未表征的NHP10模块的架构。该模块，包括Ino80支架蛋白的C端区域，因其固有柔性和缺乏高分辨率结构数据而一直难以捉摸。为促进这种整合建模，我们还提出了INTEGRATOR（INTEGRAtive TempOral and stRuctural Analysis of protein modules），一个用于生成大型柔性蛋白组装体实验信息结构假设的工作流包。所得模型为进一步的结构和功能研究提供了框架。我们的发现表明，整合建模能够预测高度无序蛋白复合物（如NHP10模块）在将其他动态模块招募到大型蛋白组装体中的作用，并为预测其他复杂异质分子机器的架构提供了可推广的框架，这是理解相关疾病的前提。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119099/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119099/",
+  "paper_page_path": "papers/pubmed/43119099/index.html"
+}

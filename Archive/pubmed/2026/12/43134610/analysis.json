@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43134610",
+  "title": "Segmental Acceleration in Protein Condensates.",
+  "authors": "Muthukumar, Keerthivasan; Szala-Mendyk, Beata; Devarajan, Dinesh Sundaravadivelu; Molski, Andrzej; Kim, Young C; Nikoubashman, Arash; Mittal, Jeetain",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用粗粒化显式溶剂MD模拟系统比较FUS-LC等IDP在凝聚体与稀相中的分段动力学，揭示凝聚体加速局部段弛豫而减慢链尺度运动的机制，直接关联IDP相分离中的互作与动态机制建模。",
+  "abstract": "Biomolecular condensates are essential to cellular processes and organization, and are typically formed by weak, multivalent interactions among biomolecules, such as intrinsically disordered proteins (IDPs). Because condensates are much more viscous than the surrounding solution, they are generally expected to slow protein motions. While the length-scale-dependent dynamics of IDPs in dilute and dense phases have been studied separately, a systematic comparison of how these dynamics change upon phase separation remains lacking. In this study, we use coarse-grained, explicit-solvent molecular dynamics simulations to compare the segmental dynamics between the dilute and dense phases of the low-complexity domain of the RNA-binding protein Fused in Sarcoma (FUS-LC) and compositionally similar model IDPs of different lengths. Short protein segments, contrary to expectation, relax faster within the condensate than in the dilute phase, whereas segments longer than about one-seventh of the chain relax more slowly. Our results suggest that this crossover arises because chain collapse in the dilute phase slows local relaxation, whereas neighboring chains in the condensate slow chain-scale relaxation. The dilute phase sets both the magnitude of the speed-up and the segment length up to which it extends: dilute-phase relaxation changes with chain length and interaction strength, whereas relaxation within the condensate, at a fixed protein concentration, does not. Slower water dynamics increase the speed-up, whereas removing water eliminates it. Overall, our results suggest that condensates slow global protein motions but accelerate local ones, which may help preserve the liquid-like nature of the condensate's interior.",
+  "abstract_zh": "生物分子凝聚体对细胞过程和细胞组织至关重要，通常由生物分子（如固有无序蛋白 (intrinsically disordered proteins, IDPs)）之间的弱多价相互作用形成。由于凝聚体比周围溶液粘稠得多，通常预期它们会减缓蛋白质运动。虽然稀相和稠密相中IDPs的尺度依赖性动力学已被分别研究，但关于这些动力学在相分离时如何变化的系统性比较仍然缺乏。在本研究中，我们使用粗粒化、显式溶剂分子动力学 (molecular dynamics) 模拟，比较了RNA结合蛋白Fused in Sarcoma的低复杂度结构域 (FUS-LC) 以及组成相似、长度不同的模型IDPs在稀相和稠密相中的片段动力学。与预期相反，短蛋白质片段在凝聚体内的松弛速度比在稀相中更快，而长度超过链约七分之一的片段则松弛得更慢。我们的结果表明，这种交叉现象源于稀相中的链塌缩减缓了局部松弛，而凝聚体中的邻近链则减缓了链尺度松弛。稀相既决定了加速的幅度，也决定了其延伸到的片段长度：稀相中的松弛随链长和相互作用强度变化，而凝聚体内的松弛在固定蛋白质浓度下则不变化。较慢的水动力学增加了加速效应，而去除水则消除了这种效应。总体而言，我们的结果表明，凝聚体减缓了蛋白质的整体运动，但加速了局部运动，这可能有助于保持凝聚体内部的液体样性质。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134610/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43134610/",
+  "paper_page_path": "papers/pubmed/43134610/index.html"
+}

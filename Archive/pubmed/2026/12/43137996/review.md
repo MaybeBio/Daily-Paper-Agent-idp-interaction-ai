@@ -1,0 +1,72 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors propose that mouse RIPK1 contains a central intrinsically disordered region (IDR) enriched in molecular recognition features (MoRFs) and post-translational modification sites, exhibits high liquid-liquid phase separation (LLPS) propensity, engages in extensive protein-protein interaction networks, and forms a tetrameric oligomer with distinct interface chemistries, jointly linking intrinsic disorder, condensation, and oligomerization to necroptotic signaling.
+- **Visible evidence base** Abstract text only; methods and results are summarized without quantitative data, statistical measures, or model validation metrics
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, method details for RIDAO, D(2)P(2), FuzDrop, STRING, AlphaFold, and RING v4.0, model confidence scores, sequence alignments, and any experimental validation
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible integrative computational study of RIPK1 structural features, but the evidence base is entirely descriptive and lacks quantitative support. The central claims regarding IDR location, LLPS propensity, and tetrameric assembly are not verifiable from the abstract alone. The work may be of interest to the necroptosis and biomolecular condensation communities, but the current presentation does not establish the case with sufficient rigor.
+- **Who would be interested in the results, and why** Researchers studying RIPK1 signaling, necroptosis, RHIM-mediated oligomerization, and biomolecular condensates would find the proposed link between intrinsic disorder and higher-order assembly relevant. Computational biologists interested in integrative prediction of protein behavior may also take note, though experimental validation would broaden appeal.
+- **Major strengths** The integrative use of multiple complementary computational tools is appropriate for the question. The focus on linking disorder, phase separation, and oligomerization is timely and conceptually interesting. The distinction between electrostatic interactions at kinase domains and hydrophobic interactions in the RHIM region is a specific, testable hypothesis.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that RIPK1 has a prominent IDR in the central portion, high LLPS propensity, and forms a tetramer stabilized by specific intermolecular interactions.
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** No quantitative results are reported. There are no scores, thresholds, confidence intervals, or statistical comparisons for disorder prediction, LLPS propensity, or oligomer models. The claim of a tetramer is stated without model validation metrics such as pLDDT, PAE, or interface energies.
+  - **Why it matters** Without quantitative evidence, the reader cannot assess the reliability of the predictions or distinguish robust findings from tool-specific artifacts. The central structural claims are therefore unverifiable.
+  - **Resolution test** Provide numerical outputs for each prediction tool, including disorder scores with defined cutoffs, FuzDrop p values, AlphaFold confidence metrics, and RING interaction statistics, with appropriate thresholds and error estimates.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Experimental validation
+  - **Claim pointer** The abstract implies that the predicted oligomerization and phase-separation behavior have functional relevance for RIPK1 signaling.
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** All findings are computational predictions. No experimental evidence is presented to confirm the existence of the tetramer, the IDR, or LLPS behavior in cells or in vitro.
+  - **Why it matters** Computational predictions of disorder and oligomerization are hypothesis-generating, not confirmatory. Without experimental support, the claim that these features "may jointly regulate" signaling remains speculative.
+  - **Resolution test** Include experimental validation such as size-exclusion chromatography, crosslinking, mutagenesis of the IDR or RHIM, or cellular assays for condensate formation, or clearly reframe the claims as purely predictive.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Comparative analysis
+  - **Claim pointer** The abstract states that "elevated intrinsic disorder among several RIPK1 interaction partners" was observed.
+  - **Evidence pointer** Abstract text; location not provided
+  - **Concern** The comparison is mentioned but no details are given on which partners, how many, what disorder metric was used, or what "elevated" means relative to what baseline.
+  - **Why it matters** This claim is used to support the multivalent interaction hypothesis, but without a defined comparator or statistical test, it is not interpretable.
+  - **Resolution test** Specify the interaction partner set, the disorder metric, the control group, and the statistical significance of the elevation.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract text; location not provided
+  - **Issue** The phrase "may jointly regulate" is used repeatedly, which weakens the scientific claim and leaves the reader uncertain about the strength of the findings.
+  - **Required correction** Replace speculative phrasing with precise statements about what was predicted and with what confidence, reserving functional implications for a clearly labeled discussion.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Methods description
+  - **Evidence pointer** Abstract text; location not provided
+  - **Issue** The abstract does not state which RIPK1 sequence isoform or species-specific variant was used beyond "mouse," nor which domain boundaries were defined for the kinase and RHIM regions.
+  - **Required correction** Specify the UniProt accession and residue ranges for all domains and the IDR in the full manuscript.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Tool selection
+  - **Affected element** Disorder prediction
+  - **Evidence pointer** Abstract text; location not provided
+  - **Issue** RIDAO and D(2)P(2) are used, but no rationale is given for choosing these over more widely used tools such as IUPred or PONDR.
+  - **Required correction** Justify tool selection in the methods and, if possible, show concordance with at least one independent predictor.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking. The absence of quantitative prediction outputs and the lack of any experimental validation mean the core claims are not established from the provided evidence.
+- **Assessment against Nature-style criteria** Originality is moderate; the integrative approach is not novel, though the specific focus on RIPK1 is of interest. Scientific importance is potentially high for the necroptosis field, but the current evidence is too weak to support the claims. Interdisciplinary readership is limited by the absence of experimental context. Technical soundness cannot be assessed without full methods and outputs. Readability for nonspecialists is acceptable, but the abstract is dense and would benefit from clearer framing of what is predictive versus established.
+- **Recommendation posture** Currently not established from the provided evidence. The manuscript may become publishable if the authors provide quantitative prediction data, model validation metrics, and ideally experimental confirmation, or if they substantially temper the claims to reflect the purely computational nature of the study.
+
+## Risk / unsupported claims
+- The existence of a central IDR in RIPK1 is unsupported without disorder score data and residue ranges.
+- The high LLPS propensity claim is unsupported without FuzDrop p values or comparable metrics.
+- The tetrameric assembly is unsupported without AlphaFold confidence scores and interface analysis statistics.
+- The claim that electrostatic interactions dominate kinase-domain interfaces and hydrophobic interactions dominate the RHIM region is unsupported without quantitative interaction data.
+- The functional link between predicted features and necroptotic signaling is speculative and not supported by any experimental evidence.
+- The comparative disorder claim regarding interaction partners is uninterpretable without defined comparators and statistics.

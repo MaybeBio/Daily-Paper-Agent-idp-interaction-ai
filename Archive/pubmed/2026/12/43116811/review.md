@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract, without access to methods, figures, or supporting data
+- **Shared manuscript claim summary** The authors use residue-resolution coarse-grained simulations of FUS, hnRNPA1, and TDP-43 low-complexity domains to compare free and condensed chains under low- and high-temperature conditions maintaining dense-dilute coexistence. They report that condensation attenuates the thermal response of global chain dimensions, while Markov state analysis reveals pronounced conformational redistribution and greater temperature-induced changes in selected interconversion probabilities in condensates. Heating accelerates loss of intrachain structural and partner-identity correlations, whereas interchain contact-number correlation persists longer. The authors conclude that modest average structural changes can coexist with substantial microscopic remodeling, and that condensate dynamics are distributed across organizational levels rather than captured by a single relaxation time.
+- **Visible evidence base** Abstract text only. No methods, figures, tables, or supplementary materials provided.
+- **Missing materials affecting confidence** Full manuscript, simulation protocols, force field parameters, Markov state model construction details, convergence criteria, error estimates, and all quantitative results
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting conceptual claim that average structural order parameters can mask heterogeneous microscopic dynamics in biomolecular condensates. The three-sequence comparison is a strength, and the distinction between intrachain correlation loss and interchain contact-number persistence is a testable idea. However, the abstract alone does not provide sufficient quantitative detail to evaluate the robustness of the Markov state analysis, the statistical significance of the reported differences, or the generality of the conclusions beyond the specific coarse-grained model used. The central claim that condensate dynamics are "distributed across organizational levels" is plausible but not established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in biomolecular condensate biophysics, coarse-grained simulation methodology, and protein phase separation. The work speaks to the ongoing debate about whether condensate internal dynamics are homogeneous or heterogeneous, and would interest those developing multiscale models of condensate material properties.
+- **Major strengths** The comparative design across three biologically relevant low-complexity domains is a clear strength. The conceptual framing that average observables can mask microscopic heterogeneity is timely and well articulated. The distinction between intrachain correlation loss and interchain contact-number persistence offers a potentially novel mechanistic insight.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Markov state analysis reveals pronounced redistribution among conformations and greater temperature-induced changes in selected interconversion probabilities in condensates for all three sequences"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The abstract reports qualitative outcomes of a Markov state analysis but provides no information on the number of states, the lag time used, the convergence of the transition matrix, or the statistical uncertainty in the interconversion probabilities. Without these details, the claim that temperature-induced changes are "greater" in condensates cannot be evaluated for significance.
+  - **Why it matters** Markov state models are sensitive to discretization and lag time choices. If the state decomposition differs between free and condensed conditions, the comparison of interconversion probabilities may reflect an artifact of the model construction rather than a physical difference.
+  - **Resolution test** Provide the state count, lag time, implied timescale plots, and uncertainty estimates for the transition probabilities. Show that the reported differences between free and condensed conditions exceed the statistical error and are robust to reasonable variations in model parameters.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Condensation attenuates the thermal response of global chain dimensions"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The abstract does not report the magnitude of the attenuation, the specific order parameter used (e.g., radius of gyration, end-to-end distance), or the statistical significance of the difference between free and condensed conditions. Without quantitative values and error bars, the claim is not testable.
+  - **Why it matters** The central conceptual point is that average structure changes little while microscopic remodeling is large. This requires a quantitative demonstration that the average change is small relative to the microscopic change, not merely a qualitative statement.
+  - **Resolution test** Report the mean and standard error of the chosen chain dimension order parameter for free and condensed conditions at both temperatures, and show the effect size and significance of the condensation effect.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** "Condensate dynamics are, therefore, distributed across organizational levels rather than captured by a single characteristic molecular relaxation time"
+  - **Evidence pointer** Abstract only, location not provided
+  - **Concern** The abstract reports two correlation functions (intrachain structural and partner-identity correlations versus interchain contact-number correlation) with different decay behaviors. The conclusion that dynamics are "distributed across organizational levels" is a broad generalization from a limited set of observables in a coarse-grained model. The abstract does not establish that these two correlation functions are representative of distinct dynamical regimes rather than simply different time scales of the same underlying process.
+  - **Why it matters** The claim has implications for how condensate rheology and molecular exchange are interpreted. If the conclusion is overstated relative to the evidence, it could mislead subsequent work.
+  - **Resolution test** Show that the two correlation functions decay with distinct functional forms or time scale separations that cannot be collapsed onto a single master curve, and discuss whether the observed behavior is specific to the coarse-grained model or expected to hold in atomistic or experimental systems.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract, "partner-identity correlations"
+  - **Issue** The term "partner-identity correlations" is not defined in the abstract and may be unclear to readers outside the simulation community.
+  - **Required correction** Define the term briefly, for example as the correlation of a chain segment with its specific binding partner over time, or rephrase to a more accessible description.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Temperature conditions
+  - **Evidence pointer** Abstract, "low- and high-temperature conditions that maintain dense-dilute coexistence"
+  - **Issue** The abstract does not state the specific temperatures or how coexistence was verified. This is important for reproducibility.
+  - **Required correction** Provide the temperature values and the criterion used to confirm dense-dilute coexistence in the methods or a supplementary note.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Generality of conclusions
+  - **Evidence pointer** Abstract, "for all three sequences"
+  - **Issue** The abstract claims consistency across three sequences but does not indicate whether the magnitude of the effects is similar or whether the qualitative agreement masks quantitative differences that could be biologically relevant.
+  - **Required correction** Add a sentence quantifying the range of effects across the three sequences, or state explicitly if the effects are qualitatively but not quantitatively consistent.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central quantitative claims cannot be evaluated without statistical detail and model construction information. R1-M3 is blocking because the broad conclusion about distributed dynamics requires stronger evidence that the observed correlation functions represent distinct dynamical regimes.
+- **Assessment against Nature-style criteria** Originality: the conceptual framing is moderately original, though similar ideas about heterogeneous dynamics in condensates have appeared in recent literature. Scientific importance: the claim that average structure masks microscopic remodeling is potentially important for interpreting condensate experiments, but the evidence base is too thin to assess impact. Interdisciplinary readership: the abstract is written for a biophysics audience and would not be immediately accessible to cell biologists or experimentalists without additional context. Technical soundness: not assessable from the abstract alone, and the missing statistical details are a concern. Readability for nonspecialists: the abstract is concise but uses specialized terms without definition.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual claim is interesting and the comparative design is appropriate, but the abstract does not provide sufficient quantitative or methodological detail to support the central conclusions. A full manuscript with detailed methods and statistical analysis would be required to assess whether the case is made.
+
+## Risk / unsupported claims
+- The claim that condensation attenuates thermal response of global chain dimensions is unsupported without quantitative values and error bars.
+- The claim that Markov state analysis reveals "pronounced" redistribution and "greater" temperature-induced changes is unsupported without model construction details and uncertainty estimates.
+- The claim that dynamics are "distributed across organizational levels" is a broad generalization from two correlation functions in a coarse-grained model and is not established.
+- The claim that "rapid partner turnover can coexist with persistent contact-number memory" is presented as a general finding but is only supported by a single simulation model system.
+- The generalizability of the findings to experimental condensates or to other protein sequences is not assessable from the abstract.
