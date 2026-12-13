@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43146428",
+  "title": "Pathogenic THRB Splice Site Variants Lead to Exon 4 Skipping and TRbeta1 Gain of Function.",
+  "authors": "Hones, Georg Sebastian; Liao, Xiao-Hui; Sevindik, Fatma Zehra; Mahler, Elisa Annabelle; Herrmann, Philipp; Eckstein, Anja; Fuhrer, Dagmar; Moreno, Jesus Francisco; Chiang, John; Vincent, Andrea Louise; Weiss, Roy E; Dumitrescu, Alexandra Mihaela; Refetoff, Samuel; Moeller, Lars Christian",
+  "journal": "Thyroid : official journal of the American Thyroid Association",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 0,
+  "one_liner_zh": "该研究关注THRB剪接变异导致的TRbeta1功能获得性突变，属于临床遗传病机制研究，不涉及无序蛋白、蛋白互作或AI/物理模拟方法，与本课题无关。",
+  "abstract": "BACKGROUND: Heterozygous c.283 + 1G>A and c.283G>A variants in the THRB gene, encoding for thyroid hormone receptor (TR) beta1 and beta2, lead to autosomal dominant macular dystrophy (ADMD). We report the detailed clinical characterization of two first-degree relatives with ADMD, heterozygous for THRB c.283 + 1G>A, and an unrelated ADMD patient with a novel variant, c.283G>C. The genomic and molecular consequences of both variants were studied. METHODS: Genomic DNA and messenger RNA were obtained from leukocytes. Clinical characterization included biochemistry, bone density and body composition, electrocardiography, echocardiography, ultrasound, audiometry, and color vision. In vitro assays investigated TR function and DNA binding. RESULTS: The patients manifested no resistance to thyroid hormone beta (RTHbeta) and had normal free T4 and thyrotropin. Detailed studies in two patients showed no goiter, tachycardia, hypercholesterolemia, or hepatic steatosis. Hearing was not impaired. Both had impaired color vision and reduced bone density. Reverse transcription-polymerase chain reaction from all three patients revealed skipping of exon 4 exclusive to TRbeta1, producing a deletion of 87 amino acids in the N-terminal domain (TRbeta1(DeltaE8_K94)). In vitro, DNA-binding affinity of TRbeta1(DeltaE8_K94) to DR4-TRE with or without RXRalpha was comparable to TRbeta1(WT). Remarkably, TRbeta1(DeltaE8_K94) was transcriptionally twice as active as TRbeta1(WT) with a similar EC(50) for T3, demonstrating gain of function of TRbeta1(DeltaE8_K94). THRA expression in leukocytes was increased 3-fold compared with unrelated controls and different from RTHbeta patients. CONCLUSIONS: These THRB splice site variants produce TRbeta1 exon 4 skipping, resulting in a gain-of-function mutant, TRbeta1(DeltaE8_K94). This explains the dominant ADMD phenotype devoid of RTHbeta and suggests a TRbeta1 gain-of-function syndrome.",
+  "abstract_zh": "背景：THRB基因中杂合的c.283 + 1G>A和c.283G>A变异，编码甲状腺激素受体（TR）β1和β2，导致常染色体显性遗传性黄斑营养不良（ADMD）。我们报告了两名患有ADMD的一级亲属的详细临床特征，他们携带THRB c.283 + 1G>A杂合变异，以及一名携带新变异c.283G>C的无亲缘关系ADMD患者。研究了两种变异的基因组和分子后果。方法：从白细胞中获取基因组DNA和信使RNA。临床特征包括生化检查、骨密度和身体成分、心电图、超声心动图、超声检查、听力学和色觉测试。体外实验研究了TR功能和DNA结合。结果：患者未表现出甲状腺激素β抵抗（RTHbeta），且游离T4和促甲状腺激素正常。对两名患者的详细研究显示无甲状腺肿、心动过速、高胆固醇血症或肝脂肪变性。听力未受损。两者均有色觉受损和骨密度降低。来自所有三名患者的逆转录聚合酶链反应显示，外显子4跳跃仅发生在TRbeta1中，导致N端结构域缺失87个氨基酸（TRbeta1(DeltaE8_K94)）。体外实验中，TRbeta1(DeltaE8_K94)对DR4-TRE的DNA结合亲和力，无论有无RXRalpha，均与TRbeta1(WT)相当。值得注意的是，TRbeta1(DeltaE8_K94)的转录活性是TRbeta1(WT)的两倍，且对T3的EC(50)相似，表明TRbeta1(DeltaE8_K94)具有功能获得性。白细胞中THRA表达比无关对照组增加3倍，且与RTHbeta患者不同。结论：这些THRB剪接位点变异导致TRbeta1外显子4跳跃，产生功能获得性突变体TRbeta1(DeltaE8_K94)。这解释了无RTHbeta的显性ADMD表型，并提示存在TRbeta1功能获得性综合征。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43146428/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146428/",
+  "paper_page_path": "papers/pubmed/43146428/index.html"
+}

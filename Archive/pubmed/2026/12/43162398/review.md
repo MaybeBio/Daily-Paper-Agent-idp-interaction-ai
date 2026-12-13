@@ -1,0 +1,81 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no full text, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors use all-atom molecular dynamics simulations to propose a two-step self-assembly pathway for diphenylalanine (FF), driven first by hydrophobic collapse and pi-pi interactions, then stabilized by intermolecular hydrogen bonding. They report concentration-dependent kinetics, side-chain aromaticity effects via dialanine controls, terminal protonation effects on morphology, and nonmonotonic temperature dependence. They suggest initial aromatic association as a target for aggregation inhibitors.
+- **Visible evidence base** Abstract text only; no simulation details, system sizes, force fields, timescales, convergence criteria, or quantitative results are visible
+- **Missing materials affecting confidence** Full manuscript, methods section, simulation parameters, all figures and tables, supplementary information, and any quantitative data supporting the stated conclusions
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and mechanistically interesting hypothesis for FF self-assembly, consistent with prior literature on aromatic-driven aggregation. However, the evidence base available for review is limited to the abstract, which contains no quantitative data, no methodological detail, and no direct comparison of simulation outcomes to experimental observations. The central claims, while internally coherent, cannot be verified or falsified from the supplied material. The work may be of interest to the peptide self-assembly and amyloid aggregation communities, but the case for its specific mechanistic conclusions is not established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers in peptide nanotechnology, amyloid aggregation, intrinsically disordered protein phase separation, and computational biophysics would be interested. The FF motif is widely used as a building block for nanostructures, and the proposed two-step mechanism with a focus on aromatic association as an inhibitor target has potential translational relevance for early-stage amyloid intervention.
+- **Major strengths** The abstract addresses a timely and important question regarding the molecular drivers of peptide aggregation. The proposed two-step pathway is mechanistically clear and testable. The inclusion of dialanine controls and terminal protonation effects indicates a systematic approach to isolating specific physicochemical contributions. The nonmonotonic temperature dependence is a nontrivial prediction that could distinguish this model from simpler descriptions.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims a distinct two-step aggregation pathway driven first by hydrophobic collapse and pi-pi interactions, then by intermolecular hydrogen bonding.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No quantitative evidence is presented to support the temporal or structural separation of the two proposed steps. The abstract does not report any order parameters, free energy profiles, or time-resolved structural analyses that would demonstrate a clear two-step mechanism rather than a continuous or concurrent process.
+  - **Why it matters** The two-step pathway is the central mechanistic claim of the work. Without evidence that the steps are kinetically or thermodynamically distinct, the claim is not distinguishable from alternative models of one-step or multi-pathway aggregation.
+  - **Resolution test** Provide time-resolved cluster size distributions, intermolecular contact maps, or free energy surfaces that show a metastable intermediate state preceding hydrogen-bond-stabilized oligomers, with statistical convergence demonstrated.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims that dilute conditions favor aromatic-driven nucleation, whereas higher concentrations yield accelerated growth through kinetic synergy between aromatic packing and hydrogen bonding.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No concentration-dependent data are shown. The abstract does not report the concentration range tested, the number of peptides per simulation box, or any kinetic observables such as nucleation rates or lag times. The claim of "kinetic synergy" is not defined or quantified.
+  - **Why it matters** Concentration dependence is a core prediction of the proposed mechanism and is directly relevant to experimental design. Without quantitative kinetic data, the claim is unsupported and the proposed synergy cannot be evaluated.
+  - **Resolution test** Present nucleation rates or characteristic aggregation times at multiple concentrations, with error bars and statistical replicates, and show that the enhancement at higher concentration exceeds what would be expected from simple mass action alone.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims that terminal protonation fine-tunes aggregate morphology, revealing a thermodynamic trade-off between charge-assisted, extended hydrogen-bonded networks and tightly packed hydrophobic cores.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No structural or thermodynamic data are presented to support the proposed trade-off. The abstract does not report free energy differences, hydrogen bond counts, or morphological descriptors for different protonation states.
+  - **Why it matters** The trade-off claim is a specific thermodynamic statement that requires quantitative support. Without it, the statement is speculative and cannot be distinguished from a simple electrostatic repulsion effect.
+  - **Resolution test** Provide free energy calculations or enthalpy-entropy decompositions for different protonation states, along with structural metrics such as hydrogen bond occupancy and core packing density.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims that temperature modulates assembly nonmonotonically, bounded by cold denaturation at low temperatures and entropic dissolution at elevated extremes.
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No temperature-dependent data are shown. The abstract does not report the temperature range, the location of the optimum, or any thermodynamic analysis supporting the cold denaturation and entropic dissolution interpretations.
+  - **Why it matters** Nonmonotonic temperature dependence is a strong and nontrivial claim. Without data, it is not possible to assess whether the observed behavior is robust or an artifact of the simulation conditions.
+  - **Resolution test** Present aggregation propensity as a function of temperature with multiple replicates, and provide thermodynamic analysis such as van't Hoff plots or free energy decompositions to support the proposed mechanisms at both extremes.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "horizontal line" appears in the abstract where a dash or hyphen is likely intended, which is confusing.
+  - **Required correction** Replace "horizontal line" with an appropriate dash or rephrase the sentence for clarity.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract claims relevance to amyloid-beta aggregation and inhibitor design, but no direct connection to experimental amyloid systems is made.
+  - **Required correction** Add a sentence explicitly stating how the simulation results relate to known experimental observations of FF or amyloid-beta aggregation, or temper the claim to avoid overreach.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not specify the force field, water model, simulation length, or system size, which are essential for reproducibility.
+  - **Required correction** Include key simulation parameters in the abstract or indicate that they are detailed in the methods section.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4. All four major concerns are blocking because the central mechanistic claims are not supported by any quantitative evidence in the supplied material.
+- **Assessment against Nature-style criteria** Originality: The proposed two-step mechanism is plausible and may offer a useful framework, but similar aromatic-first mechanisms have been proposed for other peptide systems, so the novelty is incremental rather than paradigm-shifting. Scientific importance: The work addresses a relevant question in peptide self-assembly, but the importance is moderate and depends on the robustness of the simulation evidence. Interdisciplinary readership: The topic bridges biophysics, materials science, and neurobiology, which could attract a broad audience if the claims are well supported. Technical soundness: Not assessable from the abstract; the absence of methodological detail and quantitative results prevents evaluation. Readability for nonspecialists: The abstract is generally clear but uses jargon such as "kinetic synergy" and "charge-assisted" without definition, and the "horizontal line" typo detracts from clarity.
+- **Recommendation posture** Currently not established from the provided evidence. The mechanistic claims are interesting and potentially valuable, but the abstract alone does not provide sufficient quantitative or methodological support. A full review of the complete manuscript would be required to assess whether the technical concerns can be resolved.
+
+## Risk / unsupported claims
+- The two-step aggregation pathway is unsupported by any quantitative data in the supplied material.
+- The concentration-dependent kinetic synergy claim is unsupported; no concentration or kinetic data are provided.
+- The terminal protonation trade-off claim is unsupported; no thermodynamic or structural data are provided.
+- The nonmonotonic temperature dependence claim is unsupported; no temperature-dependent data are provided.
+- The relevance to amyloid-beta aggregation and inhibitor design is asserted but not substantiated with any comparative or experimental evidence.
+- The comparative claim regarding dialanine controls is not assessable; no results are shown.

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43144899",
+  "title": "Drosophila melanogaster as a Genetic Model for Studying Biomolecular Condensates and Phase Separation in vivo.",
+  "authors": "Galzitskaya, Oxana V",
+  "journal": "Biochemistry. Biokhimiia",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 5,
+  "one_liner_zh": "综述果蝇体内生物分子凝聚体与相分离的遗传模型，涵盖多种IDR蛋白及gNAC的LLPS假说，但缺乏PPI机制建模和AI/物理模拟方法，仅作背景参考。",
+  "abstract": "Drosophila melanogaster is a critically important model for studying liquid-liquid phase separation (LLPS) in vivo. This review systematizes the data on key Drosophila proteins that form biomolecular condensates in various cellular processes: in the germline (Oskar, Vasa, Tudor, Aubergine, Gcl), oogenesis and early embryogenesis (Cup, Trailer hitch), signaling pathways (Hedgehog, Ci/Gli), nuclear bodies (Polycomb), neurons (FUS/dFUS, ELAV), and stress responses (Hsp70, Rpb4). The key focus of the review is the germline-specific variant of the NAC chaperone complex, gNAC, discovered by Academician V. A. Gvozdev. According to bioinformatic predictions, gNAC possesses features characteristic of the LLPS drivers; yet direct biophysical evidence for its ability to undergo LLPS has not yet been obtained. We hypothesize that gNAC could participate in organization of the specialized ribosomal complexes in the germline, operating at the interface of translation and proteostasis; although this model remains hypothetical and requires experimental validation. Contemporary methods for studying LLPS in Drosophila (FRAP, super-resolution microscopy, optodroplets, models of neurodegenerative diseases) are discussed, as well as the unique contribution of this model to understanding the fundamental principles of LLPS and its role in development, tissue specificity, and human pathologies.",
+  "abstract_zh": "果蝇（Drosophila melanogaster）是研究体内液-液相分离（liquid-liquid phase separation, LLPS）的关键重要模型。本综述系统整理了果蝇中关键蛋白质在不同细胞过程中形成生物分子凝聚体的数据：包括生殖系（Oskar、Vasa、Tudor、Aubergine、Gcl）、卵子发生和早期胚胎发生（Cup、Trailer hitch）、信号通路（Hedgehog、Ci/Gli）、核体（Polycomb）、神经元（FUS/dFUS、ELAV）以及应激反应（Hsp70、Rpb4）。综述的重点是由院士V. A. Gvozdev发现的生殖系特异性NAC伴侣复合物变体gNAC。根据生物信息学预测，gNAC具有LLPS驱动因子的特征；然而，关于其能够进行LLPS的直接生物物理证据尚未获得。我们假设gNAC可能参与生殖系中特化核糖体复合物的组织，在翻译和蛋白质稳态的界面发挥作用；尽管该模型仍属假设，需要实验验证。本文还讨论了当前在果蝇中研究LLPS的方法（FRAP、超分辨显微镜、光滴、神经退行性疾病模型），以及该模型在理解LLPS基本原理及其在发育、组织特异性和人类病理学中的作用方面的独特贡献。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144899/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43144899/",
+  "paper_page_path": "papers/pubmed/43144899/index.html"
+}

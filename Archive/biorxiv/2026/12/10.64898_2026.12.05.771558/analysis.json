@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.05.771558",
+  "title": "Spatial distribution of FG repeats in the inner ring of the nuclear pore complex studied by molecular dynamics simulations",
+  "authors": "Bao X; Chen G; Liu D; Zhang Z",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用全原子分子动力学模拟研究核孔复合物内环中FG重复无序蛋白链的空间分布与链间接触，虽未直接聚焦PPI结合机制，但以IDR为对象、通过物理模拟揭示互作接触模式，对无序蛋白介导互作的机制建模有直接参考价值。",
+  "abstract": "The nuclear pore complex (NPC) mediates selective transport between the nucleus and the cytoplasm. Intrinsically disordered chains containing phenylalanine glycine (FG) repeats extend into the central channel and contribute to its selective barrier. Some of the FG repeats are tethered to the inner ring of the NPC. Dilation of the ring increases the space available to the FG repeats and changes the spacing between their anchor sites. Although structural models of the NPC locate these sites, the flexibility of the FG repeats makes it difficult to resolve how they occupy the channel and contact each other. We used all-atom molecular dynamics simulations to compare the constricted and the dilated inner ring models of the human NPC, each containing 128 tethered chains representing four types of FG repeats: the N-terminus of Nup54 (Nup54N), Nup58 (Nup58N), and Nup62 (Nup62N), and the C-terminus of Nup58 (Nup58C). The dilated model exhibits a wider central low density region than the constricted model, while Nup58N and Nup62N together account for most residues near the pore axis in both models. Nup58N_Nup62N also forms the largest number of interchain contacts. These findings connect the inner ring geometry with the spatial distribution of the FG repeats, which provide a structural reference for further studies of the nuclear pore barrier.",
+  "abstract_zh": "核孔复合体（nuclear pore complex, NPC）介导细胞核与细胞质之间的选择性运输。含有苯丙氨酸-甘氨酸（FG）重复序列的内在无序链延伸至中央通道，并构成其选择性屏障。部分FG重复序列锚定于NPC的内环。内环的扩张增加了FG重复序列可用的空间，并改变了其锚定位点之间的间距。尽管NPC的结构模型定位了这些位点，但FG重复序列的柔性使得难以解析它们如何占据通道并相互接触。我们采用全原子分子动力学（molecular dynamics）模拟，比较了人类NPC的收缩态和扩张态内环模型，每个模型包含128条锚定链，代表四种FG重复序列类型：Nup54的N端（Nup54N）、Nup58的N端（Nup58N）、Nup62的N端（Nup62N）以及Nup58的C端（Nup58C）。扩张模型展现出比收缩模型更宽的中央低密度区域，而在两种模型中，Nup58N和Nup62N共同贡献了靠近孔轴的大部分残基。Nup58N_Nup62N还形成了最大数量的链间接触。这些发现将内环几何结构与FG重复序列的空间分布联系起来，为核孔屏障的进一步研究提供了结构参考。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771558",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771558",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.05.771558/index.html"
+}

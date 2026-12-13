@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.07.771924",
+  "title": "Phase Separation of Two Highly Charged Disordered Proteins Resolved at the Residue Level",
+  "authors": "Buus FS; Ivanović MT; Prestel A; Galvanetto N; Stürup S; Best RB; Schuler B; Kragelund BB",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 9,
+  "one_liner_zh": "该文结合NMR与全原子MD模拟，在残基水平解析两种高电荷无序蛋白H1.0与prothymosin α形成的凝聚体中的互作界面、动态及离子分配，直接聚焦IDR介导的PPI机制建模，方法先进且深度高。",
+  "abstract": "Biomolecular condensate formation can be driven by various interactions, including electrostatics. A prominent example of such a charge-driven complex coacervate is that formed by the linker histone H1.0 and its chaperone prothymosin α - two oppositely, highly charged and disordered proteins. Despite high macroscopic viscosity of the condensate, the constituent proteins remain extremely dynamic at the molecular scale (Galvanetto et al ., 2023, Galvanetto et al ., 2025). Here, we use nuclear magnetic resonance (NMR) spectroscopy to obtain residue-specific information of interactions, local structure and backbone dynamics of the proteins in their coexisting dilute and dense phases. By exploiting pronounced differences in translational diffusivity between the dilute and dense phases, we selectively probe proteins within the dense phase in a biphasic sample. We observe that proteins in the dense phase interact across more extensive regions than those in the dilute phase, resulting in slowed backbone dynamics. All-atom molecular dynamics simulations are in good overall agreement with the NMR data, providing a stringent benchmark of the force field at a residue-resolved level. In addition, inductively coupled plasma mass spectrometry reveals the presence of protein-associated counterions and differential ion partitioning between the coexisting phases, with the former influencing ionic strength and thus phase populations. Together, the results bridge residue-level structure and dynamics with chain behaviour and previously characterized molecular and mesoscale condensate properties, additionally revealing how condensate formation impacts the ionic environment. Combining these complementary methods provides a multiscale understanding of the highly dynamic condensate and reveals properties that may support efficient biological reactions. <h4>Significance Statement</h4> Biomolecular condensates are increasingly recognised for their abundance and functional roles in cells. Determining the structural and dynamic properties of proteins within condensates and how condensate formation shapes the environment is essential for understanding their biological implications. Here we combine NMR and all-atom MD simulations to study the residue-level structure and dynamics of a condensate formed by two charged and disordered human proteins, along with ICP-MS to determine how condensate formation affects ion distribution. Despite the high protein concentrations and their decreased translational diffusion in the dense phase, the proteins retain structural disorder with moderately reduced backbone dynamics originating from an increased number of chain contacts. Condensate formation affects the ionic environment through differential ion partitioning between the phases.",
+  "abstract_zh": "生物分子凝聚体的形成可由多种相互作用驱动，包括静电作用。此类电荷驱动的复合凝聚体的一个典型例子是由连接组蛋白H1.0及其伴侣蛋白前胸腺素α形成的——这两种蛋白质带有相反电荷、高度带电且无序。尽管凝聚体的宏观黏度很高，但其组成蛋白在分子尺度上仍保持极高的动态性（Galvanetto et al ., 2023, Galvanetto et al ., 2025）。在此，我们利用核磁共振（NMR）波谱法获取蛋白质在其共存的稀相和浓相中相互作用的残基特异性信息、局部结构及骨架动态。通过利用稀相与浓相之间平移扩散性的显著差异，我们在双相样品中选择性地探测浓相内的蛋白质。我们观察到，浓相中的蛋白质比稀相中的蛋白质在更广泛的区域发生相互作用，导致骨架动态减慢。全原子分子动力学模拟与NMR数据总体吻合良好，为力场在残基分辨水平上提供了严格的基准。此外，电感耦合等离子体质谱法揭示了蛋白质相关抗衡离子的存在以及共存相之间的差异离子分配，其中前者影响离子强度，进而影响相群体。综合来看，这些结果将残基水平的结构和动态与链行为及先前表征的分子和介观尺度凝聚体性质联系起来，并进一步揭示了凝聚体形成如何影响离子环境。结合这些互补方法，可对高度动态的凝聚体提供多尺度理解，并揭示可能支持高效生物反应的性质。 <h4>意义声明</h4> 生物分子凝聚体因其在细胞中的丰富性和功能作用而日益受到重视。确定凝聚体内蛋白质的结构和动态特性，以及凝聚体形成如何塑造环境，对于理解其生物学意义至关重要。在此，我们结合NMR和全原子MD模拟，研究由两种带电且无序的人类蛋白质形成的凝聚体的残基水平结构和动态，并利用ICP-MS确定凝聚体形成如何影响离子分布。尽管浓相中蛋白质浓度高且平移扩散降低，但蛋白质仍保持结构无序性，骨架动态仅适度减慢，这源于链接触数量的增加。凝聚体形成通过相之间的差异离子分配影响离子环境。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771924",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771924",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.07.771924/index.html"
+}

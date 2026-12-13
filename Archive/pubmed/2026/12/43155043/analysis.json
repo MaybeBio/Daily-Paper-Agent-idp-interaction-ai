@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43155043",
+  "title": "Coarse-Grained Simulations of Long Intrinsically Disordered Proteins: A Benchmark of Martini 3 Force Fields.",
+  "authors": "Goss, Christina; Aponte-Santamaria, Camilo; Grater, Frauke",
+  "journal": "Journal of chemical theory and computation",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 7,
+  "one_liner_zh": "该文用Martini 3粗粒化力场对长达809氨基酸的无序蛋白进行基准测试，评估不同参数变体对构象紧致度的影响，虽聚焦单链构象而非直接PPI，但为无序蛋白互作模拟提供了关键力场校准基础。",
+  "abstract": "Martini 3 is a force field ideally suited to simulate long intrinsically disordered proteins (IDPs) in cell-like surroundings. So far, most Martini 3 variations intended for IDPs have been benchmarked only on shorter IDPs of up to 140 amino acids. In this paper, we present a comprehensive benchmark including IDPs up to 809 amino acids in length and compare the behavior of four well-known Martini 3 variations for the IDPs. Modifications to only the bonded parameters result in excessively compact conformations, thereby failing to reproduce the experimental radius of gyration observed for the large IDPs. In contrast, general rescaling of interaction parameters, including tuning electrostatic interactions in the case of highly charged long IDPs, yields acceptable levels of compaction at all tested length scales.",
+  "abstract_zh": "Martini 3是一种力场，非常适合模拟细胞样环境中长的固有无序蛋白质（IDPs）。迄今为止，大多数针对IDPs的Martini 3变体仅在长达140个氨基酸的较短IDPs上进行了基准测试。在本文中，我们提出了一个全面的基准测试，包括长度达809个氨基酸的IDPs，并比较了四种知名Martini 3变体在IDPs上的行为。仅对键合参数进行修改会导致构象过度紧凑，从而无法重现大型IDPs所观察到的实验回转半径。相比之下，对相互作用参数进行一般性重新缩放，包括在高电荷长IDPs情况下调节静电相互作用，在所有测试的长度尺度上均能产生可接受的紧凑程度。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43155043/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155043/",
+  "paper_page_path": "papers/pubmed/43155043/index.html"
+}

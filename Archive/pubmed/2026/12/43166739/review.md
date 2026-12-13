@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The study proposes that the N-terminal amphipathic helix alpha1 of the cyanobacterial SynCurT protein senses and induces membrane curvature, with a mechanism involving hydrophobic insertion, electrostatic interactions, and peptide flexibility, as supported by spectroscopic and simulation data
+- **Visible evidence base** Fluorescence and circular-dichroism spectroscopy; atomistic molecular-dynamics simulations; coarse-grained simulations; liposome-based binding assays (as described in abstract)
+- **Missing materials affecting confidence** Full methods, quantitative binding data, simulation parameters, statistical analyses, control experiments, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and mechanistically interesting hypothesis regarding the role of the SynCurT alpha1 helix in thylakoid membrane curvature. The combination of experimental and computational approaches is appropriate in principle. However, the abstract alone provides insufficient quantitative detail to evaluate the robustness of the claims. Several key assertions, particularly regarding curvature sensing versus induction, the role of lipid charge, and the functional relevance to thylakoid architecture, are stated without supporting numbers or controls. The work is potentially of interest to the membrane biology and cyanobacterial cell biology communities, but the case is not fully established from the provided material.
+- **Who would be interested in the results, and why** Researchers studying membrane curvature sensing and induction mechanisms, particularly those focused on amphipathic helices and ALPS motifs. Also relevant to the cyanobacterial and plant thylakoid biogenesis communities, given the proposed link to CURT1 family proteins and thylakoid margin formation. The findings may inform broader understanding of how lipid composition and protein dynamics cooperate in membrane remodeling.
+- **Major strengths** The study addresses a specific and biologically relevant question with a clear molecular hypothesis. The use of complementary techniques, including spectroscopy and both atomistic and coarse-grained simulations, is a strength. The comparison to canonical ALPS motifs provides a useful conceptual framework. The identification of peptide flexibility as a determinant of curvature sensing is a potentially novel insight.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** The abstract claims that alpha1 "binds more avidly to highly curved liposomes, indicating both curvature-sensing and curvature-inducing properties"
+  - **Evidence pointer** Liposome binding assays, location not provided
+  - **Concern** The abstract does not provide quantitative data, such as binding affinities, Hill coefficients, or vesicle size distributions, that would substantiate the claim of preferential binding to highly curved liposomes. Furthermore, the inference from binding avidity to both sensing and induction is not logically established, as these are distinct phenomena requiring separate experimental demonstration.
+  - **Why it matters** The central conclusion of the paper rests on this claim. Without quantitative binding data and a clear distinction between sensing and induction, the mechanistic interpretation is not supported.
+  - **Resolution test** Provide binding isotherms with fitted parameters for liposomes of defined and varied diameters, and include experiments that directly test curvature induction, such as vesicle shape changes or membrane tubulation assays.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim support
+  - **Claim pointer** The abstract states that "lipid charges and protein flexibility as critical determinants of thylakoid membrane remodeling"
+  - **Evidence pointer** Coarse-grained simulations, location not provided
+  - **Concern** The claim that lipid charges are critical determinants is not supported by the described experiments, as the abstract states that the peptide "preferentially interacts with uncharged lipid surfaces." The role of charges is therefore ambiguous. Additionally, the extrapolation from in vitro and in silico findings to thylakoid membrane remodeling in vivo is not justified without cellular validation.
+  - **Why it matters** The abstract overreaches in its concluding statement, which may mislead readers about the strength of the evidence. The disconnect between the preference for uncharged surfaces and the stated importance of lipid charges needs clarification.
+  - **Resolution test** Clarify the role of lipid charge with systematic variation of charged lipid content in binding assays and simulations. Provide in vivo data, such as mutant phenotypes or localization studies, to support the relevance to thylakoid remodeling.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical validation
+  - **Claim pointer** The abstract claims that "atomistic molecular-dynamics simulations that reveal membrane-dependent helix stability"
+  - **Evidence pointer** Atomistic simulations, location not provided
+  - **Concern** The abstract does not specify simulation conditions, such as force field, membrane composition, simulation length, or number of replicates. Without these details, the reliability of the simulation results cannot be assessed. The claim of "membrane-dependent helix stability" is vague and requires quantitative measures, such as helicity over time or free energy calculations.
+  - **Why it matters** Simulation results are only meaningful if the setup is appropriate and the analysis is rigorous. The current description is insufficient for reproducibility or evaluation.
+  - **Resolution test** Provide full simulation methods and quantitative stability metrics, including error estimates and convergence checks.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The term "intermediate between canonical ALPS motifs" is used without defining the criteria for this classification. The abstract later states that alpha1 "does not meet the strict criteria for a true ALPS motif," which is somewhat contradictory.
+  - **Required correction** Clarify the classification framework and explicitly state which criteria are met and which are not, to avoid confusion.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Experimental details
+  - **Evidence pointer** Fluorescence and circular-dichroism spectroscopy, location not provided
+  - **Issue** The abstract mentions fluorescence spectroscopy but does not specify the type of fluorescence measurement, such as tryptophan fluorescence or anisotropy, nor the lipid compositions used.
+  - **Required correction** Specify the fluorescence method and lipid systems in the abstract or refer to methods sections with sufficient detail.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Curvature sensing mechanism
+  - **Evidence pointer** Coarse-grained simulations, location not provided
+  - **Issue** The claim that "peptide flexibility proves essential for this curvature sensing" is presented without a comparative control, such as a rigidified peptide variant.
+  - **Required correction** Describe the evidence for the role of flexibility, including any mutant or variant comparisons, or temper the claim accordingly.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central claims of curvature sensing and induction, and the role of lipid charges, are not quantitatively supported. R1-M3 is non-blocking but requires additional detail for reproducibility.
+- **Assessment against Nature-style criteria** Originality: The work is original in its specific focus on a cyanobacterial CURT1 homolog and the proposed mechanism, though it builds on established concepts of amphipathic helix-mediated curvature sensing. Scientific importance: The findings are potentially important for understanding thylakoid architecture, but the in vivo relevance is not demonstrated. Interdisciplinary readership: The topic bridges membrane biophysics and cyanobacterial cell biology, which may attract a broad readership if the claims are well supported. Technical soundness: The combination of methods is sound in principle, but the abstract lacks the quantitative detail needed to assess rigor. Readability for nonspecialists: The abstract is generally clear but uses specialized terms without sufficient context.
+- **Recommendation posture** Currently not established from the provided evidence. The study has potential, but the abstract alone does not provide sufficient quantitative support for the central claims. A revised version with detailed data and clarified interpretations could be considered supportive.
+
+## Risk / unsupported claims
+- The claim that alpha1 "induces" membrane curvature is not supported by the described experiments, which only show preferential binding to curved liposomes.
+- The assertion that lipid charges are "critical determinants" is contradicted by the stated preference for uncharged surfaces and is not backed by direct evidence.
+- The extrapolation to "thylakoid membrane remodeling" in vivo is unsupported without cellular or organismal data.
+- The role of peptide flexibility in curvature sensing is stated without comparative evidence.

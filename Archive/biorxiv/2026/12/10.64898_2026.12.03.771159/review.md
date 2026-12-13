@@ -1,0 +1,79 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no figures, methods, or supplementary material provided
+- **Shared manuscript claim summary** The authors report 3.6 µs of all-atom molecular dynamics simulations of isolated c-MYC and the c-MYC:MAX heterodimer, showing that MAX binding stabilizes c-MYC, maintaining a stable interface with 344 average interchain contacts and two persistent salt bridges. They identify six sub-pockets via MDpocket, with SP2 and SP3 spanning both chains and lined by hydrophobic residues. Per-residue MM-GBSA decomposition indicates van der Waals-driven binding peaking in the leucine zipper. Six residues are flagged by multiple criteria, and SP2 and SP3 are proposed as primary candidate pockets for inhibitor design.
+- **Visible evidence base** Abstract text only; no figures, tables, methods details, or simulation parameters provided
+- **Missing materials affecting confidence** Full methods, simulation convergence criteria, force field parameters, MDpocket parameters, MM-GBSA implementation details, error estimates, structural figures, and any validation against experimental data
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible computational workflow for identifying potential druggable pockets at the MYC:MAX interface. The combination of MD simulations with pocket detection and energy decomposition is methodologically reasonable. However, the evidence as presented is insufficient to establish the central claims. Key quantitative results are stated without error bars or statistical context, the criteria for "candidate pocket" designation are not defined, and no validation against known MYC:MAX inhibitors or experimental binding data is provided. The work is potentially interesting for computational drug discovery researchers, but the case for SP2 and SP3 as primary candidates is not established from the supplied material.
+- **Who would be interested in the results, and why** Computational biophysicists and structure-based drug designers targeting MYC or other intrinsically disordered transcription factors would be interested. The identification of specific interfacial pockets and residues could inform virtual screening campaigns. Researchers studying protein-protein interaction disruption in cancer pathways may also find the methodological integration of pocket detection and energy decomposition useful.
+- **Major strengths** The study addresses a challenging and clinically relevant target, MYC, using a technically appropriate all-atom MD approach. The integration of three complementary analytical methods (MDpocket, MM-GBSA, salt bridge analysis) is a sensible strategy for cross-validating candidate sites. The identification of specific salt bridges with occupancy values provides concrete molecular anchors for the interface description.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "MAX's binding stabilizes c-MYC, maintaining a stable interface supported by an average of 344 interchain atomic contacts"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The claim of interface stability and the average contact number of 344 is presented without any measure of variance, convergence assessment, or comparison to a control. No RMSD, RMSF, or contact number time series is shown. The abstract does not state how many independent simulations were performed or whether the 3.6 µs represents a single trajectory or multiple replicates.
+  - **Why it matters** Without convergence evidence or replicate information, the reader cannot assess whether the reported contacts and salt bridge occupancies are statistically meaningful or artifacts of a single under-sampled trajectory. This undermines the foundational claim of a stable interface.
+  - **Resolution test** Provide contact number time series with block error estimates, RMSD convergence plots, and details on simulation replicates. State the number of independent trajectories and the equilibration protocol.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "MDpocket revealed six sub-pockets in the interface region, two of which (SP2 and SP3) span both chains and are lined by hydrophobic residues that contribute significantly to binding energetics"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The criteria for defining a "sub-pocket" are not specified. MDpocket output depends on probe radius, cavity detection thresholds, and the choice of frames analyzed. The claim that SP2 and SP3 "contribute significantly to binding energetics" is not directly supported by the per-residue decomposition, which reports residue-level contributions, not pocket-level energetics. The link between pocket geometry and energetic contribution is asserted, not demonstrated.
+  - **Why it matters** The central deliverable of the study is the identification of candidate pockets. If the pocket definition criteria are arbitrary or the energetic link is indirect, the prioritization of SP2 and SP3 over the other four pockets is not justified.
+  - **Resolution test** Specify MDpocket parameters, the frame selection strategy, and the method for mapping per-residue energies to pocket contributions. Provide a table or figure showing the volume, depth, and residue composition of all six pockets, with a clear rationale for why SP2 and SP3 are prioritized.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** "we propose SP2 and SP3 as primary candidate pockets for future in silico small-molecule and peptide design targeting the MYC:MAX interface"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** No validation of the proposed pockets against known MYC:MAX inhibitors or experimental mutagenesis data is presented. The abstract does not mention whether the identified residues (LEU917, VAL940, ARG970, ILE218, ARG254, LYS256) have been previously implicated in MYC:MAX binding or inhibitor studies. Without such cross-referencing, the biological relevance of these pockets remains speculative.
+  - **Why it matters** The translational value of the study depends on whether the proposed pockets are druggable and functionally relevant. Computational pocket identification without experimental or literature validation risks proposing sites that are not biologically meaningful.
+  - **Resolution test** Compare the identified pockets and residues against published MYC:MAX mutagenesis data, known inhibitor binding sites, or perform docking of known MYC:MAX disruptors to show enrichment at SP2 and SP3.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Technical soundness
+  - **Claim pointer** "Per-residue decomposition further showed that binding is driven by van der Waals interactions, peaking in the leucine zipper region"
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** MM-GBSA per-residue decomposition is known to be sensitive to the choice of internal dielectric constant, entropy treatment, and the snapshots selected. The abstract does not report the MM-GBSA parameters used, the number of snapshots, or whether entropy was included. The claim that van der Waals interactions dominate is plausible but cannot be evaluated without these details.
+  - **Why it matters** The energetic decomposition is a key pillar of the pocket prioritization. If the MM-GBSA setup is non-standard or under-sampled, the per-residue contributions may be unreliable, affecting the identification of critical residues.
+  - **Resolution test** Report MM-GBSA parameters, snapshot count, and convergence of per-residue energies. Consider cross-validation with an alternative method such as interaction entropy or umbrella sampling for key residues.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract uses domain-specific terms such as "bHLHLZ" and "MM-GBSA" without brief explanation, which may limit accessibility for readers outside computational biophysics.
+  - **Required correction** Add a brief parenthetical definition for bHLHLZ (basic helix-loop-helix leucine zipper) and spell out MM-GBSA as Molecular Mechanics Generalized Born Surface Area at first mention.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Salt bridge occupancy values
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The salt bridge occupancies are reported as "~90%" and "~70%" without stating the distance cutoff or the definition of a salt bridge. Different cutoffs can change occupancy values substantially.
+  - **Required correction** State the distance and angle criteria used to define a salt bridge, and report the exact occupancy values with standard deviations.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Candidate pocket proposal
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract does not discuss whether the proposed pockets are conserved across MYC family members (N-MYC, L-MYC) or across species, which would strengthen the translational relevance.
+  - **Required correction** Add a sentence on sequence conservation of the identified pocket residues across MYC paralogs, or state that this analysis is beyond the current scope.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no convergence or replicate information), R1-M2 (undefined pocket criteria and indirect energetic link), R1-M3 (no validation against known data), R1-M4 (MM-GBSA parameters not reported)
+- **Assessment against Nature-style criteria** Originality: Moderate. The application of MDpocket to the MYC:MAX interface is not entirely novel, but the specific integration of three analytical methods is a reasonable contribution. Scientific importance: Potentially high given MYC's role in cancer, but the abstract does not demonstrate biological validation, limiting immediate impact. Interdisciplinary readership: The work sits at the interface of biophysics and drug discovery, but the abstract is written primarily for computational specialists. Technical soundness: Not established from the supplied material due to missing methodological details and statistical context. Readability for nonspecialists: The abstract is dense and uses jargon without explanation, reducing accessibility.
+
+## Risk / unsupported claims
+- The claim that MAX binding "stabilizes" c-MYC is unsupported without free energy calculations or experimental validation.
+- The designation of SP2 and SP3 as "primary candidate pockets" is unsupported without defined prioritization criteria or docking validation.
+- The claim that the six flagged residues are "critical" is unsupported without mutagenesis or alanine scanning data.
+- The average contact number of 344 and salt bridge occupancies are unverifiable without error estimates or trajectory details.
+- The statement that binding is "driven by van der Waals interactions" is unverifiable without MM-GBSA parameter reporting.

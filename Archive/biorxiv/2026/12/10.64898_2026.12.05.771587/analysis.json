@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.05.771587",
+  "title": "Predicting the structure of proteins on the ribosome with RiBoltz2",
+  "authors": "Ouyang JR; Green R; Buskirk AR",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 7,
+  "one_liner_zh": "该文用基于Boltz-2的RiBoltz2流水线预测核糖体结合蛋白（含无序蛋白）的结构，虽对象为核糖体复合物而非IDR介导的PPI机制建模，但其针对大型复合物中无序/瞬时结合蛋白的AI结构预测方法对本课题具有可迁移启发。",
+  "abstract": "The ribosome binds hundreds of proteins that regulate its function, yet the structural basis of many of these interactions remains inaccessible. Some ribosome-associated proteins are intrinsically disordered and many bind to the ribosome only transiently, frustrating both experimental imaging and computational prediction. The sheer size of the ribosome further complicates efforts to predict structures. Here we present RiBoltz2, a pipeline built on the Boltz-2 architecture that predicts the structures of proteins bound to the ribosome in under five minutes on a single Nvidia A100 GPU. RiBoltz2 simplifies the prediction task by folding a protein against a scaffold carved from a reference ribosome structure, rather than a complete ribosome. We predict structures of ribosome complexes containing several previously intractable proteins: the E3 ubiquitin ligase Hel2, the endonuclease Cue2, and the enigmatic eIF2A. These predictions reveal potential structural explanations for Hel2 collision sensing, the two functional modes of Cue2, and suggest a role for eIF2A as a 40S hibernation factor. Furthermore, we identify previously unknown ribosome binding proteins in E. coli and experimentally verify that YigA, one of the hits from the screen, associates with ribosomes on sucrose gradients. RiBoltz2 can be generalized to other megadalton-scale complexes, including those responsible for chromatin remodeling, transcription, splicing, and proteolysis.",
+  "abstract_zh": "核糖体结合数百种调控其功能的蛋白质，然而这些相互作用中许多的结构基础仍然难以触及。一些核糖体相关蛋白本质上是无序的，且许多仅瞬时结合核糖体，这阻碍了实验成像和计算预测。核糖体的庞大尺寸进一步使结构预测工作复杂化。在此，我们提出RiBoltz2，一个基于Boltz-2架构构建的流程，可在单个Nvidia A100 GPU上于五分钟内预测与核糖体结合的蛋白质结构。RiBoltz2通过将蛋白质与从参考核糖体结构雕刻出的支架进行折叠，而非完整核糖体，从而简化了预测任务。我们预测了包含几种先前难以处理的蛋白质的核糖体复合物结构：E3泛素连接酶Hel2、核酸内切酶Cue2以及神秘的eIF2A。这些预测揭示了Hel2碰撞感知、Cue2两种功能模式的潜在结构解释，并提示eIF2A可能作为40S休眠因子发挥作用。此外，我们在大肠杆菌中识别出先前未知的核糖体结合蛋白，并通过实验验证了筛选命中之一YigA在蔗糖梯度中与核糖体结合。RiBoltz2可推广至其他兆道尔顿级复合物，包括负责染色质重塑、转录、剪接和蛋白质降解的复合物。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771587",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771587",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.05.771587/index.html"
+}

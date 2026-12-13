@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.07.771889",
+  "title": "Characterizing the dynamics of an intrinsically disordered protein by NMR: the case of the proline rich C-terminal tail of ErbB2",
+  "authors": "Louise Pinet; Leonardo Bartkevihi Di Piero; Carine van Heijenoort",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 3,
+  "one_liner_zh": "该文介绍用NMR表征无序蛋白动态的方法学，对象为ErbB2无序C端，但无PPI互作机制且无AI/物理模拟方法，仅方法学参考。",
+  "abstract": "NMR has proven to be the best technique for atomic-resolution study of disordered regions. It allows for both structural and dynamic description of such proteins, in conditions that are relatively close to physiological compared to other in vitro methods. In this chapter, we report material and methods for the various steps of a standard NMR study of an intrinsically disordered protein or protein fragment, with an emphasis on the specific characteristics resulting from disorder, from protein production and preparation of the NMR samples, the setup of NMR experiments, to the construction of the conformational ensembles compatible with experimental data. We take as a use case the long intrinsically disordered, proline rich, C-terminal domain of a tyrosine kinase receptor in its non phosphorylated form.",
+  "abstract_zh": "NMR已被证明是研究无序区域原子分辨率的最佳技术。它能够在与其他体外方法相比更接近生理状态的条件下，对此类蛋白质进行结构和动态描述。在本章中，我们报告了标准NMR研究固有无序蛋白质或蛋白质片段各个步骤的材料和方法，重点强调由无序性导致的特定特征，涵盖从蛋白质生产和NMR样品制备、NMR实验设置，到构建与实验数据相符的构象集合。我们以酪氨酸激酶受体长链固有无序、富含脯氨酸的C端结构域（非磷酸化形式）作为使用案例。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771889",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771889",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.07.771889/index.html"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43145702",
+  "title": "Artificial Intelligence-Based Modeling and Molecular Dynamics of 14-3-3 Interactions With Intrinsically Disordered Proteins.",
+  "authors": "Muradyan, Nelli G; Paronyan, Adrine K; Sargsyan, Arsen A; Arakelov, Vahram G; Arakelov, Grigor G; Dokholyan, Nikolay V; Nazaryan, Karen B",
+  "journal": "Proteins",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 9,
+  "one_liner_zh": "该文结合AlphaFold2与全原子/离散分子动力学模拟，建模并精修14-3-3与多个无序蛋白（SARS-CoV-2 N蛋白、pyrin、p53）的复合物结构，揭示有序-无序互作动态，直接契合无序蛋白PPI机制建模课题。",
+  "abstract": "Intrinsically disordered proteins and regions (IDPs/IDRs) represent a broad class of proteins characterized by the absence of a stable, well-defined three-dimensional structure under physiological conditions. Due to their dynamic nature, IDPs pose a significant challenge for structural characterization, yet understanding their interactions is crucial for drug discovery and the development of targeted therapeutics. To address this challenge, we used computational approaches that combine AlphaFold2 (AF2) with all-atom molecular dynamics (MD) simulations to investigate hetero-tetramer complexes composed of ordered and disordered protein fragments. Specifically, we focused on the ordered scaffold protein 14-3-3 and three disease-associated IDR-containing interaction partners: SARS-CoV-2 nucleocapsid (N) protein, pyrin, and p53-all involved in various disease pathways. These partners interact with 14-3-3 via disordered regions, making them more challenging. We have modeled complete structures of the 14-3-3/N, 14-3-3/p53, and 14-3-3/pyrin complexes. While AlphaFold2 provided initial structures, subsequent refinement using both discrete MD and classical MD simulations significantly enhanced the structural accuracy and stability of the complexes. These simulations revealed distinct interaction dynamics between the ordered 14-3-3 protein and its disordered partners. By integrating AI-based modeling with MD refinements, our approach advances the understanding of the structural and functional roles of IDRs and opens new opportunities for targeting IDR-mediated interactions in drug discovery.",
+  "abstract_zh": "固有无序蛋白及区域（IDPs/IDRs）代表了一类广泛的蛋白质，其特征是在生理条件下缺乏稳定、明确的三维结构。由于其动态特性，IDPs对结构表征构成了重大挑战，然而理解它们的相互作用对于药物发现和靶向治疗开发至关重要。为应对这一挑战，我们采用了结合AlphaFold2（AF2）与全原子分子动力学（molecular dynamics, MD）模拟的计算方法，研究由有序和无序蛋白片段组成的异源四聚体复合物。具体而言，我们聚焦于有序支架蛋白14-3-3及三个含疾病相关IDR的相互作用伙伴：SARS-CoV-2核衣壳（N）蛋白、pyrin和p53——它们均参与多种疾病通路。这些伙伴通过无序区域与14-3-3相互作用，使其更具挑战性。我们构建了14-3-3/N、14-3-3/p53和14-3-3/pyrin复合物的完整结构模型。虽然AlphaFold2提供了初始结构，但随后使用离散MD和经典MD模拟进行的细化显著提高了复合物的结构准确性和稳定性。这些模拟揭示了有序14-3-3蛋白与其无序伙伴之间不同的相互作用动态。通过将基于AI的建模与MD细化相结合，我们的方法推进了对IDRs结构和功能作用的理解，并为在药物发现中靶向IDR介导的相互作用开辟了新机遇。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145702/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145702/",
+  "paper_page_path": "papers/pubmed/43145702/index.html"
+}

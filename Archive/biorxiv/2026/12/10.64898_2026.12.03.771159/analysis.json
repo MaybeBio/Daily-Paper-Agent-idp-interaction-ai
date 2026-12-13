@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.03.771159",
+  "title": "Identification of Candidate Pockets at the MYC-MAX Interface for Protein-Protein Interaction Disruption",
+  "authors": "Ortega MR; Marti J; Lu H",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用全原子MD模拟结合MDpocket、MM-GBSA和盐桥分析，系统刻画了无序MYC与MAX互作界面的动态稳定性和候选药物口袋，直接聚焦IDP介导的PPI机制建模，方法可迁移至其他无序蛋白互作体系。",
+  "abstract": "The MYC proto-oncogene is a critical cancer target, but its intrinsically disordered nature makes direct inhibition challenging. Given that MYC’s binding partner MAX induces structural order in the disordered bHLHLZ domain of MYC, the MYC:MAX interface offers a potential target for disrupting their protein-protein interaction. In this work, we performed 3.6 µ s of all-atom molecular dynamics simulations of an isolated c-MYC and of the c-MYC:MAX heterodimer in aqueous solution to characterize how MAX’s binding impacts on c-MYC’s dynamics and to map potential inhibitor-binding sites. Our simulations show that MAX’s binding stabilizes c-MYC, maintaining a stable interface supported by an average of 344 interchain atomic contacts. This interface is remarkably anchored by two interchain salt bridges: LYS256(MAX)-GLU957(MYC) (∼90% occupancy) and ARG970(MYC)-GLU275(MAX) ( ∼70% occupancy). To identify candidate drug pockets, we integrated MDpocket cavity detection, MM-GBSA per-residue energy decomposition, and salt bridge persistence analysis. MDpocket revealed six sub-pockets in the interface region, two of which (SP2 and SP3) span both chains and are lined by hydrophobic residues that contribute significantly to binding energetics. Per-residue decomposition further showed that binding is driven by van der Waals interactions, peaking in the leucine zipper region. By combining all three analytical criteria, six critical interfacial residues were flagged by multiple methods: LEU917, VAL940 and ARG970 in MYC, and ILE218, ARG254 and LYS256 in MAX. Based on these findings, we propose SP2 and SP3 as primary candidate pockets for future in silico small-molecule and peptide design targeting the MYC:MAX interface. <h4>TOC Graphic</h4>",
+  "abstract_zh": "MYC原癌基因是一个关键的癌症靶点，但其本质无序的特性使得直接抑制具有挑战性。鉴于MYC的结合伴侣MAX在MYC的无序bHLHLZ结构域中诱导结构有序性，MYC:MAX界面为破坏其蛋白质-蛋白质相互作用提供了潜在靶点。在本工作中，我们进行了3.6微秒的全原子分子动力学 (molecular dynamics) 模拟，研究对象包括水溶液中的孤立c-MYC以及c-MYC:MAX异二聚体，以表征MAX结合对c-MYC动力学的影响，并绘制潜在抑制剂结合位点。我们的模拟表明，MAX的结合稳定了c-MYC，维持了一个由平均344个链间原子接触支撑的稳定界面。该界面显著地由两个链间盐桥锚定：LYS256(MAX)-GLU957(MYC)（约90%占有率）和ARG970(MYC)-GLU275(MAX)（约70%占有率）。为识别候选药物口袋，我们整合了MDpocket空腔检测、MM-GBSA逐残基能量分解以及盐桥持久性分析。MDpocket揭示了界面区域中的六个子口袋，其中两个（SP2和SP3）跨越两条链，并由对结合能量贡献显著的疏水残基排列。逐残基分解进一步表明，结合由范德华相互作用驱动，在亮氨酸拉链区域达到峰值。通过结合所有三个分析标准，多个方法标记了六个关键界面残基：MYC中的LEU917、VAL940和ARG970，以及MAX中的ILE218、ARG254和LYS256。基于这些发现，我们提出SP2和SP3作为未来针对MYC:MAX界面的计算机模拟小分子和肽设计的首选候选口袋。<h4>TOC图形</h4>",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771159",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771159",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.03.771159/index.html"
+}

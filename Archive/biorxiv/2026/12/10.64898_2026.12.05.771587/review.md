@@ -1,0 +1,92 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors present RiBoltz2, a pipeline based on the Boltz-2 architecture, that predicts structures of proteins bound to the ribosome in under five minutes on a single Nvidia A100 GPU. The method folds a target protein against a scaffold derived from a reference ribosome structure. Predictions are reported for Hel2, Cue2, and eIF2A, with proposed functional interpretations. A computational screen identifies putative novel ribosome-binding proteins in E. coli, and one hit, YigA, is experimentally validated by sucrose gradient co-sedimentation. The authors claim generalizability to other megadalton-scale complexes.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary data
+- **Missing materials affecting confidence** Full manuscript, methods description, model architecture details, training and validation data, prediction confidence metrics, experimental protocols, statistical analyses, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful computational pipeline for predicting ribosome-associated protein structures, with an interesting combination of in silico screening and a single experimental validation. However, the evidence base available for this review is limited to the abstract, which precludes assessment of technical soundness, validation rigor, and the strength of the structural and functional claims. The central claims, particularly the functional interpretations for Hel2, Cue2, and eIF2A, and the generalizability statement, are not supported by the evidence provided in the abstract alone.
+- **Who would be interested in the results, and why** Structural biologists studying ribosome-associated factors, researchers in protein structure prediction and computational biology, and biochemists investigating translation regulation, ribosome quality control, and hibernation. The potential generalizability to other megadalton complexes may also interest researchers in chromatin remodeling, transcription, splicing, and proteolysis.
+- **Major strengths** The method addresses a real gap in structural biology, namely the difficulty of predicting structures of transient and disordered ribosome-associated proteins. The computational efficiency claim, under five minutes on a single A100 GPU, is notable. The combination of a computational screen with experimental validation of one hit is a positive feature. The scaffold-based approach is a pragmatic simplification of a large complex prediction problem.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Technical soundness  
+  - **Claim pointer** The claim that RiBoltz2 predicts structures of ribosome-bound proteins in under five minutes on a single A100 GPU, and that the predictions for Hel2, Cue2, and eIF2A reveal structural explanations for their functions.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract provides no information on how the method was validated, what benchmarks were used, how prediction accuracy was assessed, or what confidence metrics support the reported structures. Without these details, the reliability of the predictions cannot be evaluated.  
+  - **Why it matters** The central value of the manuscript rests on the accuracy of the predicted structures. If the predictions are not benchmarked against known structures or experimentally validated, the functional interpretations derived from them are speculative.  
+  - **Resolution test** Provide benchmark results against experimentally determined ribosome complex structures, include confidence scores (e.g., pLDDT or PAE equivalents), and show that the method outperforms or matches existing approaches on relevant test sets.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Support for functional claims  
+  - **Claim pointer** The claim that predictions reveal structural explanations for Hel2 collision sensing, the two functional modes of Cue2, and a role for eIF2A as a 40S hibernation factor.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract states these functional interpretations without presenting the structural evidence or any experimental validation for them. The link between predicted structures and biological function is asserted rather than demonstrated.  
+  - **Why it matters** Functional claims of this nature require either strong structural evidence with clear mechanistic logic or experimental corroboration. Without such support, these claims are speculative and could mislead readers.  
+  - **Resolution test** Present the specific structural features that support each functional interpretation, and provide experimental evidence (e.g., mutagenesis, functional assays) that tests at least one of the proposed mechanisms.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Generalizability claim  
+  - **Claim pointer** The claim that RiBoltz2 can be generalized to other megadalton-scale complexes, including chromatin remodeling, transcription, splicing, and proteolysis.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract provides no evidence that the method works on any complex other than the ribosome. The generalizability claim is presented as a statement of fact rather than a hypothesis or a demonstrated capability.  
+  - **Why it matters** Generalizability is a strong claim that requires demonstration on at least one additional complex type. Without such evidence, the claim is unsupported and may overstate the method's utility.  
+  - **Resolution test** Provide results from applying RiBoltz2 to at least one non-ribosomal megadalton complex, with validation or benchmarks, or revise the claim to a stated potential rather than a demonstrated capability.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Experimental validation  
+  - **Claim pointer** The claim that YigA, identified in the screen, associates with ribosomes on sucrose gradients.  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Concern** The abstract reports experimental validation of YigA but provides no details on the experimental design, controls, replicates, or statistical significance. The strength of the association and its specificity are not described.  
+  - **Why it matters** A single experimental validation is a key piece of evidence for the screening approach. Without proper experimental detail, the validity of the validation and the screening method itself cannot be assessed.  
+  - **Resolution test** Provide full experimental methods, including strain construction, gradient conditions, western blot or mass spectrometry detection, appropriate negative controls, and quantitative analysis with statistical measures.
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Clarity  
+  - **Affected element** Method description  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract states that RiBoltz2 "simplifies the prediction task by folding a protein against a scaffold carved from a reference ribosome structure" but does not explain how the scaffold is chosen or how the target protein is positioned relative to it.  
+  - **Required correction** Provide a brief description of the scaffold selection and target placement strategy in the abstract or refer to a methods section.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Terminology  
+  - **Affected element** Use of "enigmatic" for eIF2A  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The term "enigmatic" is subjective and not informative for a broad readership.  
+  - **Required correction** Replace with a more specific description of what is unknown about eIF2A's function or structure.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Completeness  
+  - **Affected element** Screen description  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract mentions "previously unknown ribosome binding proteins in E. coli" but does not state how many were identified or how the screen was performed.  
+  - **Required correction** Provide the number of hits and a brief description of the screening criteria in the abstract or refer to a methods section.  
+  - **Concern ID** R1-m4  
+  - **Severity** Minor  
+  - **Axis** Benchmarking  
+  - **Affected element** Performance comparison  
+  - **Evidence pointer** Abstract; location not provided  
+  - **Issue** The abstract claims a runtime of under five minutes but does not compare this to other methods or state whether accuracy is maintained relative to existing approaches.  
+  - **Required correction** Include a brief comparison of runtime and accuracy against at least one existing method, or state that such a comparison is provided in the full manuscript.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (no validation or confidence metrics for predictions), R1-M2 (functional claims without structural or experimental support), R1-M3 (generalizability claim without demonstration), R1-M4 (experimental validation without methodological detail)
+- **Assessment against Nature-style criteria**  
+  - Originality: The scaffold-based approach to ribosome complex prediction is a reasonable incremental contribution, but the abstract does not establish clear novelty over existing methods such as AlphaFold-based pipelines or other Boltz applications.  
+  - Scientific importance: The target proteins (Hel2, Cue2, eIF2A) are of interest to the translation and ribosome quality control fields, but the importance of the findings depends on the validity of the functional interpretations, which are not supported in the abstract.  
+  - Interdisciplinary readership: The topic bridges structural biology, computational biology, and translation biochemistry, which could attract a broad audience, but the abstract lacks sufficient detail to engage nonspecialists in the method's significance.  
+  - Technical soundness: Not assessable from the abstract; no benchmarks, validation, or confidence metrics are provided.  
+  - Readability for nonspecialists: The abstract is generally readable, but terms such as "collision sensing" and "hibernation factor" are used without brief explanation, and the method description is too terse for a nonspecialist to understand the approach.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting idea and a potentially useful tool, but the absence of validation details, confidence metrics, experimental methods, and support for functional claims means the case is not made. A full manuscript with the missing evidence could change this assessment.
+
+## Risk / unsupported claims
+- The claim that RiBoltz2 predicts structures of ribosome-bound proteins in under five minutes on a single A100 GPU is unverifiable without runtime benchmarks and hardware specifications.
+- The claim that predictions reveal structural explanations for Hel2 collision sensing, Cue2's two functional modes, and eIF2A as a 40S hibernation factor is unsupported without structural evidence or experimental validation.
+- The claim that RiBoltz2 can be generalized to other megadalton-scale complexes is unsupported, as no non-ribosomal application is demonstrated.
+- The claim that YigA associates with ribosomes is unverifiable without experimental details, controls, and statistical analysis.
+- The claim that the screen identifies "previously unknown ribosome binding proteins" is unverifiable without screening criteria, hit numbers, and validation of novelty.

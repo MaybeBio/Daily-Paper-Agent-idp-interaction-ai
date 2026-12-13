@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no figures, tables, methods, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors used all-atom molecular dynamics simulations to compare constricted and dilated inner ring models of the human NPC, each containing 128 tethered FG-repeat chains (Nup54N, Nup58N, Nup62N, Nup58C). They report that the dilated model shows a wider central low-density region, that Nup58N and Nup62N dominate residues near the pore axis in both models, and that Nup58N_Nup62N forms the largest number of interchain contacts. They conclude that inner ring geometry influences FG-repeat spatial distribution, providing a structural reference for nuclear pore barrier studies.
+- **Visible evidence base** Abstract text only; no simulation details, force field parameters, system preparation, equilibration protocols, trajectory lengths, convergence analyses, or quantitative results are provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, methods section, simulation parameters, force field specifications, system size and composition details, statistical analyses, convergence assessments, and any comparison with experimental data
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and potentially useful computational study linking inner ring geometry to FG-repeat spatial organization in the NPC. However, the claims are stated without quantitative support, and the absence of methodological detail prevents assessment of simulation quality, convergence, or statistical robustness. The central conclusion, while reasonable, is not established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers studying nuclear pore complex structure and function, particularly those interested in the physical basis of the selective barrier; computational biophysicists working on intrinsically disordered proteins; and experimentalists seeking structural models of FG-repeat organization to interpret transport assays or cryo-ET data.
+- **Major strengths** The study addresses a relevant and underdetermined question, namely how inner ring dilation alters FG-repeat occupancy and interchain contacts. The use of all-atom simulations with 128 tethered chains representing four FG-repeat types is a nontrivial computational effort. The comparison between constricted and dilated states is a sensible design that directly tests a geometric hypothesis.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that the dilated model exhibits a wider central low-density region and that Nup58N and Nup62N dominate residues near the pore axis in both models
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No quantitative data are presented to support the spatial distribution claims. The abstract does not report density profiles, radial distributions, or any numerical measure of the "low-density region" or "residues near the pore axis." Without such data, the reader cannot evaluate the magnitude of the reported differences or whether they are statistically meaningful.
+  - **Why it matters** The central conclusion rests on these spatial distribution differences. If the differences are small or within simulation noise, the claim that inner ring geometry affects FG-repeat organization would be unsupported. The absence of quantitative evidence makes the case currently unverifiable.
+  - **Resolution test** Provide radial density profiles or occupancy maps for each FG-repeat type in both models, with error bars or replicate analyses, and state the statistical significance of the observed differences.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that Nup58N_Nup62N forms the largest number of interchain contacts
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** The contact analysis is described qualitatively. No definition of "contact" is given, no contact counts or normalized values are reported, and no comparison with other chain pairs is quantified. The reader cannot assess whether this finding is robust or an artifact of chain length, copy number, or simulation setup.
+  - **Why it matters** Interchain contacts are proposed as a key structural feature connecting geometry to barrier function. Without quantitative contact analysis, the claim is anecdotal and cannot support the proposed structural reference.
+  - **Resolution test** Report contact frequencies or average contact numbers per chain pair, with standard deviations, and specify the contact criterion used. Show that the Nup58N_Nup62N dominance is not simply a consequence of chain length or abundance.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The overall simulation study as described
+  - **Evidence pointer** Abstract only; location not provided
+  - **Concern** No methodological information is provided. The abstract does not state the force field, water model, ionic conditions, simulation length, temperature, pressure coupling, or how the 128 chains were anchored to the ring models. Without these details, the simulations cannot be reproduced or evaluated for adequacy.
+  - **Why it matters** All-atom simulations of disordered proteins are highly sensitive to force field choice and sampling length. The absence of these details prevents assessment of whether the simulations reached equilibrium and whether the reported distributions are converged.
+  - **Resolution test** Provide a full methods section with force field parameters, system construction, equilibration and production lengths, and convergence metrics such as block averaging or time series of key observables.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract text
+  - **Issue** The term "central low density region" is not defined. It is unclear whether this refers to a region of low protein density, low total mass density, or low water density.
+  - **Required correction** Define the density being measured and specify the threshold or criterion used to identify the region.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Scope of conclusions
+  - **Evidence pointer** Abstract text
+  - **Issue** The abstract states that the findings "provide a structural reference for further studies," but does not discuss limitations, such as the absence of transport factors, the simplified tethering model, or the lack of experimental validation.
+  - **Required correction** Add a sentence acknowledging key limitations and the need for experimental comparison.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Readability
+  - **Affected element** Nomenclature
+  - **Evidence pointer** Abstract text
+  - **Issue** The notation "Nup58N_Nup62N" is used without explanation. It is unclear whether this denotes a heterodimeric complex, a combined analysis of the two chain types, or a specific interaction pair.
+  - **Required correction** Clarify the meaning of the underscore notation in the text or define it at first use.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative spatial distribution data, quantitative contact analysis, and any methodological detail means the core claims cannot be evaluated or reproduced.
+- **Assessment against Nature-style criteria** Originality: the question of how inner ring geometry affects FG-repeat distribution is timely and somewhat novel, though related simulation studies exist. Scientific importance: potentially high for NPC biophysics, but the current evidence does not yet establish a significant advance. Interdisciplinary readership: the topic bridges structural biology, biophysics, and computational chemistry, but the abstract is too sparse to engage nonspecialists. Technical soundness: not assessable from the abstract alone; the missing methods and quantitative results are a critical gap. Readability for nonspecialists: the abstract is concise and generally clear, but undefined terms and missing context reduce accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The study is potentially valuable, and I would be supportive if the technical concerns are resolved with full quantitative results and methodological transparency.
+
+## Risk / unsupported claims
+- The claim that the dilated model exhibits a wider central low-density region is unsupported without quantitative density data.
+- The claim that Nup58N and Nup62N dominate residues near the pore axis is unsupported without radial distribution data.
+- The claim that Nup58N_Nup62N forms the largest number of interchain contacts is unsupported without contact analysis.
+- The overall conclusion connecting inner ring geometry to FG-repeat spatial distribution is not established from the abstract alone.
+- The suitability of the simulations as a "structural reference" is not assessable without convergence and validation data.

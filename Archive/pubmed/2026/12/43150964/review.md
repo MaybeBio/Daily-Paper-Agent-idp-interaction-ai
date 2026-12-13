@@ -1,0 +1,79 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or supplementary materials were available for evaluation
+- **Shared manuscript claim summary** The authors present a computational framework integrating MINFLUX microscopy and particle-based simulations to study PSD95 nanocluster formation in the postsynaptic density. They propose an open-system model where nanocluster size and abundance are jointly controlled by freely diffusible PSD95 availability and binding affinity, modulated by phosphorylation. They further propose a temporally ordered sequence of availability and affinity changes during long-term potentiation that qualitatively recapitulates PSD95 nanocluster remodeling, and suggest that disruption of this balance may contribute to neurological disease.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or numerical results were provided
+- **Missing materials affecting confidence** Full manuscript, methods description, simulation details, MINFLUX experimental parameters, quantitative results, statistical analyses, and any validation or comparison with existing models
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting integration of super-resolution microscopy and computational modeling to address a relevant question in synaptic biology. The open-system framework is a conceptual advance over mass-conserving models. However, the abstract alone provides insufficient detail to evaluate the technical soundness of the modeling approach, the quality of the experimental data, or the strength of the conclusions. The claim of a "well-controlled temporally ordered sequence" is not supported by any quantitative evidence in the abstract. The link to neurological disease is speculative and not substantiated.
+- **Who would be interested in the results, and why** Researchers in synaptic biology, phase separation, and biophysical modeling of cellular organization would be interested. The integration of MINFLUX with simulations may appeal to methodologists in super-resolution microscopy and computational cell biology. The open-system treatment of protein exchange could be of broader interest to those studying dynamic protein assemblies beyond the PSD.
+- **Major strengths** The conceptual shift from closed to open systems for modeling PSD95 nanoclusters is a meaningful advance. The combination of in-cellulo MINFLUX with particle-based simulations is a modern and potentially powerful approach. The focus on joint regulation by availability and affinity, with phosphorylation as a modulator, provides a testable framework.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The computational framework integrates MINFLUX microscopy with particle-based simulations to analyze multi-factor regulation of protein organization.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** No details are provided on how the simulations were parameterized, how MINFLUX data were incorporated, what the model assumptions were, or how the model was validated against experimental measurements. Without this information, the technical soundness of the framework cannot be assessed.
+  - **Why it matters** The central contribution of the work is the computational framework. If the model is not rigorously constrained by experimental data or validated, the conclusions drawn from it are not reliable.
+  - **Resolution test** Provide a detailed methods section describing model equations, parameter estimation, fitting procedures, and validation metrics. Show quantitative agreement between simulations and MINFLUX measurements.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Support for conclusions
+  - **Claim pointer** The open-system approach reveals that nanocluster size and abundance are jointly governed by freely diffusible PSD95 availability and binding affinity, modulated by phosphorylation.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states this as a finding, but no quantitative results are presented. No data show how availability or affinity were varied, what the resulting nanocluster properties were, or how phosphorylation was incorporated. The claim is asserted rather than demonstrated.
+  - **Why it matters** This is the core scientific claim of the paper. Without quantitative evidence, the claim is not established.
+  - **Resolution test** Present figures showing simulated and experimental nanocluster size distributions under different availability and affinity conditions, with statistical comparisons and phosphorylation-dependent effects.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Support for conclusions
+  - **Claim pointer** A well-controlled temporally ordered sequence of availability and affinity changes during long-term potentiation qualitatively recapitulates PSD95 nanocluster remodeling.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The term "well-controlled" implies a specific, validated sequence, but no details are given about what this sequence is, how it was derived, or what "qualitatively recapitulates" means in quantitative terms. No comparison to experimental LTP data is shown.
+  - **Why it matters** This is a key translational claim linking the model to a physiological process. Without quantitative comparison to experimental data, the claim is speculative.
+  - **Resolution test** Provide a clear description of the proposed sequence, show simulation outputs under this sequence, and compare them quantitatively to experimental measurements of PSD95 nanocluster remodeling during LTP.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Support for conclusions
+  - **Claim pointer** Disruption of this dynamic balance may impair synaptic architecture and contribute to neurological disease.
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** This statement is presented without any supporting evidence or reference to disease-relevant mutations, patient data, or animal models. It appears to be speculation.
+  - **Why it matters** While such speculation can be acceptable in a discussion, it should be clearly framed as a hypothesis, not presented as a conclusion of the study.
+  - **Resolution test** Either remove this claim or reframe it explicitly as speculation with a clear rationale based on existing literature.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Terminology
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "in-cellulo" is unusual; the standard term is "in-cell" or "in situ."
+  - **Required correction** Use "in-cell" or "in situ" for consistency with common usage.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Model description
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract mentions "particle-based simulations" but does not specify the simulation method (e.g., Brownian dynamics, Monte Carlo, agent-based).
+  - **Required correction** Specify the simulation method in the abstract or ensure it is clearly stated in the methods.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Quantitative reporting
+  - **Affected element** Results summary
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** No quantitative values are reported for any of the findings, making it difficult to gauge the magnitude of effects.
+  - **Required correction** Include key quantitative results in the abstract, such as fold changes in nanocluster size or abundance under different conditions.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The technical soundness of the framework, the quantitative support for the core claims, and the validation against experimental data are all unassessable from the abstract alone.
+- **Assessment against Nature-style criteria** Originality: The open-system treatment of PSD95 exchange is a conceptual advance, but its novelty relative to existing phase separation models is not fully clear from the abstract. Scientific importance: The topic is relevant, but the significance of the findings cannot be evaluated without quantitative results. Interdisciplinary readership: The work bridges microscopy, modeling, and synaptic biology, which could appeal to a broad audience. Technical soundness: Not assessable from the abstract. Readability for nonspecialists: The abstract is generally clear, though some terms (e.g., "in-cellulo") could be refined.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting framework and plausible hypotheses, but the core claims are not supported by quantitative data in the abstract. A full manuscript with detailed methods, results, and validation would be required to assess whether the case is made.
+
+## Risk / unsupported claims
+- The claim that nanocluster size and abundance are jointly governed by availability and affinity is unsupported by quantitative evidence in the abstract.
+- The claim of a "well-controlled temporally ordered sequence" during LTP is unsupported and not defined.
+- The claim that disruption of this balance may contribute to neurological disease is speculative and not substantiated.
+- The overall framework's validity cannot be assessed without methods and validation data.

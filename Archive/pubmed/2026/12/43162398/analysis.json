@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43162398",
+  "title": "Molecular Mechanism of Diphenylalanine Self-Assembly: From Aromatic Association to Hydrogen Bond Stabilization.",
+  "authors": "Uyaver, Sahin; Strodel, Birgit",
+  "journal": "The journal of physical chemistry. B",
+  "published_date": "2026-12-10",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 8,
+  "one_liner_zh": "该文用全原子MD模拟揭示二苯丙氨酸(FF)作为Aβ无序蛋白疏水核心模型的两步自组装机制，聚焦芳香堆积与氢键协同驱动的早期聚集，虽非直接PPI但为IDP相分离/聚集的机制建模提供可迁移的物理图像。",
+  "abstract": "Intrinsically disordered proteins (IDPs) often undergo biomolecular phase separation and condensation driven by short hydrophobic motifs. Here, all-atom molecular dynamics simulations elucidate the physical principles governing self-assembly of diphenylalanine (FF) horizontal line a benchmark motif for peptide nanotechnology and a minimalistic model for the central hydrophobic core (Phe19-Phe20) of the intrinsically disordered amyloid-beta peptide. We establish a distinct two-step aggregation pathway: an initial association into dense, peptide-rich nanoaggregates driven by hydrophobic collapse and pi-pi interactions, followed by structural reorganization into mature oligomers via intermolecular hydrogen bonding. Dilute conditions favor aromatic-driven nucleation, whereas higher concentrations yield accelerated growth through kinetic synergy between aromatic packing and hydrogen bonding. Comparative controls with dialanine demonstrate the strong contribution of side-chain aromaticity to compact core formation under the conditions investigated. Terminal protonation fine-tunes aggregate morphology, revealing a fundamental thermodynamic trade-off between charge-assisted, extended hydrogen-bonded networks and tightly packed hydrophobic cores. Furthermore, temperature modulates assembly nonmonotonically, bounded by cold denaturation at low temperatures and entropic dissolution at elevated extremes. These findings offer molecular-level insights into how short aromatic motifs drive early-stage peptide aggregation and amyloidogenesis, highlighting initial aromatic association as a potential target for aggregation inhibitors.",
+  "abstract_zh": "intrinsically disordered proteins (IDPs) 常通过短疏水基序发生生物分子相分离和凝聚。本文采用全原子分子动力学模拟，阐明了二苯丙氨酸（diphenylalanine, FF）自组装的物理原理——FF 是肽纳米技术的基准基序，也是 intrinsically disordered amyloid-beta 肽中央疏水核心（Phe19-Phe20）的简约模型。我们确立了一条清晰的两步聚集途径：首先，由疏水塌缩和 pi-pi 相互作用驱动，形成致密、富含肽的纳米聚集体；随后，通过分子间氢键进行结构重组，成熟为寡聚体。稀薄条件有利于芳香驱动的成核，而较高浓度则通过芳香堆积与氢键之间的动力学协同作用，实现加速生长。与二丙氨酸的对照实验表明，在所研究的条件下，侧链芳香性对致密核心形成有显著贡献。末端质子化精细调节聚集体形态，揭示了电荷辅助的延伸氢键网络与紧密堆积的疏水核心之间的基本热力学权衡。此外，温度以非单调方式调节组装，受限于低温下的冷变性和高温极端下的熵溶解。这些发现提供了分子层面的见解，揭示了短芳香基序如何驱动早期肽聚集和淀粉样生成，并强调初始芳香关联可作为聚集抑制剂的潜在靶点。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162398/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43162398/",
+  "paper_page_path": "papers/pubmed/43162398/index.html"
+}

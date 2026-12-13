@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43150594",
+  "title": "Hydrophobic Nanoconfinement via Dual-Scale Phase Separation Enables Anti-Swelling Protein Hydrogels.",
+  "authors": "Wu, Qilin; Kong, Weicheng; Yang, Qixiang; He, Dingwen; Liu, Guofeng; Ding, Chenxuan; Wang, Kaiyang; Yuan, Ximin; He, Yong; Zhang, Jianhua",
+  "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+  "published_date": "2026-12-08",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 3,
+  "one_liner_zh": "该文研究蛋白质水凝胶通过双尺度相分离实现疏水纳米限域以抗溶胀，虽涉及相分离和分子动力学模拟，但对象为材料体系而非无序蛋白介导的PPI，互作机制建模无可迁移启发。",
+  "abstract": "The swelling instability of protein hydrogels fundamentally arises from the free-energy competition between their inherently hydrophilic networks and aqueous environments, severely limiting their long-term structural stability. Here, we report a hydrophobic nanoconfinement strategy enabled by dual-scale phase separation to decouple intrinsic hydrophilicity from macroscopic swelling behavior. By integrating micro/nanoscale ice-templating with solvent-induced dehydration and subsequent photopolymerization, we generate robust nanoconfined domains within the macroscopic protein matrix. This extreme spatial confinement orchestrates a dehydration-driven chain rearrangement, driving the assembly of ordered, low-free-energy molecular architectures that compress the interchain hydration space and effectively shield hydrophilic groups. Consequently, the engineered hydrogel exhibits a  approximately 5-fold reduction in volumetric swelling while preserving a highly interconnected porous architecture and exceptional mechanical robustness. Multiscale spectroscopic characterizations and molecular dynamics simulations reveal that this multiscale architecture profoundly reshapes the water-polymer coupling-restricting the mobility of free water while intensifying non-covalent interchain interaction potential fields. Notably, this strategy preserves the intrinsic biocompatibility of protein systems without introducing additional components. This work advances hydrogel design from conventional compositional reinforcement to free-energy modulation, establishing a generalizable nano-architectural paradigm for developing ultra-stable soft biomaterials for implantable bioelectronics and tissue engineering.",
+  "abstract_zh": "蛋白质水凝胶的溶胀不稳定性从根本上源于其固有亲水网络与水性环境之间的自由能竞争，严重限制了其长期结构稳定性。在此，我们报道了一种由双尺度相分离 (dual-scale phase separation) 实现的疏水纳米限域策略，以将固有亲水性从宏观溶胀行为中解耦。通过将微/纳米尺度冰模板法与溶剂诱导脱水及后续光聚合相结合，我们在宏观蛋白质基质内生成了稳健的纳米限域域。这种极端空间限域协调了脱水驱动的链重排，推动有序、低自由能分子结构的组装，从而压缩链间水化空间并有效屏蔽亲水基团。因此，工程化水凝胶的体积溶胀率降低约5倍，同时保持高度互连的多孔结构和卓越的机械稳健性。多尺度光谱表征和分子动力学 (molecular dynamics) 模拟揭示，这种多尺度结构深刻重塑了水-聚合物耦合——限制自由水的流动性，同时增强非共价链间相互作用势场。值得注意的是，该策略在不引入额外组分的情况下保留了蛋白质系统的固有生物相容性。这项工作将水凝胶设计从传统组分增强推进至自由能调控，为开发用于植入式生物电子学和组织工程的超稳定软生物材料建立了一种可推广的纳米结构范式。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43150594/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150594/",
+  "paper_page_path": "papers/pubmed/43150594/index.html"
+}

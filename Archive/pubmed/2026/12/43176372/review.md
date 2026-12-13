@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors report that replica exchange molecular dynamics (REMD) simulations using AMBER ff99SB and the OBC implicit solvent model reveal that the T72M variant of alpha-synuclein exhibits broader conformational sampling, altered free energy landscapes, greater conformational heterogeneity, and differences in secondary structure, residue-residue contacts, salt bridges, hydrogen bonds, and correlated motions relative to wild-type alpha-synuclein. They conclude that these findings provide molecular-level insight into the structural consequences of the T72M variant and demonstrate the value of ensemble-based analyses for disease-associated mutations in intrinsically disordered proteins.
+- **Visible evidence base** Abstract text only; no quantitative data, simulation details, validation metrics, or statistical analyses are visible
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, simulation convergence assessments, force field validation details, and any comparison with experimental data
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible and potentially useful computational study of a clinically relevant alpha-synuclein variant. However, the claims are broad and largely qualitative, and the absence of methodological detail and quantitative results prevents assessment of technical soundness or the robustness of the conclusions. The study may interest researchers in protein misfolding and Parkinson's disease, but the case is not established from the abstract alone.
+- **Who would be interested in the results, and why** Researchers studying alpha-synuclein aggregation, familial Parkinson's disease genetics, intrinsically disordered protein conformational ensembles, and computational biophysics of disease-associated mutations would find these results relevant. The T72M variant is clinically significant, and ensemble-based simulation studies of such variants are of growing interest.
+- **Major strengths** The study addresses a clinically relevant and understudied variant. The use of REMD is appropriate for sampling disordered protein ensembles. The analysis plan is comprehensive, covering multiple structural and dynamic descriptors. The authors appropriately frame the findings as simulation-based and ensemble-oriented.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims that REMD simulations with AMBER ff99SB and OBC implicit solvent reveal specific conformational and dynamic differences between T72M and wild-type alpha-synuclein.
+  - **Evidence pointer** Methods and results sections not provided
+  - **Concern** No information is provided on simulation length, number of replicas, temperature range, equilibration protocol, convergence assessment, or whether independent replicates were performed. Without these details, the reliability of the sampled ensembles cannot be evaluated. Additionally, the OBC implicit solvent model is known to have limitations for disordered proteins, and no justification or validation is presented.
+  - **Why it matters** REMD results are only meaningful if the simulations are converged and the force field and solvent model are appropriate for the system. If the sampling is insufficient or the model biases the ensemble, all downstream analyses and conclusions are compromised.
+  - **Resolution test** Provide simulation parameters, convergence metrics (e.g., replica exchange acceptance rates, block averaging, principal component overlap), and a discussion of force field and solvent model limitations with justification for their choice.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence strength
+  - **Claim pointer** The abstract states that the T72M variant showed broader conformational sampling, a redistribution of projected free energy minima, and greater conformational heterogeneity relative to WT alpha-synuclein.
+  - **Evidence pointer** Results sections and figures not provided
+  - **Concern** All reported differences are qualitative. No quantitative values, error bars, statistical tests, or effect sizes are provided. It is unclear whether the observed differences are within simulation noise or represent robust distinctions between the two ensembles.
+  - **Why it matters** Without quantitative support and statistical assessment, the central claims of the study cannot be distinguished from stochastic variation in finite simulations.
+  - **Resolution test** Provide quantitative metrics with uncertainties, statistical comparisons (e.g., bootstrap or block averaging), and clear figure panels showing the distributions and free energy surfaces for both variants.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Reproducibility
+  - **Claim pointer** The abstract describes analyses of residue-specific flexibility, conformational dimensions, free energy landscapes, configurational entropy contributions, secondary structure distributions, residue-residue interactions, dynamic correlations, and intrinsic disorder propensities.
+  - **Evidence pointer** Methods section not provided
+  - **Concern** The abstract lists many analyses but provides no methodological detail on how each was performed. For example, the definition of configurational entropy, the clustering algorithm and criteria, the principal component analysis protocol, and the disorder prediction method are all unspecified.
+  - **Why it matters** Reproducibility is a core requirement for computational studies. Without precise methodological descriptions, other groups cannot replicate or build upon the work.
+  - **Resolution test** Provide a detailed methods section with software versions, parameters, and analysis protocols for each descriptor.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The phrase "within the sampled ensembles" is used once but the abstract elsewhere implies generalizable conclusions. The conditional framing should be consistent throughout.
+  - **Required correction** Use consistent language that clearly indicates the findings are specific to the simulation conditions and sampled ensembles.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Abstract content
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** No mention is made of whether any experimental data or prior simulations were used to validate the wild-type ensemble. Such comparison would strengthen confidence in the model.
+  - **Required correction** Add a sentence in the abstract or main text noting any validation against experimental or prior computational data, or state explicitly that no such validation was performed.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Conclusion
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The final claim that the findings "demonstrate the value of ensemble-based analyses" is a general statement not directly supported by the specific results described.
+  - **Required correction** Either remove this general claim or tie it explicitly to a specific finding that illustrates the value of the approach.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (simulation convergence and model validation), R1-M2 (quantitative and statistical support), R1-M3 (methodological reproducibility)
+- **Assessment against Nature-style criteria** Originality: The study addresses a novel variant and applies established methods; the originality is moderate and incremental. Scientific importance: The T72M variant is clinically relevant, but the abstract does not establish biological or pathological significance beyond structural description. Interdisciplinary readership: The work may appeal to computational biophysicists and neurodegeneration researchers, but the abstract is too specialized and lacks broader context. Technical soundness: Not assessable from the abstract; critical methodological details are missing. Readability for nonspecialists: The abstract is dense and assumes familiarity with simulation and ensemble analysis terminology; it is not accessible to a broad scientific audience.
+- **Recommendation posture** Currently not established from the provided evidence. The study may be sound, but the abstract alone does not provide sufficient methodological detail, quantitative results, or validation to support the claims. A full manuscript review would be required to assess whether the technical concerns can be resolved.
+
+## Risk / unsupported claims
+- The claim that T72M shows "broader conformational sampling" and "greater conformational heterogeneity" is unsupported without quantitative metrics and statistical analysis.
+- The claim that differences in "correlated motions" and "dynamic correlations" are meaningful is unsupported without convergence and error analysis.
+- The claim that the findings provide "molecular-level insight into the structural consequences" is not established from the abstract alone.
+- The general statement about the "value of ensemble-based analyses" is not supported by the specific results described.
+- Any implication of biological or pathological relevance of the observed conformational differences is not supported by the abstract.

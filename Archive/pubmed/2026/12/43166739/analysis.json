@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43166739",
+  "title": "Membrane curvature sensing and induction by the N-terminal amphipathic helix alpha1 of a cyanobacterial CurT protein.",
+  "authors": "Briger, Pia; Buwa, Shivani; Sengupta, Durba; Schneider, Dirk",
+  "journal": "The Journal of biological chemistry",
+  "published_date": "2026-12-10",
+  "window": {
+    "start": "2026-12-06",
+    "end": "2026-12-12"
+  },
+  "score": 5,
+  "one_liner_zh": "该文研究蓝藻CurT蛋白N端两亲性螺旋在膜弯曲感知与诱导中的机制，涉及无序肽段结合膜界面的MD模拟，但对象为膜而非蛋白-蛋白互作，方法可迁移但互作轴缺失。",
+  "abstract": "The morphology of biological membranes is intimately linked to their functional performance. In the cyanobacterium Synechocystis sp. PCC 6803, the SynCurT protein, a homolog of the Arabidopsis CURT1 family proteins, constitutes a pivotal regulator of thylakoid architecture. SynCurT concentrates at thylakoid margin regions, where it is proposed to sense and induce curvature. Central to this activity potentially is the N-terminal amphipathic helix alpha1. A synthetic peptide encompassing alpha1 is intrinsically disordered in aqueous solution but adopts an alpha-helical conformation upon membrane binding, as demonstrated by fluorescence and circular-dichroism spectroscopy and corroborated by atomistic molecular-dynamics simulations that reveal membrane-dependent helix stability. alpha1 is intermediate between canonical ALPS motifs, which anchor via hydrophobic insertion into the lipid packing and lack charged residues, and helices that bind mainly electrostatically. Carrying charged residues on its polar face, it does not meet the strict criteria for a true ALPS motif. The peptide preferentially interacts with uncharged lipid surfaces and binds more avidly to highly curved liposomes, indicating both curvature-sensing and curvature-inducing properties. Coarse-grained simulations support these observations, showing enrichment of the helix at positively curved membrane regions; peptide flexibility proves essential for this curvature sensing. Collectively, this study delineates the molecular mechanism by which the SynCurT amphipathic helix detects and possibly induces membrane curvature, highlighting lipid charges and protein flexibility as critical determinants of thylakoid membrane remodeling.",
+  "abstract_zh": "生物膜的形态与其功能表现密切相关。在蓝藻 *Synechocystis* sp. PCC 6803 中，SynCurT 蛋白作为拟南芥 CURT1 家族蛋白的同源物，是类囊体结构的关键调控因子。SynCurT 富集于类囊体边缘区域，推测其在此感知并诱导膜弯曲。这一活性的核心可能在于 N 端两亲性螺旋 alpha1。包含 alpha1 的合成肽在水溶液中呈内在无序状态，但在结合膜时采用 alpha-螺旋构象，这一点通过荧光和圆二色光谱得到证实，并由原子级分子动力学 (molecular dynamics) 模拟进一步佐证，揭示了膜依赖性螺旋稳定性。alpha1 介于典型的 ALPS 基序（通过疏水插入脂质堆积中锚定且缺乏带电残基）与主要依靠静电结合的螺旋之间。由于其极性面上带有带电残基，不符合真正 ALPS 基序的严格标准。该肽优先与不带电脂质表面相互作用，并对高曲率脂质体结合更紧密，表明其兼具曲率感知和曲率诱导特性。粗粒化模拟支持这些观察结果，显示螺旋在正曲率膜区域富集；肽的柔性对此曲率感知至关重要。总体而言，本研究阐明了 SynCurT 两亲性螺旋检测并可能诱导膜弯曲的分子机制，强调脂质电荷和蛋白柔性是类囊体膜重塑的关键决定因素。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43166739/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43166739/",
+  "paper_page_path": "papers/pubmed/43166739/index.html"
+}
