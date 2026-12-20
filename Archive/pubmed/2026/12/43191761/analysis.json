@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43191761",
+  "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions.",
+  "authors": "Lombardi, Gianluca; Carbone, Alessandra",
+  "journal": "PLoS computational biology",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 8,
+  "one_liner_zh": "该文提出基于突变感知的深度学习框架MuLAN，从序列预测突变诱导的结合亲和力变化并识别互作界面，且能覆盖无序区域，虽非直接建模相分离，但为IDR介导的PPI机制提供了可迁移的序列级互作语法与预测工具。",
+  "abstract": "Understanding how mutations reshape protein interactions is essential for uncovering the evolutionary logic of molecular recognition, yet experimental characterization of binding effects remains limited. We present MuLAN, a mutation-informed deep learning framework trained on binding affinity changes (DeltaDeltaG). Crucially, MuLAN is supervised on one task-predicting mutation-induced binding-affinity changes-but its attention mechanism provides a residue-level signal for a distinct task: identifying molecular interaction sites directly from sequence. Across 224,888 protein chains from bacteria, archaea, eukaryotes, and viruses, MuLAN achieves stable interface-prediction accuracy over vast evolutionary distances, including rapidly evolving viral proteomes, indicating that the learned interaction signal reflects deeply conserved rules of molecular recognition. Although trained exclusively on protein-protein complexes, MuLAN identifies protein residues involved in nucleic-acid and small-molecule recognition, indicating that mutation-informed learning captures transferable sequence-encoded determinants shared across molecular recognition contexts. The model further highlights functional interface residues beyond classical conservation signals, including residues within flexible and intrinsically disordered regions. Unlike structure- or alignment-dependent approaches, MuLAN operates on single protein sequences at proteome scale within minutes to under an hour, while also enabling prediction of binding affinity changes and reconstruction of partner-specific mutational landscapes. We release MuLAN analyses of the human proteome and all chains in the Protein Data Bank, establishing MuLAN as a post-genomic framework for converting protein sequence variation into proteome-scale annotations of molecular interaction determinants, including structured domains, intrinsically disordered regions, isoforms, and small-molecule binding sites.",
+  "abstract_zh": "理解突变如何重塑蛋白质相互作用，对于揭示分子识别的进化逻辑至关重要，然而结合效应的实验表征仍然有限。我们提出MuLAN，一种基于突变信息的深度学习框架，训练于结合亲和力变化（DeltaDeltaG）。关键在于，MuLAN监督于单一任务——预测突变诱导的结合亲和力变化——但其注意力机制为另一不同任务提供残基级信号：直接从序列识别分子相互作用位点。跨越来自细菌、古菌、真核生物和病毒的224,888条蛋白质链，MuLAN在巨大进化距离上实现稳定的界面预测准确性，包括快速进化的病毒蛋白质组，表明学习到的相互作用信号反映了分子识别的深度保守规则。尽管仅训练于蛋白质-蛋白质复合物，MuLAN能识别参与核酸和小分子识别的蛋白质残基，表明基于突变信息的学习捕获了跨分子识别情境共享的可转移序列编码决定因素。该模型进一步突出功能界面残基，超越经典保守性信号，包括柔性及内在无序区域内的残基。与依赖结构或比对的方法不同，MuLAN在蛋白质组规模上操作于单条蛋白质序列，耗时从几分钟到不足一小时，同时还能预测结合亲和力变化并重建伙伴特异性突变景观。我们发布MuLAN对人类蛋白质组及蛋白质数据银行中所有链的分析，确立MuLAN作为后基因组框架，用于将蛋白质序列变异转化为分子相互作用决定因素的蛋白质组规模注释，包括结构化结构域、内在无序区域、异构体及小分子结合位点。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43191761/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191761/",
+  "paper_page_path": "papers/pubmed/43191761/index.html"
+}

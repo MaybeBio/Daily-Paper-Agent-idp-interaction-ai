@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43187643",
+  "title": "Systematic characterization of proteins binding to RNA G-quadruplex structures.",
+  "authors": "Zhou, Xiaomin; Chen, Jie; Chi, Yongnan; Mou, Xi; Zhou, Yicen; Xie, Qianwen; Sun, Huanhuan; Taipale, Jussi; Kwok, Chun Kit; Zhang, Jilin; Yan, Jian",
+  "journal": "Nature communications",
+  "published_date": "2026-12-15",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 6,
+  "one_liner_zh": "该文通过高通量SELEX和CNN模型系统鉴定RNA G4结合蛋白，并展示其介导相分离，虽对象为RNA结构而非IDP，但相分离与蛋白-RNA互作机制建模思路对本课题有迁移启发。",
+  "abstract": "G-quadruplexes (G4s) are stable nucleic acid structures formed by guanine-rich sequences. Although DNA G4s have been extensively studied, RNA G4s (rG4s) remain less understood, largely because limited information is available about their binding proteins. Here, we introduce HTRG4-SELEX, a high-throughput platform for profiling the rG4-binding specificities of proteins. By performing 6,408 parallel selection experiments across 267 human RNA-binding proteins, we identify 92 high-confidence human rG4-binding proteins (rG4BPs) and reveal their shared preference for particular rG4 variants. We locate a previously uncharacterized amino acid motif that contributes to rG4-binding specificity. Based on these findings, a convolutional neural network model, DeepScan-rG4BP, is developed to prioritize putative rG4BPs from amino acid sequences, with experimental validation of a few examples. Finally, we show that rG4BPs can mediate liquid-liquid phase separation, as exemplified by a newly identified rG4BP, TIA1. This study provides a resource and a candidate-prioritization framework for decoding rG4-protein networks.",
+  "abstract_zh": "G-四链体（G-quadruplexes, G4s）是由富含鸟嘌呤序列形成的稳定核酸结构。尽管DNA G4s已被广泛研究，但RNA G4s（rG4s）仍了解较少，主要因为关于其结合蛋白的信息有限。在此，我们介绍HTRG4-SELEX，一个用于分析蛋白质rG4结合特异性的高通量平台。通过对267个人类RNA结合蛋白进行6,408次平行选择实验，我们鉴定了92个高置信度的人类rG4结合蛋白（rG4BPs），并揭示了它们对特定rG4变体的共同偏好。我们定位了一个先前未表征的氨基酸基序，该基序有助于rG4结合特异性。基于这些发现，开发了一个卷积神经网络模型DeepScan-rG4BP，用于从氨基酸序列中优先排序推定的rG4BPs，并通过几个例子进行了实验验证。最后，我们展示了rG4BPs可以介导液-液相分离，以新鉴定的rG4BP TIA1为例。本研究为解码rG4-蛋白质网络提供了资源和候选优先排序框架。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43187643/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43187643/",
+  "paper_page_path": "papers/pubmed/43187643/index.html"
+}

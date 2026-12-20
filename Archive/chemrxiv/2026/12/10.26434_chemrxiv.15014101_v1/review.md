@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract and body as provided)
+- **Assessment boundary** Scientific claims, methodological soundness, and evidence consistency based solely on the supplied text
+- **Shared manuscript claim summary** The authors report all-atom CHARMM36m MD simulations of FF dipeptide binding to the IDP PHLDA1, spanning 11 trajectories (7.2 μs total) across three box sizes, 1–30 FF copies, and 0.28–51.3 mM concentrations. They claim a single-molecule binding limit with a Glu142-anchored pose, non-monotonic binding at intermediate concentrations, monotonic aggregation-mediated avidity at high concentrations, independent modulation by copy number and box volume, and protein compaction upon multi-peptide engagement.
+- **Visible evidence base** Textual descriptions of simulation setup, bound fractions, cluster sizes, hydrogen bond counts, contact occupancies, Rg, RMSD, and RMSF values. No figures, tables, or supplementary materials are provided.
+- **Missing materials affecting confidence** Figures, tables, simulation input files, force field parameters, equilibration protocols, error estimates, replicate trajectories, and any statistical analysis details are absent. The manuscript text alone does not permit independent verification of the reported quantitative results.
+
+## Reviewer
+- **Overall assessment** The manuscript addresses a timely and mechanistically interesting question about how supramolecular peptide aggregation modulates IDP binding, with a systematic simulation design that attempts to decouple concentration and copy number effects. However, the provided text lacks the essential visual and statistical evidence needed to evaluate the robustness of the claims. Several key assertions, particularly the non-monotonic binding trend and the independence of copy number and volume effects, rest on single-point comparisons without error bars or replicate analysis. The work has potential but is not yet established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in computational biophysics, intrinsically disordered protein biology, and peptide-based therapeutic design would find the concentration- and copy-number-resolved framework relevant. The study offers a conceptual bridge between single-molecule recognition and multivalent avidity, which could inform rational design of aggregation-competent peptide ligands for IDP targets.
+- **Major strengths** The simulation matrix is thoughtfully designed to separate concentration and copy number variables, which is a nontrivial and commendable approach. The use of a biologically relevant IDP target (PHLDA1) with a known apoptosis regulatory role adds translational relevance. The reported compaction and contact expansion trends are mechanistically plausible and align with known IDP behavior upon multivalent engagement.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Statistical robustness
+  - **Claim pointer** The claim that binding is non-monotonic in the 14.8 nm series, rising from 0.28 (10 FF) to 0.41 (20 FF) then declining to 0.28 (30 FF), and that this reflects nascent oligomer sequestration.
+  - **Evidence pointer** Text description, location not provided
+  - **Concern** The non-monotonic trend is based on single bound fraction values per condition with no reported standard deviations, replicate counts, or confidence intervals. The difference between 0.28 and 0.41 may be within statistical noise, especially given the stochastic nature of peptide aggregation and binding in MD.
+  - **Why it matters** The central mechanistic claim of a transition from single-molecule binding to aggregation-mediated avidity hinges on this non-monotonic intermediate regime. If the trend is not statistically significant, the proposed three-regime model collapses.
+  - **Resolution test** Provide replicate trajectories for each condition (at least 3–5 independent runs) and report mean ± SD or 95% CI for bound fractions, cluster sizes, and hydrogen bond counts. Perform a statistical test (e.g., ANOVA or permutation test) to confirm the non-monotonic pattern is significant.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence completeness
+  - **Claim pointer** The claim that copy number and box volume independently modulate aggregation-versus-binding competition, based on the comparison of 10 nm/10 FF (17.1 mM) binding 0.60 versus 15 nm/30 FF (15.3 mM) binding 0.28.
+  - **Evidence pointer** Text description, location not provided
+  - **Concern** This is a single pairwise comparison with no replicates or error estimates. The two conditions differ in both copy number and box volume, and the concentration match is approximate (17.1 vs. 15.3 mM), not exact. The conclusion of independence requires a factorial design with multiple combinations of copy number and volume at matched concentrations.
+  - **Why it matters** The claim of independent modulation is a key conceptual contribution. Without a systematic matrix and statistical validation, the assertion is underdetermined and could be an artifact of the specific conditions chosen.
+  - **Resolution test** Run additional simulations with matched concentrations across different box sizes and copy numbers (e.g., 10 FF in 9.9 nm vs. 20 FF in 14.8 nm at similar mM). Report replicate-based means and variances, and use a two-way analysis to test for independent effects.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** The claim that all-atom CHARMM36m MD simulations with 7.2 μs total production time provide a quantitative framework for designing peptide ligands.
+  - **Evidence pointer** Text description, location not provided
+  - **Concern** The text does not specify equilibration time, temperature/pressure coupling schemes, salt concentration, protonation states, or how the initial configurations for multi-peptide systems were generated. The total simulation time per condition (e.g., 7.2 μs across 11 trajectories implies ~650 ns per trajectory on average) may be insufficient for convergence of IDP binding equilibria, especially at high peptide concentrations where aggregation kinetics are slow.
+  - **Why it matters** Reproducibility and convergence are foundational for any quantitative claim. Without these details, the reported values cannot be assessed for reliability, and the framework cannot be adopted by other researchers.
+  - **Resolution test** Provide full simulation protocols in the Methods section, including equilibration, ensemble (NPT/NVT), thermostat/barostat parameters, and convergence checks (e.g., block averaging or time-series analysis of bound fractions). Justify the simulation length per condition with convergence metrics.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract and Results
+  - **Evidence pointer** Text description, location not provided
+  - **Issue** The phrase "concentration-and copy-numberaware framework" is awkward and appears to be a typographical error for "concentration- and copy-number-aware framework."
+  - **Required correction** Revise to "concentration- and copy-number-aware framework" for grammatical correctness.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Data presentation
+  - **Affected element** Results
+  - **Evidence pointer** Text description, location not provided
+  - **Issue** The bound fraction values (e.g., 0.64, 0.05–0.32, 0.28, 0.41) are reported without any indication of how "bound" is defined (e.g., contact distance cutoff, residence time threshold). This ambiguity affects interpretability.
+  - **Required correction** Define the binding criterion explicitly in the Methods and restate it when reporting bound fractions.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Results
+  - **Evidence pointer** Text description, location not provided
+  - **Issue** The contact expansion from 16 to 199 residues is striking, but the text does not clarify whether this is a cumulative count across all frames or a per-frame average. The distinction matters for interpreting the "envelope" concept.
+  - **Required correction** Specify whether the residue counts are cumulative or per-frame, and provide a time-averaged metric if applicable.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (statistical robustness of non-monotonic trend), R1-M2 (independence claim underdetermined), R1-M3 (methodological transparency and convergence)
+- **Assessment against Nature-style criteria** 
+  - **Originality** The conceptual framing of concentration- and copy-number-resolved transitions from single-molecule to supramolecular binding is novel and potentially impactful. However, the originality is partially tempered by the lack of methodological innovation beyond standard MD approaches.
+  - **Scientific importance** The question of how peptide aggregation modulates IDP interactions is of broad interest to the biophysics and drug design communities. If the claims are validated, the framework could guide future experimental and computational studies.
+  - **Interdisciplinary readership** The topic bridges chemistry, biophysics, and structural biology, and the writing is accessible to nonspecialists in terms of conceptual framing. However, the heavy reliance on simulation jargon without adequate context may limit readability for experimentalists.
+  - **Technical soundness** The simulation design is reasonable in principle, but the absence of statistical rigor, replicate data, and methodological details undermines the technical soundness as presented. The single-point comparisons and lack of convergence analysis are significant weaknesses.
+  - **Readability for nonspecialists** The abstract and results are generally clear, but the density of numbers without visual aids (figures) makes it difficult for a nonspecialist to follow the quantitative claims. A figure summarizing the bound fraction trends across conditions would greatly improve accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual framework is promising, but the statistical and methodological gaps must be addressed with replicate simulations, error analysis, and full protocol disclosure before the claims can be supported. I would be supportive if these technical concerns are resolved.
+
+## Risk / unsupported claims
+- The non-monotonic binding trend in the 14.8 nm series is unsupported due to lack of replicate data and statistical testing.
+- The claim of independent modulation by copy number and box volume is unsupported, as it rests on a single pairwise comparison with approximate concentration matching.
+- The quantitative values for bound fractions, cluster sizes, hydrogen bonds, Rg, RMSD, and RMSF are unverifiable without figures, tables, or raw data.
+- The assertion of a "conserved Glu142 anchor (53–100% occupancy)" is unverifiable without occupancy distribution data or error estimates.
+- The claim that the framework is "quantitative" for design purposes is premature given the lack of convergence analysis and statistical validation.

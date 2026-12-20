@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43193475",
+  "title": "A language model-informed minimalistic design of functional coacervate vesicles.",
+  "authors": "Guo, Wei; Wang, Yuchao; Biswas, Subhadip; Zhong, Junnan; Chakraborty, Gurudas; Schadt, Melina; Wiertz, Fabian; Chen, Guobo; Liu, Sihan; Song, Yang; Li, Zida; Lin, Yuan; Herrmann, Andreas; Potoyan, Davit A; Shum, Ho Cheung",
+  "journal": "Nature communications",
+  "published_date": "2026-12-16",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 7,
+  "one_liner_zh": "该文用蛋白语言模型指导设计精氨酸富集寡肽与阴离子寡聚体自组装的功能性凝聚体囊泡，结合MD模拟揭示静电-疏水平衡的组装机制，虽对象为合成凝聚体而非天然IDR-PPI，但其序列编码设计规则与相分离机制建模思路对本课题有可迁移启发。",
+  "abstract": "Hierarchical biopolymer interactions in nature yield intricate architectures, while synthetic biomimetics adopt a reductionist approach to create scalable and tunable systems. Inspired by intracellular liquid-liquid phase separation into membraneless, vesicle-like condensates, synthetic coacervate vesicles (CVs) have emerged for drug delivery, protocell design, and catalysis. However, a general reductionist framework for rationally constructing CVs remains challenging due to insufficient understanding of the minimal motifs required to drive coacervates into stable vesicular topologies. Here, we present a protein language model-informed design of such minimal systems, where arginine-rich oligopeptides and competing anionic oligomers self-assemble into oligo-coacervate vesicles (OCVs) without any chemical modifications or external fuels. Combining experiments and molecular dynamics simulations, we demonstrate an assembly mechanism governed by an electrostatic-hydrophobic balance, which enables vesiculation across a broad range of oligomer pairs. This principle further permits de novo functionalization, exemplified by OCVs engineered to selectively recognize and encapsulate DNA G-quadruplex structures. Together, these findings establish sequence-encoded design rules for the predictable construction of vesicle-like compartments.",
+  "abstract_zh": "自然界中层级生物聚合物相互作用产生复杂结构，而合成仿生材料采用还原论方法以构建可扩展且可调的系统。受细胞内无膜、囊泡状凝聚体液-液相分离的启发，合成凝聚体囊泡（coacervate vesicles, CVs）已涌现于药物递送、原始细胞设计和催化领域。然而，由于对驱动凝聚体形成稳定囊泡拓扑结构所需最小基序的理解不足，合理构建CVs的通用还原论框架仍具挑战性。在此，我们提出一种基于蛋白质语言模型的最小系统设计，其中富含精氨酸的寡肽与竞争性阴离子寡聚体自组装形成寡聚凝聚体囊泡（oligo-coacervate vesicles, OCVs），无需任何化学修饰或外部燃料。结合实验和分子动力学模拟，我们展示了一种由静电-疏水平衡调控的组装机制，该机制使多种寡聚体对能够发生囊泡化。这一原理进一步允许从头功能化，例如通过工程化OCVs选择性识别并封装DNA G-四链体结构。综上，这些发现确立了序列编码的设计规则，用于可预测地构建囊泡样区室。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43193475/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43193475/",
+  "paper_page_path": "papers/pubmed/43193475/index.html"
+}

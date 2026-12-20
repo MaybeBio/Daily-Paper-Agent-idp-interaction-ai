@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43184886",
+  "title": "Liquid-Liquid Phase Separation in Synaptic Vesicle Exocytosis.",
+  "authors": "Qiao, Yongjing; Gong, Jihong; Diao, Jiajie; Ma, Cong; Yang, Xiaofei",
+  "journal": "Neuroscience bulletin",
+  "published_date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 6,
+  "one_liner_zh": "综述LLPS凝聚体调控突触囊泡胞吐的分子机制，涉及SNARE复合物等蛋白互作，但无AI/物理模拟方法贡献，属对象相关、机制综述。",
+  "abstract": "Neurotransmitter release, a critical step in interneuronal signal transmission, depends on the precise fusion of synaptic vesicles with the presynaptic membrane. In recent years, liquid-liquid phase separation (LLPS) has emerged as a key biophysical mechanism governing this process. Biomacromolecular condensates formed by LLPS have been implicated in multiple regulatory steps of synaptic vesicle exocytosis. Accumulating evidence demonstrates that LLPS-mediated condensates can enrich active zone assembly proteins, the SNARE complex, and its core regulators Munc18 and Munc13, thereby dynamically orchestrating vesicle docking, priming, and membrane fusion via the reversible assembly and disassembly of these condensates. This review systematically summarizes the molecular mechanisms by which LLPS condensates regulate synaptic exocytosis, with an emphasis on the phase separation properties of the SNARE complex and the dynamic regulatory roles of exocytosis-related proteins within condensates. Furthermore, we discuss the pathological implications of LLPS-driven aberrant aggregation of synaptic proteins in the pathogenesis of neurological diseases.",
+  "abstract_zh": "神经递质释放是神经元间信号传递的关键步骤，依赖于突触囊泡与突触前膜的精确融合。近年来，液-液相分离（liquid-liquid phase separation, LLPS）已成为调控该过程的关键生物物理机制。由LLPS形成的生物大分子凝聚体已被证实参与突触囊泡胞吐的多个调控步骤。累积证据表明，LLPS介导的凝聚体能够富集活性区组装蛋白、SNARE复合体及其核心调控因子Munc18和Munc13，从而通过这些凝聚体的可逆组装与解聚动态协调囊泡的锚定、启动和膜融合。本综述系统总结了LLPS凝聚体调控突触胞吐的分子机制，重点强调SNARE复合体的相分离特性以及胞吐相关蛋白在凝聚体中的动态调控作用。此外，我们讨论了LLPS驱动的突触蛋白异常聚集在神经系统疾病发病机制中的病理意义。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43184886/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43184886/",
+  "paper_page_path": "papers/pubmed/43184886/index.html"
+}

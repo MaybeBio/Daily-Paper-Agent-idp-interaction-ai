@@ -1,0 +1,75 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no methods, figures, or supplementary material were available for evaluation
+- **Shared manuscript claim summary** The authors report NMR-derived per-residue electrostatic potentials for the intrinsically disordered histone H3 tail in nucleosome core particles (NCPs), and use these data together with molecular dynamics simulations to compute conformational ensembles for wild-type (WT) and charge-variant (R2K, K2R) H3 tails. They report that K2R tails preferentially occupy the most negatively charged region between DNA gyres, while lysine-enriched tails favor less negative regions near DNA entry and exit points, and that these ensemble differences correlate with altered inter-particle interactions, diffusion, and phase separation propensities.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary information provided
+- **Missing materials affecting confidence** Full methods, NMR data acquisition and analysis details, simulation protocols and force fields, ensemble validation metrics, statistical analyses, and all figures and tables
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting application of NMR-derived electrostatic potentials to characterize disordered histone tail ensembles in a biologically relevant context. The conceptual link between per-residue electrostatic measurements and conformational preferences is appealing, and the comparison of charge-variant tails is a logical design. However, the abstract alone provides insufficient detail to evaluate the technical rigor of the NMR measurements, the quality of the structural ensembles, or the statistical significance of the reported differences. The claims regarding downstream functional consequences (diffusion, phase separation) are presented without supporting evidence in the abstract and cannot be assessed from the supplied material.
+- **Who would be interested in the results, and why** Researchers in chromatin biology, particularly those studying nucleosome structure and dynamics, intrinsically disordered proteins, and the role of histone tails in chromatin organization. The methodological approach may also interest NMR spectroscopists and computational biophysicists working on disordered protein ensembles. The potential link to phase separation could attract investigators studying biomolecular condensates.
+- **Major strengths** The study addresses a biologically important and technically challenging problem, namely the conformational behavior of disordered histone tails within intact nucleosome particles. The use of NMR-derived electrostatic potentials as experimental restraints for ensemble calculations is a creative methodological approach. The systematic comparison of arginine-to-lysine and lysine-to-arginine variants provides a clean design for probing the role of charge distribution on tail behavior.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract states that electrostatic potentials were measured at each amide proton position in isolated NCPs via solution NMR spectroscopy, and that these potentials were used in concert with molecular dynamics simulations to calculate structural ensembles.
+  - **Evidence pointer** Abstract only; methods not provided
+  - **Concern** The abstract provides no information on how the electrostatic potentials were derived from NMR data, what specific NMR observables were measured (e.g., chemical shift perturbations, relaxation rates), how the potentials were calibrated, or how they were integrated into the molecular dynamics simulations as restraints. The accuracy and precision of per-residue electrostatic potential measurements in a large protein-DNA complex are nontrivial, and the absence of any methodological detail prevents assessment of whether the reported potentials are reliable.
+  - **Why it matters** The entire premise of the study rests on the validity of the NMR-derived electrostatic potentials. If the measurement or interpretation of these potentials is flawed, the resulting ensembles and all downstream conclusions would be compromised. Without methodological transparency, the core technical claim cannot be evaluated.
+  - **Resolution test** Provide a detailed description of the NMR experiments, the method for extracting electrostatic potentials, validation against known electrostatic features of the NCP, and demonstration that the potentials are sufficiently precise to distinguish between the variants.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The abstract claims that the calculated ensembles reveal different conformational preferences for WT, R2K, and K2R tails, specifically that K2R tails have a higher propensity to occupy the most negatively charged region between DNA gyres, while lysine-enriched tails prefer less negative regions near DNA entry and exit points.
+  - **Evidence pointer** Abstract only; no ensemble figures or validation metrics provided
+  - **Concern** No information is provided on how the ensembles were calculated, what force field was used, how convergence was assessed, how many independent simulations were performed, or how the ensembles were validated against experimental data not used in the calculations. The reported differences between variants could arise from insufficient sampling, force field artifacts, or overfitting to the NMR restraints.
+  - **Why it matters** Conformational ensembles of disordered proteins are notoriously sensitive to simulation protocols and force field choices. The claim that the ensembles are meaningful requires demonstration that they are converged, reproducible, and consistent with independent experimental observables. Without such validation, the reported differences between variants cannot be considered established.
+  - **Resolution test** Provide ensemble convergence metrics, force field details, cross-validation against withheld experimental data, and statistical analysis demonstrating that the reported differences between variants are significant and reproducible across independent simulations.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Scientific importance
+  - **Claim pointer** The abstract states that the structural ensembles provide insight into differences in interactions between neighboring particles that lead to changes in diffusion and phase separation propensities between the NCP variants.
+  - **Evidence pointer** Abstract only; no experimental data on diffusion or phase separation provided
+  - **Concern** The abstract asserts a connection between the calculated ensembles and macroscopic behaviors (diffusion, phase separation) without presenting any experimental measurements of these properties. No data on diffusion coefficients, phase separation assays, or inter-particle interaction measurements are described.
+  - **Why it matters** The claim that ensemble differences translate to functional consequences is a key part of the study's significance. If this connection is not experimentally demonstrated, the statement is speculative and overreaches the presented evidence. The biological relevance of the findings depends on establishing this link.
+  - **Resolution test** Provide experimental measurements of diffusion and phase separation for the NCP variants, and demonstrate a quantitative or qualitative correlation with the ensemble differences.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, first paragraph
+  - **Issue** The abstract assumes familiarity with nucleosome structure and the functional importance of histone tails without providing sufficient context for readers outside chromatin biology. The significance of the "region between the DNA gyres" and "DNA entry and exit points" is not explained.
+  - **Required correction** Add one or two sentences providing minimal structural context for the NCP and the functional relevance of the H3 tail, so that the significance of the findings is accessible to a broader readership.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Variant nomenclature
+  - **Evidence pointer** Abstract, second paragraph
+  - **Issue** The notation "R2K" and "K2R" is used without defining the number of substitutions. The abstract states "all arginines are replaced by lysines" and "vice versa," but the number of residues involved is not stated, and it is unclear whether the numbering refers to the full-length H3 or the tail region only.
+  - **Required correction** Specify the number of arginine and lysine residues in the H3 tail and the exact substitution sites, or provide a reference to a methods section where this information is given.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Generalizability claim
+  - **Evidence pointer** Abstract, final sentence
+  - **Issue** The abstract implies that the findings for H3 tails may be generalizable to other histone tails, but this is not stated explicitly. The scope of the conclusions is unclear.
+  - **Required correction** Clarify whether the conclusions are specific to H3 tails or whether the authors intend them to apply more broadly to other histone tails, and if so, provide a rationale.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (NMR methodology not described), R1-M2 (ensemble calculation and validation not described), R1-M3 (functional consequences not experimentally demonstrated)
+- **Assessment against Nature-style criteria** 
+  - **Originality** The approach of using NMR-derived per-residue electrostatic potentials to restrain disordered protein ensembles is creative and appears to be a novel application to histone tails in intact NCPs. However, the abstract does not provide enough detail to assess how this differs from existing methods for studying disordered protein ensembles.
+  - **Scientific importance** The biological question, namely how charge distribution in histone tails affects their conformational behavior and downstream chromatin properties, is of significant interest. However, the importance of the specific findings cannot be fully assessed without seeing the magnitude of the reported differences and their functional consequences.
+  - **Interdisciplinary readership** The topic bridges chromatin biology, NMR spectroscopy, and computational biophysics, and could appeal to readers across these fields. The abstract is written in a way that is largely accessible, though some structural context is missing.
+  - **Technical soundness** Cannot be assessed from the abstract alone. The lack of methodological detail for both the NMR measurements and the simulations is a major limitation.
+  - **Readability for nonspecialists** The abstract is reasonably clear but assumes knowledge of nucleosome structure and disordered protein terminology. Some additional context would improve accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents an interesting premise, but the absence of methodological detail and experimental validation of the functional claims prevents assessment of whether the conclusions are supported. The authors should provide the full manuscript with detailed methods, ensemble validation, and experimental measurements of diffusion and phase separation before the case can be evaluated.
+
+## Risk / unsupported claims
+- The claim that NMR-derived electrostatic potentials were measured at each amide proton position is unsupported without methodological detail.
+- The claim that the calculated ensembles reveal different conformational preferences for the variants is unsupported without ensemble validation metrics.
+- The claim that ensemble differences lead to changes in diffusion and phase separation propensities is unsupported without experimental measurements of these properties.
+- The generalizability of the findings to other histone tails or chromatin contexts is not addressed and cannot be inferred from the abstract.

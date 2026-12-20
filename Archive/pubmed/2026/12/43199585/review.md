@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors introduce IDPFold2, a generative framework combining mixture-of-experts architecture with flow-matching to predict conformational ensembles for folded domains, intrinsically disordered regions, multidomain proteins, and protein assemblies. They claim state-of-the-art performance in capturing functional states and fitting experimental observations, and describe an extension to protein complexes that deciphers binding modes of IDRs.
+- **Visible evidence base** Abstract text only; no quantitative results, benchmark comparisons, experimental validation details, or methodological descriptions are available
+- **Missing materials affecting confidence** Full manuscript, methods section, all figures and tables, benchmark datasets, evaluation metrics, comparison details, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant advance in conformational ensemble prediction, addressing a well-recognized gap in the field. The conceptual combination of mixture-of-experts with flow-matching is plausible and timely. However, the abstract provides no quantitative evidence, no benchmark details, and no methodological specifics. The core claims of outperformance and generalizability cannot be evaluated from the supplied material. The work may be of high interest if the technical implementation and validation are sound, but the current evidence base is insufficient to assess this.
+- **Who would be interested in the results, and why** Computational structural biologists, biophysicists studying protein dynamics, researchers working on intrinsically disordered proteins, and developers of deep learning methods for biomolecular structure prediction. The potential to model conformational ensembles of multidomain proteins and complexes would be of broad interest to the structural biology community, particularly those studying dynamic protein systems and IDR-mediated interactions.
+- **Major strengths** The problem addressed is important and timely, as conformational heterogeneity remains a major limitation of current structure prediction methods. The proposed architecture, combining mixture-of-experts with flow-matching, is conceptually innovative and well-motivated by the need to handle diverse structural regimes. The extension to protein assemblies and IDR binding modes suggests a generalizable framework with broad applicability.
+- **Major Concerns** 
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "IDPFold2 outperforms state-of-the-art methods in capturing key functional states and fitting the experimental observations across local and global scales"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims superior performance over state-of-the-art methods but provides no quantitative data, no specification of which methods were compared, no benchmark datasets, and no evaluation metrics. No figures or tables are available to support this claim.
+  - **Why it matters** The central claim of the manuscript is that IDPFold2 achieves state-of-the-art performance. Without any quantitative evidence, this claim is unverifiable and the scientific contribution cannot be assessed. Performance claims in this field require rigorous benchmarking against established methods on standardized datasets.
+  - **Resolution test** Provide benchmark results with specific metrics (e.g., RMSD, TM-score, ensemble overlap measures) comparing IDPFold2 against named state-of-the-art methods on defined test sets, with statistical significance assessments.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** "a generative framework that models the protein conformational heterogeneity by integrating a mixture-of-experts architecture into the flow-matching framework"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract provides no details on the model architecture, training data, loss functions, or how the mixture-of-experts routing is implemented. The flow-matching framework is mentioned but not described in any operational detail.
+  - **Why it matters** Reproducibility is a core requirement for computational methods. Without methodological details, the work cannot be replicated or independently verified. The novelty of the approach cannot be assessed without understanding how it differs from existing methods.
+  - **Resolution test** Provide a complete methods section describing the architecture, training procedure, hyperparameters, and code availability.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Validation completeness
+  - **Claim pointer** "accurately predicts conformational ensembles for folded domains, IDRs and multidomain proteins" and "deciphering the complex binding modes of IDRs within large macromolecular complexes"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract claims accurate ensemble prediction across multiple protein classes and extension to complexes, but no validation details are provided. It is unclear what experimental data were used for comparison, how accuracy was quantified, and whether the complex predictions were experimentally verified.
+  - **Why it matters** Conformational ensemble prediction is notoriously difficult to validate. Claims of accuracy require comparison against experimental data such as SAXS, FRET, NMR, or cryo-EM. Without specifying the validation approach and results, the claims remain unsupported.
+  - **Resolution test** Provide validation results against experimental data for each protein class, with clear metrics and statistical analysis. For complexes, provide experimental validation or at least detailed comparison with known structural data.
+- **Minor Comments** 
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Abstract wording
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The phrase "capturing key functional states" is vague and not operationally defined.
+  - **Required correction** Specify what constitutes a functional state and how capture is measured.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scope definition
+  - **Affected element** Abstract claims
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract does not specify the size or complexity limits of the systems tested, nor the computational cost of the method.
+  - **Required correction** Include information on system size limits and computational requirements.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Comparison fairness
+  - **Affected element** Benchmarking claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The claim of outperforming state-of-the-art methods does not specify whether comparisons were made on identical test sets and conditions.
+  - **Required correction** Clarify the benchmarking protocol and ensure fair comparison conditions.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, methodological details, and validation data means the core claims of the manuscript cannot be assessed. These are not minor omissions but fundamental gaps in the evidence base.
+- **Assessment against Nature-style criteria** 
+  - Originality: The conceptual combination of mixture-of-experts with flow-matching for conformational ensembles appears novel, but this cannot be fully assessed without methodological details and comparison to existing approaches.
+  - Scientific importance: The problem addressed is of high importance to structural biology and biophysics. If the method works as claimed, it would represent a significant advance.
+  - Interdisciplinary readership: The topic would appeal to computational biologists, structural biologists, and biophysicists. The abstract is written in accessible language for these audiences.
+  - Technical soundness: Cannot be assessed from the abstract alone. No evidence of technical correctness is provided.
+  - Readability for nonspecialists: The abstract is clearly written and accessible, though some terms (e.g., flow-matching, mixture-of-experts) may require background knowledge.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents a promising approach to an important problem, but the absence of quantitative results, methodological details, and validation data prevents any assessment of the scientific claims. The manuscript may be supportable if the full paper provides the missing evidence, but this cannot be determined from the supplied material.
+
+## Risk / unsupported claims
+- The claim that IDPFold2 "outperforms state-of-the-art methods" is unsupported by any quantitative data in the provided material.
+- The claim of "accurate" ensemble prediction across folded domains, IDRs, and multidomain proteins is unverifiable without validation details.
+- The claim of "deciphering the complex binding modes of IDRs within large macromolecular complexes" is unsupported without experimental or structural validation.
+- The generalizability claim ("providing a generalizable tool for exploring the dynamic proteome") is speculative without evidence of broad applicability.
+- All performance-related claims are not assessable from the abstract alone.

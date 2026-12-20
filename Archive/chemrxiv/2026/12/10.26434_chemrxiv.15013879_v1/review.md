@@ -1,0 +1,70 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no methods, figures, tables, or supplementary materials were provided
+- **Shared manuscript claim summary** The authors propose TargetNP, a transfer learning framework for natural product–protein interaction prediction that combines protein and molecular representations with bidirectional residue–atom cross-attention. They claim superior performance over five baseline models on a held-out natural product test set, that transfer learning is the main source of performance gains, and that attention analysis shows enrichment of highly weighted residues in annotated binding pockets.
+- **Visible evidence base** Abstract text only; no quantitative results, dataset descriptions, baseline specifications, or statistical details are provided
+- **Missing materials affecting confidence** Full manuscript, methods section, dataset construction details, baseline model configurations, performance metrics, ablation results, attention analysis methodology, and code or data availability statements
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially useful application of transfer learning to natural product target prediction, an area with genuine practical relevance. However, the evidence base is limited to qualitative claims without any numerical results, dataset characteristics, or methodological specifics. The core claims of performance superiority and mechanistic insight cannot be evaluated from the supplied material. The work may be of interest to computational chemists and natural product researchers, but the current abstract does not establish the case.
+- **Who would be interested in the results, and why** Computational biologists and cheminformaticians working on compound–protein interaction prediction would be interested in the transfer learning approach and cross-attention architecture. Natural product chemists and pharmacognosists seeking target identification tools for bioactive natural products would also find the framework relevant. Researchers developing generalizable prediction models across chemical spaces may value the domain adaptation aspect.
+- **Major strengths** The problem addressed is well motivated, as natural products occupy a chemical space distinct from conventional drug-like compounds, and reliable target prediction tools are lacking. The proposed approach of transfer learning from large-scale general compound–protein data to natural products is conceptually sound and practically relevant. The inclusion of attention analysis to link model behavior to binding pocket annotations is a thoughtful validation strategy.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** TargetNP outperformed five representative baseline models on a held-out natural product test set
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The abstract provides no quantitative performance metrics, no identification of the baseline models, no dataset size or composition, and no statistical significance testing. Without these details, the claimed superiority cannot be assessed or reproduced.
+  - **Why it matters** Performance claims are the central contribution of the work. The absence of any numerical evidence means the reader cannot judge whether the improvement is meaningful, marginal, or an artifact of dataset construction or evaluation protocol.
+  - **Resolution test** Provide performance metrics such as AUC, precision, recall, or F1 with confidence intervals, specify the baseline models and their configurations, describe the test set construction, and report statistical significance tests comparing TargetNP to each baseline.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Methodological transparency
+  - **Claim pointer** TargetNP learns from large-scale general compound–protein data and adapts to natural products, combining protein and molecular representations with bidirectional residue–atom cross-attention
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The abstract does not describe the model architecture, the nature of the protein and molecular representations, the transfer learning strategy, or the cross-attention mechanism in sufficient detail. No training or evaluation protocol is given.
+  - **Why it matters** Without methodological specifics, the approach cannot be evaluated for novelty, soundness, or reproducibility. The claim of a "general framework" requires that the architecture and training procedure be fully specified.
+  - **Resolution test** Provide a complete methods description including architecture diagrams, representation choices, hyperparameters, training details, and the specific transfer learning procedure. Make code and data publicly available.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Claim substantiation
+  - **Claim pointer** Ablation experiments identified transfer learning as the main source of performance gains, while attention analysis found that highly weighted residues were enriched in annotated binding pockets
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** No ablation results or attention analysis outcomes are reported. The claim that transfer learning is the main source of gains requires comparison against alternative components, and the binding pocket enrichment claim requires statistical measures and a defined background model.
+  - **Why it matters** These claims are presented as key findings but are entirely unquantified. The reader cannot determine the magnitude of the transfer learning contribution or the strength of the binding pocket enrichment signal.
+  - **Resolution test** Report ablation results with and without transfer learning, with and without cross-attention, and with alternative representation choices. For attention analysis, provide enrichment statistics such as fold enrichment or p-values against appropriate controls.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Dataset description
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract does not specify the source or size of the natural product test set or the general compound–protein training data.
+  - **Required correction** State the dataset sources, sizes, and any filtering criteria in the abstract or methods.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Baseline selection
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The five baseline models are not named, so the reader cannot assess whether they are appropriate or state of the art.
+  - **Required correction** List the baseline models and briefly justify their selection.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Reproducibility
+  - **Affected element** Availability statement
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** No statement on code or data availability is provided.
+  - **Required correction** Include a data and code availability statement in the manuscript.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The absence of quantitative results, methodological detail, and ablation or attention analysis outcomes means the core claims are currently unsupported.
+- **Assessment against Nature-style criteria** Originality: The combination of transfer learning with bidirectional residue–atom cross-attention for natural product target prediction appears potentially novel, but the abstract does not allow assessment of prior art or architectural innovation. Scientific importance: The problem is important for natural product research, but the significance of the contribution cannot be judged without performance evidence. Interdisciplinary readership: The work bridges computational chemistry and natural product biology, which could attract broad interest, but the abstract is too sparse to engage nonspecialists. Technical soundness: Cannot be evaluated from the abstract alone. Readability for nonspecialists: The abstract is concise and accessible, but lacks context on why the approach is technically distinct or practically superior.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract describes a plausible and well-motivated approach, but the absence of quantitative results, methodological detail, and validation outcomes prevents any assessment of the claims. A revised submission with full methods, performance metrics, and ablation and attention analysis results would be required for a supportive assessment.
+
+## Risk / unsupported claims
+- The claim that TargetNP outperformed five baseline models is unsupported due to the absence of any quantitative results.
+- The claim that transfer learning is the main source of performance gains is unsupported due to the absence of ablation data.
+- The claim that highly weighted residues are enriched in annotated binding pockets is unsupported due to the absence of attention analysis results.
+- The claim that TargetNP provides a general framework for prioritizing natural product targets is not assessable without methodological detail and broader validation.

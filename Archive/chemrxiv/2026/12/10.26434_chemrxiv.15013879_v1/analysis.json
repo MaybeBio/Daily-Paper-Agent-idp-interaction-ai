@@ -1,0 +1,24 @@
+{
+  "source": "chemrxiv",
+  "id": "10.26434/chemrxiv.15013879/v1",
+  "title": "Natural Product–Protein Interaction Prediction Using Bidirectional Residue–Atom Cross-Attention and Transfer Learning",
+  "authors": "Junpeng Zhang; Congrui Yu; Tao Zeng; Ruibo Wu; 军鹏 张",
+  "journal": "ChemRxiv",
+  "published_date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19"
+  },
+  "score": 5,
+  "one_liner_zh": "该文用双向残基-原子交叉注意力与迁移学习预测天然产物-蛋白互作，虽非无序蛋白对象，但PPI预测与注意力机制建模思路对IDR互作预测有可迁移启发。",
+  "abstract": "Natural products (NPs) are a major source of drug leads, yet the targets of many NPs remain scarce, hindering their systematic characterization. Although numerous general compound–protein interaction prediction models have been developed, substantial differences between the chemical spaces of natural products and conventional drug-like compounds can limit their reliable transfer to natural product target prediction. We therefore developed TargetNP, a transfer learning framework for natural product–protein interaction prediction. TargetNP learns from large-scale general compound–protein data and adapts to natural products, combining protein and molecular representations with bidirectional residue–atom cross-attention. On a held-out natural product test set, TargetNP outperformed five representative baseline models. Ablation experiments identified transfer learning as the main source of performance gains, while attention analysis found that highly weighted residues were enriched in annotated binding pockets. TargetNP provides a general framework for prioritizing potential natural product targets and supporting bioactivity screening.",
+  "abstract_zh": "天然产物（natural products, NPs）是药物先导物的重要来源，然而许多NPs的靶点仍然稀缺，这阻碍了其系统性表征。尽管已开发出众多通用的化合物-蛋白质相互作用预测模型，但天然产物与常规药物样化合物化学空间之间的显著差异可能限制这些模型在天然产物靶点预测中的可靠迁移。因此，我们开发了TargetNP，一种用于天然产物-蛋白质相互作用预测的迁移学习框架。TargetNP从大规模通用化合物-蛋白质数据中学习，并适应天然产物，结合蛋白质和分子表示以及双向残基-原子交叉注意力。在留出的天然产物测试集上，TargetNP优于五种代表性基线模型。消融实验确定迁移学习是性能提升的主要来源，而注意力分析发现高权重残基富集于注释的结合口袋中。TargetNP为优先排序潜在天然产物靶点和支持生物活性筛选提供了一个通用框架。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://doi.org/10.26434/chemrxiv.15013879/v1",
+  "source_url": "https://doi.org/10.26434/chemrxiv.15013879/v1",
+  "paper_page_path": "papers/chemrxiv/10.26434_chemrxiv.15013879_v1/index.html"
+}

@@ -1,0 +1,94 @@
+## Review setup
+- **Input scope** Full manuscript text (abstract, introduction, results, discussion, methods) without supplementary figures, tables, or movies
+- **Assessment boundary** Scientific validity of claims as supported by the provided text; methodological soundness; alignment with Nature-style criteria
+- **Shared manuscript claim summary** The authors propose a protein language model (ESM-2)-informed minimalistic design principle for coacervate vesicles (CVs), demonstrating that arginine-rich oligopeptides combined with two competing anionic oligomers (ssDNA and ssRNA) self-assemble into thermodynamically stable, hollow, vesicle-like condensates (oligo-coacervate vesicles, OCVs) without chemical modification or external energy input. The assembly mechanism is attributed to a balance between electrostatic and hydrophobic interactions, with arginine playing a uniquely critical role. The authors further demonstrate generality across peptide lengths and sequences, and functionalization via G-quadruplex recognition.
+- **Visible evidence base** Main text figures (Figs. 1-6) as described; methods section; references to supplementary figures, tables, and movies (not provided)
+- **Missing materials affecting confidence** Supplementary figures (1-25), supplementary tables (1-4), supplementary notes (1-2), supplementary movies (1-9), source data, and the full methods details referenced as "Supplementary Information" were not provided. These are essential for evaluating quantitative claims, statistical analyses, and methodological rigor.
+
+## Reviewer
+- **Overall assessment** This manuscript presents a conceptually appealing and potentially significant advance in the reductionist design of coacervate vesicles, leveraging a modern AI tool (ESM-2) in a creative way. The central claim, that a minimal ternary system of arginine-rich peptides and two anionic nucleic acids can spontaneously form hollow vesicular structures, is interesting and, if fully validated, would be of broad interest to the soft matter, synthetic biology, and origin-of-life communities. However, the manuscript as provided has several critical gaps. The mechanistic explanation, while plausible, is not rigorously established by the data presented. The role of the language model is somewhat superficial, serving primarily as a heuristic filter rather than a predictive design tool. The functional demonstration (G-quadruplex recognition) is a proof-of-concept but lacks depth. Most importantly, the absence of key quantitative data, statistical details, and supplementary information prevents a full assessment of the robustness and generality of the claims. The work is promising but requires substantial revision and additional evidence to meet the standards of a high-impact journal.
+- **Who would be interested in the results, and why** Researchers in biomolecular condensates and phase separation, synthetic biology (protocell engineering), soft matter physics, and RNA biology. The minimalistic design principle and the use of AI-guided discovery would appeal to those interested in predictive design of biomolecular materials. The G-quadruplex functionalization aspect would interest the nucleic acid structure and function community.
+- **Major strengths** 1. The conceptual advance of using a protein language model to guide the design of a minimal phase-separating system is novel and timely. 2. The identification of a minimal ternary system (arginine peptide + two nucleic acids) that forms vesicles is a significant simplification over existing systems. 3. The combination of experimental validation (microscopy, FRAP, MST) with coarse-grained simulations provides complementary evidence. 4. The demonstration of generality across different peptide lengths and sequences, and the orthogonal control system (K72/SDS), strengthens the claim of a transferable design principle. 5. The functionalization with G-quadruplex recognition is a nice proof-of-concept for de novo function.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that OCVs are thermodynamically stable equilibrium structures, supported by the statement "These features are hallmarks of a system at thermodynamic equilibrium, rather than a kinetically trapped state."
+  - **Evidence pointer** Fig. 2D, E; Supplementary Figs. 5, 6, 9
+  - **Concern** The assertion of thermodynamic equilibrium is a strong claim that requires rigorous evidence. The provided data (stability over 24 h at 4 °C, path-independence of assembly) are necessary but not sufficient. The temperature-dependent hollow-to-homogeneous transition (Supplementary Fig. 6B) and its reversibility (Fig. 6C) are suggestive, but a proper thermodynamic analysis (e.g., measuring phase boundaries, determining if the vesicle state is a true free-energy minimum or a long-lived metastable state) is missing. The statement that "the chemical potential of each solute is balanced across coexisting phases" is asserted without direct measurement. The system could be kinetically trapped on experimental timescales.
+  - **Why it matters** The claim of thermodynamic stability is central to the conceptual framing of the work as a "minimalistic design principle." If the vesicles are metastable, the design rules would be different and the implications for, e.g., protocell formation, would change. This distinction is fundamental to the scientific contribution.
+  - **Resolution test** Provide quantitative evidence for equilibrium, such as: (1) demonstration that the vesicle size distribution is time-invariant and independent of initial conditions over extended periods (weeks); (2) measurement of the phase diagram as a function of temperature and composition, showing reversible transitions between homogeneous, core-shell, and vesicle phases; (3) direct measurement of chemical potentials or osmotic pressure across the vesicle shell; (4) comparison of experimental observations with predictions from a thermodynamic model of the ternary system.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that the ESM-2 language model "identified arginine as the most critical residue" and that this "directly guided" the design of the minimal system.
+  - **Evidence pointer** Fig. 1B, C; Supplementary Tables 1, 2
+  - **Concern** The methodology for using ESM-2 is under-described and the causal link between the model output and the experimental design is not clear. The authors state they used "attention rollout" to quantify residue importance, but the details of the dataset (Supplementary Table 1) and the analysis (Supplementary Table 2) are not provided. More critically, the model's prediction (arginine is important) is a correlation, not a causal mechanism. The authors then use this to justify choosing arginine-rich peptides, but it is unclear if the model provided any quantitative or qualitative guidance beyond this single insight. The claim that the model "informed" the design is weak if the only output was "arginine is important," which is already well-known in the phase separation field. The model's utility as a predictive tool is not demonstrated.
+  - **Why it matters** The use of AI/ML is a major selling point of the paper. If the model's contribution is merely confirmatory of existing knowledge, the novelty is significantly diminished. The authors need to demonstrate that the model provided non-obvious or quantitative guidance that led to a design that would not have been otherwise obvious.
+  - **Resolution test** (1) Provide full details of the dataset, model analysis, and attention rollout methodology in the main text or supplementary. (2) Demonstrate the model's predictive power by showing, e.g., that it can distinguish between arginine-rich sequences that form vesicles and those that do not, or that it can predict the effect of specific mutations. (3) Include a "null" or "control" analysis showing that a simpler sequence-based heuristic (e.g., arginine content) would not have been equally predictive. (4) Clarify the specific design choices that were made based on the model output, beyond the general choice of arginine.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that the assembly mechanism is governed by "electrostatic-hydrophobic balance" and that "arginine's guanidinium moiety possesses a higher solvation energy and presents a greater hydrophobic surface area" compared to lysine.
+  - **Evidence pointer** Fig. 3F-H; Supplementary Figs. 11-15
+  - **Concern** The mechanistic model is presented as a conclusion, but the evidence is largely indirect. The salt titration data (Fig. 3F) show differential stability of RNA vs. DNA condensates, which is interpreted as differential electrostatic interactions. The hexanediol and urea experiments (Fig. 3G, H) are standard but somewhat blunt tools. The claim about arginine's unique solvation properties is referenced to prior literature (refs 38, 43) but not directly tested here. The simulations (Fig. 4) are coarse-grained and the parameters are not directly mapped to the experimental system. The authors do not provide direct evidence for the proposed molecular mechanism, such as measurements of hydration dynamics, or systematic variation of peptide chemistry to isolate the role of the guanidinium group.
+  - **Why it matters** The mechanistic claim is the core scientific contribution. Without direct evidence, the mechanism remains a hypothesis. The distinction between arginine and lysine is a key part of the story, but the authors do not provide a direct experimental test of this difference beyond the observation that lysine peptides form core-shell structures instead of vesicles. This could be due to other differences (e.g., pKa, hydrogen bonding) rather than the specific solvation argument.
+  - **Resolution test** (1) Perform systematic mutations of the arginine peptide, e.g., replacing arginine with citrulline (neutral but similar geometry) or homoarginine (longer side chain) to test the specific role of the guanidinium group. (2) Use molecular dynamics simulations with atomistic or more detailed models to directly compute hydration free energies and interaction potentials. (3) Measure the water content or dynamics within the vesicle shell using, e.g., fluorescence lifetime imaging or NMR. (4) Provide a more quantitative analysis of the phase diagram, comparing the experimental boundaries with predictions from a Flory-Huggins type model that includes the proposed interaction terms.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that OCVs exhibit "liquid crystalline ordering" and "size-selective molecular partitioning" as membrane-like properties.
+  - **Evidence pointer** Fig. 2F-H; Supplementary Fig. 10
+  - **Concern** The evidence for liquid crystalline ordering is based solely on birefringence (Fig. 2F). While birefringence is indicative of molecular alignment, it does not confirm a specific liquid crystalline phase (e.g., nematic vs. smectic). The size-selective partitioning data (Fig. 2G, H) show a difference between 4 kDa and 10 kDa dextrans, but the authors do not provide a systematic characterization of the pore size or the physical basis for the selectivity. The claim that this is a "membrane-like" property is an analogy that needs to be supported by more quantitative analysis. The authors do not measure the permeability of the shell or the diffusion coefficients of the probes within the shell.
+  - **Why it matters** The "membrane-like" properties are a key part of the functional significance of the OCVs. If the ordering is weak or the selectivity is not robust, the analogy to biological membranes is weakened. The quantitative characterization of these properties is essential for establishing the functional relevance of the system.
+  - **Resolution test** (1) Perform X-ray scattering or electron microscopy to confirm the liquid crystalline phase and measure the characteristic length scales. (2) Systematically measure the partitioning of a series of dextrans or other polymers of varying molecular weight to establish a clear size cutoff and estimate the effective pore size. (3) Measure the diffusion of fluorescent probes within the shell using FRAP or fluorescence correlation spectroscopy to quantify the mobility and barrier properties. (4) Compare the permeability of the OCV shell to that of other membrane systems.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity and reproducibility
+  - **Affected element** Methods section, "Coarse-grained simulations"
+  - **Evidence pointer** Methods, "Coarse-grained simulations"
+  - **Issue** The description of the simulation parameters is incomplete. The authors state that interaction energies are "selected to favor R10-RNA and R10-DNA attraction" but do not provide the actual values used. The Bayesian optimization (BO) technique is mentioned but not described in sufficient detail to be reproducible.
+  - **Required correction** Provide a table of all interaction parameters used in the simulations, including the ranges explored by BO. Describe the BO algorithm, its objective function, and the number of iterations. Provide the final parameter set used for the production runs.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Statistical rigor
+  - **Affected element** Fig. 5C, D; Fig. 6D, F, G
+  - **Evidence pointer** Fig. 5C, D; Fig. 6D, F, G
+  - **Issue** The quantitative analyses (e.g., number density, shell thickness, fluorescence intensity) are presented with error bars, but the statistical tests used and the number of independent replicates (n values) are not always clear. For example, in Fig. 5C, n=5 is stated, but it is unclear if these are independent experiments or fields of view. In Fig. 6D, the MST data are shown with error bars, but the fitting procedure and the number of replicates are not described.
+  - **Required correction** Clearly state the number of independent biological/experimental replicates for each quantitative measurement. Describe the statistical tests used (e.g., t-test, ANOVA) and the software used for analysis. For MST, describe the fitting model and the number of independent titrations.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Completeness
+  - **Affected element** Fig. 1F, G
+  - **Evidence pointer** Fig. 1F, G
+  - **Issue** The authors state that "Each experiment was independently repeated at least three times, yielding consistent results," but representative images are shown. It would be helpful to provide quantitative measures of vesicle formation efficiency (e.g., fraction of structures that are vesicular vs. solid) to support the claim of robustness.
+  - **Required correction** Provide a quantitative analysis of the fraction of vesicular structures observed under standard conditions, with standard deviation across replicates.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Interpretation
+  - **Affected element** Discussion, paragraph 2
+  - **Evidence pointer** Discussion, paragraph 2
+  - **Issue** The statement "the thermodynamic favorability of arginine-rich peptides engaging multiple anionic partners suggests that such assembly could readily occur in cells" is speculative. The intracellular environment is highly crowded and complex, and the concentrations used in this study may not be representative.
+  - **Required correction** Soften this claim or provide a more nuanced discussion of the potential relevance to intracellular processes, acknowledging the differences between the in vitro system and the cellular environment.
+  - **Concern ID** R1-m5
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** Fig. 3A, B
+  - **Evidence pointer** Fig. 3A, B
+  - **Issue** The phase diagrams are described but the axes and the meaning of the different regions are not fully explained in the main text. The reader is referred to the figure, but the figure legend is not provided in the manuscript text.
+  - **Required correction** Ensure the figure legend clearly describes the axes, the different phases, and the boundaries. Add a sentence in the main text explaining the key features of the phase diagram.
+
+## Risk / unsupported claims
+- The claim that OCVs are at thermodynamic equilibrium is not supported by the provided evidence (R1-M1).
+- The claim that the ESM-2 model "directly guided" the design is not fully supported; the model's contribution appears to be a single, albeit important, insight (arginine is critical) that is already known in the field (R1-M2).
+- The specific mechanistic claim about arginine's solvation properties and the "electrostatic-hydrophobic balance" is not directly tested and remains a hypothesis (R1-M3).
+- The claim of "liquid crystalline ordering" is based solely on birefringence and is not quantitatively characterized (R1-M4).
+- The claim of "size-selective molecular partitioning" is based on a limited set of dextran sizes and the physical basis is not established (R1-M4).
+- The generality of the design principle is claimed based on a limited set of peptide sequences (R5, R10, R20, RGG-motif). The authors do not test a diverse enough set to fully support this claim.
+- The functional significance of G-quadruplex recognition is demonstrated but the functional consequences (e.g., what happens upon binding) are not explored.
+- The manuscript text contains a typo in the methods section: "FENE" is written as "FENG" in equation 3. This is a minor but notable error.
