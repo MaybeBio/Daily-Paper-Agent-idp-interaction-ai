@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43241661",
+  "title": "Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1).",
+  "authors": "Pradhan, Tejaswini; Sarkar, Riddhiman; Kachariya, Nitin; Meighen-Berger, Kevin M; Daripa, Purba; Haupl, Magdalena; Schwierz, Nadine; Feige, Matthias J; Sattler, Michael; Reif, Bernd",
+  "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+  "published_date": "2026-12-25",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 7,
+  "one_liner_zh": "该文结合固态NMR与MD模拟研究TIA-1无序QRD区域及其RRM结构域在淀粉样聚集/凝聚体中的构象组织与互作机制，对象为IDR相关聚集，方法含物理模拟，但互作轴侧重单分子内域间组织而非典型PPI。",
+  "abstract": "The T-cell intracellular antigen-1 (TIA-1) is a multifunctional RNA-binding protein that regulates alternative pre-mRNA splicing in the nucleus, is involved in apoptosis, controls mRNA translation and stability in the cytoplasm, and acts as a core nucleating factor for stress granule assembly during cellular adversity. Mutations in the glutamine-rich domain (QRD) of TIA-1 can lead to amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), promoting phase separation and altering stress granule (SG) dynamics. As model for full-length TIA-1, a construct containing the three RNA recognition motifs RRM1, RRM2 and RRM3, as well as the first 44 residues of the QRD, referred to as RRM123-Q44, is employed. We find that RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour. EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils. We employ MAS solid-state NMR to identify the rigid core of these TIA-1 aggregates. By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment. We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state. We further demonstrate that this linker affects the aggregation kinetics of RRM123-Q44. INEPT based experiments suggest that the RRM domains remain folded in the aggregated state. Motivated by this observation, we employ a recently published cryo-EM structure of the QRD to investigate the spatial organization of the RRM domains around a TIA-1 fibril core. Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core. We employ a combination of MAS solid-state NMR, Differential Interference Contrast (DIC) microscopy, Electron Microscopy (EM), Thioflavin T (ThT) aggregation assays and Molecular Dynamics simulations to support our findings.",
+  "abstract_zh": "T细胞胞内抗原-1（TIA-1）是一种多功能RNA结合蛋白，在细胞核中调控前体mRNA的选择性剪接，参与细胞凋亡，在细胞质中控制mRNA的翻译和稳定性，并在细胞逆境中作为应激颗粒组装的核心成核因子。TIA-1的谷氨酰胺富集结构域（QRD）中的突变可导致肌萎缩侧索硬化症（ALS）和额颞叶痴呆（FTD），促进相分离（phase separation）并改变应激颗粒（SG）动力学。作为全长TIA-1的模型，采用包含三个RNA识别基序RRM1、RRM2和RRM3以及QRD前44个残基的构建体，称为RRM123-Q44。我们发现RRM123-Q44以不依赖浓度的方式聚集，而QRD肽Q44的聚集则遵循预期的浓度依赖性初级成核行为。Q44和RRM123-Q44聚集体的EM图像同时产生液滴状结构和淀粉样纤维。我们采用MAS固态NMR来识别这些TIA-1聚集体的刚性核心。通过比较RRM123-Q44和Q44获得的NMR谱，我们发现，在PDSD实验中，RRM123-Q44仅观察到极少数额外的侧链共振，特别是丝氨酸特异性相关。我们通过突变证明，连接RRM1和RRM2的接头在固态中被固定并保持刚性。我们进一步证明，该接头影响RRM123-Q44的聚集动力学。基于INEPT的实验表明，RRM结构域在聚集状态下保持折叠。受此观察启发，我们采用最近发表的QRD冷冻电镜（cryo-EM）结构来研究RRM结构域在TIA-1纤维核心周围的空间组织。我们的分子动力学（molecular dynamics）模拟表明，连接环的构象灵活性允许折叠的RRM结构域适应于紧密堆积的淀粉样核心周围。我们结合MAS固态NMR、微分干涉对比（DIC）显微镜、电子显微镜（EM）、硫黄素T（ThT）聚集实验和分子动力学模拟来支持我们的发现。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241661/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241661/",
+  "paper_page_path": "papers/pubmed/43241661/index.html"
+}

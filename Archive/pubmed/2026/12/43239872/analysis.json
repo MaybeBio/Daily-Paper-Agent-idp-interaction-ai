@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43239872",
+  "title": "Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
+  "authors": "Kijima, Soichiro; Iijima, Yoshie; Kitao, Akio",
+  "journal": "The journal of physical chemistry. B",
+  "published_date": "2026-12-24",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用MD、对接、PaCS-MD和马尔可夫模型研究FUS无序RGG1与U5 RNA的模糊互作，揭示残基-核苷酸接触动态重排与非特异性氢键机制，直接契合无序蛋白PPI机制建模与相分离背景。",
+  "abstract": "Intrinsically disordered proteins drive liquid-liquid phase separation (LLPS) through dynamic interactions with RNA, known as fuzzy interactions, yet the molecular mechanisms underlying fuzzy complex formation remain poorly understood. Here, we investigated the interactions between a fragment of the wild-type (WT) RGG1 region (Y239-G249) of Fused in Sarcoma (FUS) and a five-nucleotide oligouracil (U5), as well as the corresponding complexes containing the amyotrophic lateral sclerosis (ALS)-associated mutation R244C and functional mutations R244A and R244K, using conventional molecular dynamics, molecular docking, Parallel Cascade Selection Molecular Dynamics (PaCS-MD) simulations, and Markov state modeling. Analysis of the free energy landscapes suggested that the fuzzy interactions involve the dynamic rearrangement of residue-nucleotide contact patterns, which interconverted over low free energy barriers in all complexes. A quantitative measure of landscape interconnectivity based on total persistence did not differ significantly between the WT complex and any of the mutant complexes. Residue 244 formed hydrogen bonds with U5 nonspecifically with respect to atom pairs, and its substitution shortened the lifetime of the contacts at this position and, for R244A and R244C, reduced their number. These findings provide a molecular framework for understanding how dynamic intermolecular contacts generate fuzzy protein-RNA interactions in an isolated 1:1 fragment-U5 system. We propose that this fuzziness may contribute to the multivalent assembly of longer protein-RNA complexes and biomolecular condensates.",
+  "abstract_zh": "固有无序蛋白通过与RNA的动态相互作用驱动液-液相分离（liquid-liquid phase separation, LLPS），这种相互作用被称为模糊相互作用，然而模糊复合物形成背后的分子机制仍知之甚少。在此，我们利用常规分子动力学（molecular dynamics）、分子对接（molecular docking）、并行级联选择分子动力学（Parallel Cascade Selection Molecular Dynamics, PaCS-MD）模拟和马尔可夫状态建模，研究了肉瘤融合蛋白（Fused in Sarcoma, FUS）野生型（WT）RGG1区域片段（Y239-G249）与五核苷酸寡聚尿嘧啶（U5）之间的相互作用，以及包含肌萎缩侧索硬化症（amyotrophic lateral sclerosis, ALS）相关突变R244C和功能性突变R244A、R244K的相应复合物。自由能景观分析表明，模糊相互作用涉及残基-核苷酸接触模式的动态重排，这些模式在所有复合物中均以低自由能垒相互转换。基于总持久性的景观互连性定量测量在WT复合物与任何突变复合物之间无显著差异。第244位残基与U5形成氢键，且对原子对无特异性，其替换缩短了该位置接触的寿命，并且对于R244A和R244C，减少了接触数量。这些发现为理解在孤立的1:1片段-U5系统中动态分子间接触如何产生模糊蛋白-RNA相互作用提供了分子框架。我们提出，这种模糊性可能有助于更长蛋白-RNA复合物和生物分子凝聚体的多价组装。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43239872/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239872/",
+  "paper_page_path": "papers/pubmed/43239872/index.html"
+}

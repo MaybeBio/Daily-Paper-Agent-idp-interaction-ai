@@ -1,0 +1,92 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to figures, tables, methods, or supplementary material
+- **Shared manuscript claim summary** The authors benchmark six generative structural models (GSMs) against molecular dynamics (MD) ensembles and multiple experimental observables for the intrinsically disordered N-terminal transactivation domain of p53, concluding that no single GSM consistently matches all evaluated observables and that multi-observable evaluation with explicit attention to sampling and processing limitations is necessary.
+- **Visible evidence base** Abstract text only; references to MD trajectories, coarse-grained simulations, replica-exchange MD, NMR, SAXS, CD, and FRET measurements are described but not shown
+- **Missing materials affecting confidence** Full methods, all quantitative results, figures, tables, statistical analyses, simulation protocols, and experimental data sources; without these, the strength of the benchmark and the validity of the conclusions cannot be independently assessed
+
+## Reviewer
+- **Overall assessment** The abstract presents a timely and relevant benchmarking study addressing a critical gap in the application of generative structural models to intrinsically disordered proteins. The scope is appropriate, and the inclusion of multiple experimental observables is commendable. However, the abstract alone provides insufficient detail to evaluate the rigor of the benchmark, the statistical treatment of comparisons, or the robustness of the conclusions. The claim that no single model consistently matches all observables is plausible but requires quantitative support. The phosphorylation-related findings are presented as hypothesis-generating, which is appropriately cautious. Overall, the study has potential merit, but the evidence base visible here is too limited to establish the case.
+- **Who would be interested in the results, and why** Computational biologists developing or applying generative models for protein structure prediction, particularly those focused on intrinsically disordered proteins; experimentalists studying p53 regulation and phosphorylation-dependent signaling; and methodologists interested in benchmarking protocols for assessing conformational ensembles against biophysical data.
+- **Major strengths** The study addresses a timely and important problem, namely the reliability of generative structural models for disordered proteins. The use of multiple complementary experimental observables (NMR, SAXS, CD, FRET) and multiple simulation approaches (all-atom MD, coarse-grained, replica-exchange) is a strong design feature. The authors appropriately acknowledge limitations in sampling and convergence, and they frame phosphorylation-related findings as hypothesis-generating rather than definitive.
+- **Major Concerns**  
+  - **Concern ID** R1-M1  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Evidence sufficiency  
+  - **Claim pointer** The claim that "no single generative model consistently matched all evaluated observables under the generation and processing protocols used here" is central to the paper's conclusion.  
+  - **Evidence pointer** Abstract only; no quantitative comparisons, statistical tests, or figures are provided  
+  - **Concern** The abstract states that model performance depended on the structural observable and construct length, and that no single model matched all observables, but no numerical results, error bars, or statistical significance measures are presented. Without these, the reader cannot assess whether differences between models are meaningful or within noise.  
+  - **Why it matters** The central conclusion of the paper rests on comparative performance claims. If the differences are not statistically robust, the conclusion that no model is consistently superior may be premature or misleading.  
+  - **Resolution test** Provide quantitative performance metrics for each model against each observable, with appropriate uncertainty estimates and statistical tests (e.g., bootstrapping or Bayesian comparison) to support the claim of inconsistent performance.  
+  - **Concern ID** R1-M2  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Methodological transparency  
+  - **Claim pointer** The benchmark protocol, including generation and processing conditions for each GSM, is referenced but not described.  
+  - **Evidence pointer** Abstract only; methods section not provided  
+  - **Concern** The abstract states that performance depended on "the generation and processing protocols used here," but these protocols are not described. Different sampling temperatures, sequence padding, or post-processing choices could substantially affect GSM outputs, and the reader cannot evaluate whether the benchmark was fair and consistent across models.  
+  - **Why it matters** Without a clear description of the generation and processing protocols, the benchmark cannot be reproduced or assessed for potential biases favoring or penalizing specific models.  
+  - **Resolution test** Include a detailed methods section specifying input formats, sampling parameters, post-processing steps, and any model-specific adjustments, with justifications for each choice.  
+  - **Concern ID** R1-M3  
+  - **Severity** Major  
+  - **Blocking** Yes  
+  - **Axis** Reference ensemble validity  
+  - **Claim pointer** The MD ensembles are used as reference for evaluating GSM performance, but their convergence and representativeness are acknowledged as limited.  
+  - **Evidence pointer** Abstract states "finite sampling and differences among replicas limited claims of thermodynamic convergence"  
+  - **Concern** The abstract acknowledges that the MD reference ensembles are not fully converged, yet these ensembles are used as the primary benchmark against which GSMs are compared. If the reference is itself uncertain, the conclusions about GSM performance may be confounded by reference ensemble inaccuracies.  
+  - **Why it matters** The validity of the benchmark depends on the quality of the reference. If the MD ensembles are not converged, differences between GSMs and the reference may reflect reference limitations rather than GSM deficiencies.  
+  - **Resolution test** Provide convergence diagnostics for the MD ensembles (e.g., block averaging, replica overlap) and discuss how residual non-convergence affects the interpretation of GSM comparisons. Consider sensitivity analyses using alternative reference ensembles.  
+  - **Concern ID** R1-M4  
+  - **Severity** Major  
+  - **Blocking** No  
+  - **Axis** Experimental data integration  
+  - **Claim pointer** The abstract states that NMR, SAXS, CD, and FRET measurements were used, but the degree to which these data were used for validation versus calibration is unclear.  
+  - **Evidence pointer** Abstract only; no details on how experimental data were incorporated  
+  - **Concern** The abstract lists multiple experimental observables but does not specify whether these were used as independent validation, as constraints in generating ensembles, or as qualitative comparisons. The role of each experimental dataset in the evaluation is ambiguous.  
+  - **Why it matters** The interpretation of GSM performance depends on whether experimental data were used as ground truth or as part of the modeling pipeline. If experimental data informed the MD reference, the benchmark is partially circular.  
+  - **Resolution test** Clarify in the methods whether experimental data were used independently or as constraints, and describe how each observable was compared between models and experiments.  
+- **Minor Comments**  
+  - **Concern ID** R1-m1  
+  - **Severity** Minor  
+  - **Axis** Clarity  
+  - **Affected element** Abstract wording  
+  - **Evidence pointer** Abstract, sentence on "elevated helical populations"  
+  - **Issue** The phrase "elevated helical populations" is vague without a reference to the baseline or comparison group.  
+  - **Required correction** Specify the baseline (e.g., compared to the MD reference or to experimental estimates) and provide quantitative values.  
+  - **Concern ID** R1-m2  
+  - **Severity** Minor  
+  - **Axis** Completeness  
+  - **Affected element** Model list  
+  - **Evidence pointer** Abstract, list of six GSMs  
+  - **Issue** The abstract lists six models but does not indicate their version numbers or release dates, which may affect reproducibility.  
+  - **Required correction** Include version identifiers for each model in the methods or supplementary material.  
+  - **Concern ID** R1-m3  
+  - **Severity** Minor  
+  - **Axis** Terminology  
+  - **Affected element** "Forster resonance energy transfer"  
+  - **Evidence pointer** Abstract  
+  - **Issue** The correct spelling is "Förster" with an umlaut.  
+  - **Required correction** Correct the spelling to "Förster resonance energy transfer."  
+  - **Concern ID** R1-m4  
+  - **Severity** Minor  
+  - **Axis** Statistical reporting  
+  - **Affected element** Phosphorylation comparison  
+  - **Evidence pointer** Abstract, sentence on phosphorylated states  
+  - **Issue** The claim of "lower mean end-to-end distance" and "non-uniform redistribution" lacks uncertainty measures or statistical significance.  
+  - **Required correction** Report confidence intervals or p-values for these comparisons.  
+- **Technical failings that need to be addressed before the case is established** R1-M1 (quantitative support for the central claim), R1-M2 (protocol transparency), R1-M3 (reference ensemble convergence), R1-M4 (experimental data role clarification). These must be resolved before the benchmark conclusions can be considered robust.
+
+## Assessment against Nature-style criteria
+- **Originality** The study addresses a novel and important question, namely the applicability of generative structural models to intrinsically disordered proteins, which are underrepresented in benchmarking efforts. The inclusion of multiple experimental observables and multiple model types is a distinctive contribution. However, the originality of the specific findings cannot be fully assessed from the abstract alone.
+- **Scientific importance** The results have clear importance for the computational biology community and for researchers studying p53 regulation. The conclusion that no single GSM is universally reliable for IDPs has practical implications for model selection. The phosphorylation-related observations, while preliminary, could inform future studies on p53 signaling.
+- **Interdisciplinary readership** The topic bridges computational biology, biophysics, and molecular biology. The abstract is written in a way that is accessible to nonspecialists, though some terms (e.g., "a99SB-disp") may require background knowledge. The potential readership extends beyond a single discipline.
+- **Technical soundness** The technical soundness cannot be adequately evaluated from the abstract. The design is reasonable, but the lack of quantitative results, statistical analyses, and methodological details prevents a definitive assessment. The acknowledgment of sampling limitations is a positive sign, but the implications for the benchmark conclusions are not fully addressed.
+- **Readability for nonspecialists** The abstract is generally clear and well-structured. The main message is understandable, and the authors avoid excessive jargon. However, the list of models and methods may be dense for readers outside the field.
+
+## Risk / unsupported claims
+- The claim that "no single generative model consistently matched all evaluated observables" is unsupported without quantitative data and statistical tests.
+- The claim that "AlphaFold3 and Boltz-2x exhibited restricted conformational sampling and elevated helical populations" is unsupported without numerical values or comparisons.
+- The claim that "chemical-shift agreement varied across nuclei and models" is unsupported without specific data.
+- The claim that "dual phosphorylation at serine 15 and threonine 18" leads to "lower mean end-to-end distance" and "non-uniform redistribution of local helical propensity" is unsupported without uncertainty measures.
+- The overall conclusion that "the results support evaluating GSM ensembles using multiple experimental observables" is a reasonable recommendation but is not fully established from the abstract alone.

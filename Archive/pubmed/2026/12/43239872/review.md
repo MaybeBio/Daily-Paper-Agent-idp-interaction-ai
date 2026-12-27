@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence as presented in the abstract; no access to full text, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors report molecular dynamics simulations of a FUS RGG1 fragment (Y239-G249) with U5 RNA, including WT and R244C/A/K variants. They claim that fuzzy interactions arise from dynamic rearrangement of residue-nucleotide contacts interconverting over low free energy barriers, that total persistence-based landscape interconnectivity does not differ between WT and mutants, and that residue 244 forms nonspecific hydrogen bonds with U5 whose substitution shortens contact lifetime and, for R244A and R244C, reduces contact number. They propose that this fuzziness may contribute to multivalent assembly in longer complexes and condensates.
+- **Visible evidence base** Free energy landscape analysis, total persistence measurements, hydrogen bonding analysis, contact lifetime and number data, all referenced only as "analysis" without specific figure or table identifiers
+- **Missing materials affecting confidence** Full manuscript text, all figures and tables, simulation protocols, force field parameters, convergence criteria, Markov state model construction details, statistical error estimates, and any supporting information
+
+## Reviewer
+- **Overall assessment** The abstract presents a plausible computational study addressing a mechanistically important question in the biology of intrinsically disordered proteins and RNA interactions. The central claim that fuzzy interactions involve dynamic contact rearrangement over low barriers is consistent with prior literature, but the abstract provides insufficient methodological detail and quantitative evidence to evaluate the robustness of the findings. The negative result regarding total persistence is interesting but its interpretation depends on statistical power that cannot be assessed from the abstract alone. The proposal linking fragment-level fuzziness to condensate assembly is speculative and not directly supported by the presented data.
+- **Who would be interested in the results, and why** Researchers studying liquid-liquid phase separation, intrinsically disordered proteins, RNA-protein interactions, and computational biophysics of biomolecular recognition. The work may also interest those investigating ALS-associated mutations in FUS and the molecular basis of altered RNA binding.
+- **Major strengths** The study addresses a timely and mechanistically important question. The use of multiple computational methods including PaCS-MD and Markov state modeling is appropriate for capturing rare events and dynamic interconversions. The inclusion of ALS-associated and functional mutants provides a comparative framework. The quantitative measure of landscape interconnectivity is a potentially useful analytical contribution.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that fuzzy interactions involve dynamic rearrangement of residue-nucleotide contact patterns interconverting over low free energy barriers in all complexes.
+  - **Evidence pointer** Free energy landscape analysis, location not provided
+  - **Concern** The abstract states that free energy landscapes suggested dynamic rearrangement over low barriers, but provides no quantitative information about barrier heights, their statistical uncertainties, or how they were computed. Without convergence assessment and error analysis, the claim of "low" barriers cannot be evaluated.
+  - **Why it matters** The central mechanistic claim of the paper rests on the identification of low barriers separating contact states. If barriers are not robustly estimated, the interpretation of dynamic interconversion is unsupported.
+  - **Resolution test** Provide barrier height values with confidence intervals, convergence metrics for free energy estimates, and a description of how statistical uncertainty was propagated through the Markov state model.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** The claim that total persistence did not differ significantly between the WT complex and any mutant complex.
+  - **Evidence pointer** Quantitative measure of landscape interconnectivity, location not provided
+  - **Concern** A null result requires statistical power analysis. The abstract reports no effect sizes, confidence intervals, or details on how significance was assessed. It is unclear whether the absence of difference reflects true similarity or insufficient sampling.
+  - **Why it matters** This negative result is presented as a key finding. If underpowered, it could mislead readers into concluding that mutations do not affect landscape topology when they might.
+  - **Resolution test** Report effect sizes with confidence intervals, specify the statistical test used, and provide evidence that the simulations were sufficiently converged to detect differences if they existed.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Scientific importance
+  - **Claim pointer** The proposal that fuzziness in the isolated 1:1 fragment-U5 system may contribute to multivalent assembly of longer protein-RNA complexes and biomolecular condensates.
+  - **Evidence pointer** Discussion section, location not provided
+  - **Concern** This extrapolation from a five-nucleotide fragment to condensate behavior is speculative. No data in the abstract connect the observed dynamics to multivalent assembly or phase separation.
+  - **Why it matters** The broader significance of the work depends on this connection. Without evidence, the claim risks overstating the implications of the fragment-level findings.
+  - **Resolution test** Either temper the claim to a hypothesis or provide additional simulations or experimental data linking contact dynamics to multivalent interactions.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The term "fuzzy interactions" is used without definition, and the concept of "total persistence" is introduced without explanation.
+  - **Required correction** Define "fuzzy interactions" in the abstract context and briefly explain what total persistence measures.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Methods description
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract lists multiple methods but does not specify which analyses were performed with which method, nor the simulation lengths or force field used.
+  - **Required correction** Provide a brief methods summary in the abstract or ensure the full text clearly attributes each result to the appropriate method.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Mutant selection rationale
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract mentions ALS-associated R244C and functional R244A and R244K but does not state the expected functional consequences of these mutations.
+  - **Required correction** Add one sentence explaining the rationale for choosing these mutations.
+- **Technical failings that need to be addressed before the case is established** R1-M1 and R1-M2 are blocking because the central mechanistic and comparative claims cannot be evaluated without quantitative evidence and statistical rigor. The speculative extrapolation in R1-M3 should be revised or supported.
+- **Assessment against Nature-style criteria** Originality: The work addresses a known problem but introduces a quantitative landscape interconnectivity measure, which is a modest methodological contribution. Scientific importance: The question of how fuzzy interactions arise is important, but the fragment-level system limits direct relevance to biological function. Interdisciplinary readership: The abstract is likely accessible to biophysicists and computational chemists but may be challenging for cell biologists or biochemists without additional context. Technical soundness: Cannot be fully assessed from the abstract; the lack of statistical detail is concerning. Readability for nonspecialists: The abstract uses field-specific jargon without sufficient explanation.
+- **Recommendation posture** Supportive if technical concerns are resolved. The topic is relevant and the approach is appropriate, but the abstract does not provide enough evidence to establish the central claims. The authors should strengthen the statistical reporting and either temper or support the extrapolation to condensates.
+
+## Risk / unsupported claims
+- The claim that fuzzy interactions involve dynamic rearrangement over low free energy barriers is unsupported without quantitative barrier estimates and convergence analysis.
+- The claim that total persistence does not differ between WT and mutants is unsupported without statistical power analysis.
+- The proposal that fragment-level fuzziness contributes to multivalent assembly and condensate formation is speculative and not directly supported by the presented data.
+- The claim that residue 244 forms hydrogen bonds nonspecifically with respect to atom pairs is not quantitatively supported in the abstract.
+- The claim that substitutions shortened contact lifetime and reduced contact number for R244A and R244C lacks reported effect sizes and uncertainties.

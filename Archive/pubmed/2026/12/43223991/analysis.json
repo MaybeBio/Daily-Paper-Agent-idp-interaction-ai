@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43223991",
+  "title": "A cell surface condensate module of Annexin A2 and S100A10 organizes extracellular signaling.",
+  "authors": "Peng, Kaihui; Zhu, Xinyi; Ye, Meimei; Xie, Jiazhi; Yu, Zhenning; Wang, Ting; Fonin, Alexander V; Pei, Pengfei; Chen, Long; Luo, Shi-Zhong",
+  "journal": "Communications biology",
+  "published_date": "2026-12-22",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 7,
+  "one_liner_zh": "该文研究膜联蛋白A2-S100A10复合物通过多价互作形成细胞表面凝聚体并调控胞外信号，涉及相分离中的蛋白互作机制，但方法以实验为主，缺乏AI或物理模拟建模。",
+  "abstract": "The spatial organization of signaling proteins at the cell surface is essential for extracellular communication, yet the mechanisms governing their dynamic assembly remain poorly understood. Here we show that the annexin A2-S100A10 complex forms a cell-surface condensate through heparan sulfate proteoglycan-mediated extracellular assembly and multivalent interactions. Calcium ions and glycosaminoglycans promote annexin A2 condensation, which is further stabilized by its binding partner S100A10 through enhanced multivalent interactions. Using phosphorylation-mimicking and phosphorylation-deficient variants, we demonstrate that phosphorylation of annexin A2 at tyrosine 24 modulates condensate properties, increases molecular dynamics, and promotes surface enrichment. Furthermore, these condensates potentiate extracellular signal-regulated kinase signaling and endothelial cell migration, suggesting roles in angiogenesis and inflammatory responses. Together, these findings identify the annexin A2-S100A10 complex as a regulated cell-surface condensate and support a role for cell-surface phase separation in organizing membrane-associated signaling.",
+  "abstract_zh": "信号蛋白在细胞表面的空间组织对于细胞外通讯至关重要，然而调控其动态组装的机制仍知之甚少。在此，我们表明膜联蛋白A2-S100A10复合物通过硫酸乙酰肝素蛋白聚糖介导的细胞外组装和多价相互作用形成细胞表面凝聚体。钙离子和糖胺聚糖促进膜联蛋白A2的凝聚，其结合伴侣S100A10通过增强的多价相互作用进一步稳定该凝聚体。利用磷酸化模拟和磷酸化缺陷变体，我们证明膜联蛋白A2在酪氨酸24位点的磷酸化调节凝聚体性质，增加分子动力学，并促进表面富集。此外，这些凝聚体增强细胞外信号调节激酶信号传导和内皮细胞迁移，提示其在血管生成和炎症反应中的作用。总之，这些发现将膜联蛋白A2-S100A10复合物识别为一种受调控的细胞表面凝聚体，并支持细胞表面相分离在组织膜相关信号传导中的作用。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43223991/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223991/",
+  "paper_page_path": "papers/pubmed/43223991/index.html"
+}

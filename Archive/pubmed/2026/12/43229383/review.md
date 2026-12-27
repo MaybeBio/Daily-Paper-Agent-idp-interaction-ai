@@ -1,0 +1,71 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and evidence presented in the abstract; no methods, figures, tables, or supplementary material were provided
+- **Shared manuscript claim summary** The authors propose a computational framework that derives condensate-partitioning peptides from coarse-grained simulations. They define an electrostatic charge-density gap field, Deltaphi, from Langevin dynamics of seven IDR-containing proteins with RNA and free l-arginine. Gradient-based optimization and discretization yield a 64-residue net-neutral polyampholyte, p64, with intermediate charge patterning (kappa = 0.615). They report that spatial information in Deltaphi is necessary, that the sign pattern governs partitioning (26-fold enrichment for p64, 2-fold less for charge-inverted, exclusion for Arg-free charge-inverted), and that charge patterning extends the FUS low-complexity domain coexistence region and raises the dense-to-dilute density ratio 1.68-fold over a block-polyampholyte control.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or numerical data beyond those stated in the abstract
+- **Missing materials affecting confidence** Full methods, simulation parameters, force field details, validation statistics, all figures and tables, control definitions, error analysis, and any comparison to experimental data
+
+## Reviewer
+- **Overall assessment** The abstract presents a conceptually interesting framework for designing condensate-partitioning peptides using an electrostatic gap field derived from coarse-grained simulations. The central idea, that spatial charge-density information can guide sequence design, is potentially valuable. However, the evidence base is limited to the abstract, and several claims are either under-specified or not verifiable without the full manuscript. The quantitative results, such as the 26-fold enrichment and the 1.68-fold density ratio, are stated without confidence intervals or methodological detail for the former, and the latter has a CI but no description of how it was computed. The claim that spatial information is necessary relies on comparisons to shuffled or permuted fields, but the statistical basis for this conclusion is not provided. The framework's transferability is asserted but not demonstrated beyond the specific systems described. Overall, the idea is promising, but the case is not fully established from the supplied material.
+- **Who would be interested in the results, and why** Researchers in biomolecular condensates, intrinsically disordered proteins, and computational protein design would be interested. The framework offers a potential route from simulation trajectories to sequence design, which could inform experimental efforts to modulate phase separation. Those working on electrostatic interactions in LLPS and on polyampholyte sequence-function relationships would also find the results relevant.
+- **Major strengths** The conceptual framework is novel, linking a field-based descriptor to sequence optimization. The use of a net-neutral polyampholyte with intermediate patterning is a well-motivated design choice. The inclusion of multiple control comparisons, such as charge-inverted and Arg-free variants, strengthens the causal interpretation of the sign pattern. The reported effect on FUS condensation, with a confidence interval, suggests quantitative rigor.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "p64 is enriched 26-fold in the dense phase, its charge-inverted counterpart is 2-fold less, and an Arg-free charge-inverted variant is excluded"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The 26-fold enrichment and the 2-fold difference are stated without any measure of uncertainty, such as standard deviation or confidence interval. The exclusion of the Arg-free variant is described qualitatively, with no quantitative threshold or statistical test. Without error bars or replicate information, it is impossible to assess whether these differences are robust or within simulation noise.
+  - **Why it matters** These quantitative claims are central to the conclusion that the sign pattern of Deltaphi governs partitioning. If the enrichment values are not statistically distinguishable, the causal role of the field sign is weakened.
+  - **Resolution test** Provide mean and variance (e.g., standard deviation or 95% CI) for enrichment values across independent simulation replicates, and report a statistical test (e.g., bootstrap or t-test) comparing p64 to the charge-inverted variant and to the Arg-free variant.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Designs built from label-shuffled or spatially permuted fields resemble p64 less than the sequence the framework returns when given no field at all, indicating that the spatial information in Deltaphi is necessary rather than incidental"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The comparison to "the sequence the framework returns when given no field at all" is not defined. What is the baseline sequence in the no-field case? Is it a random sequence, a sequence optimized under a different objective, or something else? The metric for "resemble" is not specified, and no statistical significance is reported for the difference between the shuffled/permuted designs and the no-field baseline.
+  - **Why it matters** This claim is the basis for asserting that spatial information is necessary. Without a clear baseline and a quantitative similarity metric with uncertainty, the conclusion is not verifiable.
+  - **Resolution test** Define the no-field baseline sequence and the similarity metric (e.g., sequence identity, charge-pattern correlation). Report the distribution of similarity scores for shuffled and permuted designs, and perform a statistical test comparing these to the no-field baseline.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "p64 extends the coexistence region of the FUS low-complexity domain from three of six temperature rungs to six and raises the dense-to-dilute density ratio 1.68-fold (95% CI, 1.57-1.79) over a degenerate block-polyampholyte control of matched composition"
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The method for determining the coexistence region and the density ratio is not described. How were the temperature rungs defined, and how was the coexistence boundary determined? The 95% CI for the density ratio is given, but the number of replicates and the statistical model are not stated. The "degenerate block-polyampholyte control" is not defined in terms of sequence or charge distribution.
+  - **Why it matters** These results are the primary evidence that charge patterning modulates condensation. Without methodological detail, the reader cannot assess whether the effect is robust or an artifact of the simulation setup.
+  - **Resolution test** Provide a description of the coexistence region determination, the number of independent simulations per condition, and the statistical method for the CI. Define the block-polyampholyte control sequence and its charge-patterning parameters.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Definition of Deltaphi
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The definition of Deltaphi as "the difference between the averaged coarse-grained charge densities of condensed and noncondensed systems" is terse. It is unclear whether this is a spatial field, a scalar, or a function of position, and how it is computed from the simulations.
+  - **Required correction** Provide a more explicit mathematical definition, including the spatial coordinates and the averaging procedure, in the abstract or a figure.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** kappa value
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The kappa value of 0.615 is stated without context. It is unclear what metric kappa represents, how it is computed, and what range of values is possible.
+  - **Required correction** Define kappa and its range, and explain why 0.615 is considered "intermediate."
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Transferability claim
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract claims the framework is "transferable" but only demonstrates it on seven IDR-containing proteins and one FUS domain. The generality of the approach is asserted, not shown.
+  - **Required correction** Either temper the claim to "potentially transferable" or provide evidence of application to a diverse set of systems in the full manuscript.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The lack of uncertainty quantification for enrichment values, the undefined baseline in the spatial-information comparison, and the missing methodological detail for coexistence and density-ratio calculations are the primary technical issues.
+- **Assessment against Nature-style criteria** Originality is high, as the field-based design approach is not standard in the condensate literature. Scientific importance is moderate to high, given the potential to guide experimental design, but the impact depends on the robustness of the claims. Interdisciplinary readership is plausible, as the work bridges computational biophysics and protein design. Technical soundness cannot be fully assessed from the abstract, but the identified gaps in statistical reporting and methodological detail are concerning. Readability for nonspecialists is adequate, though the definition of Deltaphi and kappa could be clearer.
+- **Recommendation posture** Supportive if technical concerns are resolved. The conceptual framework is promising, but the current evidence base, limited to the abstract, does not fully establish the quantitative claims. The authors should provide full methodological detail, uncertainty quantification, and clearer definitions of controls and metrics.
+
+## Risk / unsupported claims
+- The 26-fold enrichment and 2-fold difference for charge-inverted variant are unsupported without uncertainty measures.
+- The claim that spatial information in Deltaphi is necessary is unsupported without a defined baseline and similarity metric.
+- The 1.68-fold density ratio is supported by a CI, but the method for computing it is not described, so the claim is only partially supported.
+- The transferability of the framework is asserted but not demonstrated beyond the specific systems.
+- The exclusion of the Arg-free charge-inverted variant is described qualitatively and is not quantitatively supported.

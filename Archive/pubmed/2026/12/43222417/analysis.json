@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43222417",
+  "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53.",
+  "authors": "Bakker, Michael; Svensson, Oskar; Skepo, Marie",
+  "journal": "PLoS computational biology",
+  "published_date": "2026-12-21",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 8,
+  "one_liner_zh": "该文系统评估多种生成式结构模型（含AlphaFold3等）对p53无序N端结构域构象系综的预测能力，并以MD和NMR/SAXS等实验为参照，聚焦无序蛋白构象建模与磷酸化调控互作假设，虽非直接PPI预测，但对IDP构象系综的AI建模与实验验证方法极具迁移价值。",
+  "abstract": "Intrinsically disordered proteins (IDPs), including the N-terminal transactivation region of p53, function through heterogeneous conformational ensembles rather than a single stable tertiary structure. Generative structural models (GSMs) offer rapid conformation generation, but their ability to represent flexible, unbound states requires assessment against complementary experimental observables. Here, we benchmark six GSM architectures (AlphaFold3, Boltz-2x, AlphaFlow, BioEmu, idpSAM, and IDPFold) against all-atom molecular dynamics (MD) ensembles comprising five independent 1 mus trajectories per evaluated short-construct condition and a single 1 mus a99SB-disp trajectory for the extended 1-94 residue construct, together with coarse-grained simulations, temperature replica-exchange MD, and available nuclear magnetic resonance (NMR), small-angle X-ray scattering (SAXS), circular dichroism (CD), and Forster resonance energy transfer (FRET) measurements. Model performance depended on the structural observable and construct length. AlphaFold3 and Boltz-2x exhibited restricted conformational sampling and elevated helical populations, although their global dimensions differed substantially. MD-trained and IDP-focused models reproduced selected properties of the reference ensembles, but no single generative model consistently matched all evaluated observables under the generation and processing protocols used here. Chemical-shift agreement also varied across nuclei and models, highlighting limitations in the representation and reconstruction of local atomic environments. The disorder-optimized a99SB-disp ensemble provided a useful simulation reference, while finite sampling and differences among replicas limited claims of thermodynamic convergence. Simulations of phosphorylated states showed a lower mean end-to-end distance following dual phosphorylation at serine 15 and threonine 18, accompanied by a non-uniform redistribution of local helical propensity. These observations generate hypotheses about phosphorylation-dependent partner recognition, but do not establish changes in binding affinity, association kinetics, or binding mechanism. Overall, the results support evaluating GSM ensembles using multiple experimental observables and explicitly accounting for sampling and structural-processing limitations.",
+  "abstract_zh": "固有无序蛋白（IDPs），包括p53的N端反式激活区域，通过异质构象集合而非单一稳定三级结构发挥功能。生成式结构模型（GSMs）提供快速构象生成，但其表示柔性未结合状态的能力需针对互补实验观测量进行评估。在此，我们针对全原子分子动力学（MD）集合（包括每个评估短构建条件下的五个独立1微秒轨迹，以及延伸的1-94残基构建的单一1微秒a99SB-disp轨迹），结合粗粒化模拟、温度副本交换MD，以及可用的核磁共振（NMR）、小角X射线散射（SAXS）、圆二色（CD）和福斯特共振能量转移（FRET）测量，对六种GSM架构（AlphaFold3、Boltz-2x、AlphaFlow、BioEmu、idpSAM和IDPFold）进行基准测试。模型性能取决于结构观测量和构建长度。AlphaFold3和Boltz-2x表现出受限的构象采样和升高的螺旋群体，尽管其整体尺寸差异显著。MD训练和IDP聚焦模型再现了参考集合的选定属性，但在本研究所用的生成和处理协议下，没有单一生成模型能一致匹配所有评估观测量。化学位移一致性在不同核和模型间也存在差异，突显了局部原子环境表示和重建的局限性。无序优化的a99SB-disp集合提供了有用的模拟参考，而有限采样和副本间差异限制了对热力学收敛性的断言。磷酸化状态的模拟显示，在丝氨酸15和苏氨酸18双重磷酸化后，平均端到端距离降低，并伴随局部螺旋倾向的非均匀重新分布。这些观察结果产生了关于磷酸化依赖性伙伴识别的假设，但并未确立结合亲和力、结合动力学或结合机制的变化。总体而言，结果支持使用多种实验观测量评估GSM集合，并明确考虑采样和结构处理局限性。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43222417/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222417/",
+  "paper_page_path": "papers/pubmed/43222417/index.html"
+}

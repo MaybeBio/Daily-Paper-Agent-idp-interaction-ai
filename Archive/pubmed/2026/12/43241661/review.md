@@ -1,0 +1,97 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as presented in the abstract; no access to full manuscript, figures, tables, or supplementary materials
+- **Shared manuscript claim summary** The authors study aggregation of a TIA-1 construct (RRM123-Q44) and a QRD peptide (Q44) using MAS solid-state NMR, EM, DIC microscopy, ThT assays, and MD simulations. They report concentration-independent aggregation for RRM123-Q44, concentration-dependent primary nucleation for Q44, droplet-like and fibrillar morphologies for both, a rigid core with few additional side-chain resonances for RRM123-Q44, immobilization of the RRM1-RRM2 linker, an effect of this linker on aggregation kinetics, folded RRM domains in the aggregated state, and MD-based spatial accommodation of RRM domains around a fibril core.
+- **Visible evidence base** Abstract text only; no figures, tables, methods details, or numerical data provided
+- **Missing materials affecting confidence** Full manuscript, all figures and tables, experimental methods, NMR acquisition and analysis parameters, MD simulation details, statistical analyses, and any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially interesting application of MAS solid-state NMR to characterize aggregated forms of a disease-relevant RNA-binding protein. The combination of experimental and computational approaches is commendable. However, the abstract lacks quantitative data, control details, and methodological transparency, making it impossible to evaluate the robustness of the central claims. Several conclusions appear underdetermined from the evidence described.
+- **Who would be interested in the results, and why** Researchers in the fields of solid-state NMR methodology, protein aggregation and amyloid biology, RNA-binding proteins, and neurodegenerative disease mechanisms (ALS and FTD) would find these results relevant. The work may also interest those studying stress granule dynamics and phase separation.
+- **Major strengths** The study addresses a biologically important protein with disease relevance. The use of multiple complementary techniques (MAS solid-state NMR, EM, DIC, ThT, MD) is appropriate for characterizing heterogeneous aggregates. The comparison between a full-length-like construct and a QRD peptide provides a useful framework for dissecting contributions of different domains.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour."
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The claim of concentration-independent aggregation for RRM123-Q44 is stated without any quantitative data, such as concentration ranges tested, aggregation time courses, or statistical comparisons. Concentration independence is a strong claim that requires careful demonstration across a wide range of concentrations and conditions.
+  - **Why it matters** Concentration dependence is a fundamental characteristic of nucleation mechanisms. If the claim is incorrect or based on a narrow concentration window, the mechanistic interpretation of the entire aggregation study would be compromised.
+  - **Resolution test** Provide full aggregation kinetic curves at multiple concentrations, with replicates and error analysis, and demonstrate that the aggregation rate or extent does not vary significantly across the tested range.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment."
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The conclusion that the rigid core of RRM123-Q44 aggregates is similar to that of Q44 is based on a qualitative comparison of "very few additional side-chain resonances." No information is provided on spectral assignments, resolution, signal-to-noise, or how the comparison was quantified. The absence of additional resonances could reflect poor sensitivity or incomplete assignment rather than a genuinely similar rigid core.
+  - **Why it matters** This is a central structural conclusion of the study. Without quantitative spectral comparison and evidence of assignment completeness, the claim that the RRM domains do not contribute significantly to the rigid core is not established.
+  - **Resolution test** Provide assigned spectra, quantitative comparison of resonance intensities or counts, and control experiments demonstrating that the NMR approach is sensitive enough to detect side-chain resonances from the RRM domains if they were rigid.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state."
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The use of mutation to demonstrate linker immobilization is described without any detail on which mutation was made, what the expected effect was, or how the NMR data before and after mutation support the conclusion. The logic linking a mutation to a statement about rigidity is not transparent.
+  - **Why it matters** Linker rigidity is a key mechanistic claim that connects the NMR observations to the aggregation model. Without clear experimental design and data presentation, this claim cannot be evaluated.
+  - **Resolution test** Describe the mutation strategy, show comparative NMR spectra (e.g., dipolar coupling-based experiments) for wild-type and mutant constructs, and explain how the observed differences specifically report on linker mobility.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "INEPT based experiments suggest that the RRM domains remain folded in the aggregated state."
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** INEPT-based experiments report on mobility, not directly on folding. The inference that RRM domains "remain folded" from INEPT data requires additional evidence, such as chemical shift comparisons with the soluble folded state or secondary structure analysis. The abstract does not provide this.
+  - **Why it matters** The claim that RRM domains remain folded is important for the proposed model of RRM domains accommodated around a fibril core. If the domains are partially unfolded or dynamically disordered, the model would need revision.
+  - **Resolution test** Provide chemical shift assignments or fingerprint spectra of the RRM domains in the aggregated state compared to the soluble state, and demonstrate that secondary structure elements are preserved.
+  - **Concern ID** R1-M5
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Technical soundness
+  - **Claim pointer** "Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core."
+  - **Evidence pointer** Abstract, location not provided
+  - **Concern** The MD simulation results are presented as a single conclusion without any information on the simulation protocol, force field, system size, simulation time, or how the "accommodation" was assessed. The use of a cryo-EM structure of the QRD as a template is mentioned, but the fitting procedure and validation are not described.
+  - **Why it matters** MD simulations are only as reliable as their setup and analysis. Without methodological details, the spatial model proposed cannot be assessed for accuracy or relevance to the experimental system.
+  - **Resolution test** Provide full simulation parameters, convergence criteria, and quantitative measures of how the RRM domains are positioned relative to the fibril core, including error estimates and comparison with experimental constraints.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Readability for nonspecialists
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract uses several acronyms (PDSD, INEPT, DIC) without defining them, which may hinder readers outside the NMR or microscopy communities.
+  - **Required correction** Define all acronyms at first use, or provide a brief explanatory phrase.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scientific importance
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract does not state how these findings advance understanding of TIA-1 aggregation in the context of ALS and FTD beyond what is already known about QRD aggregation.
+  - **Required correction** Add a sentence explicitly connecting the new structural and mechanistic insights to disease mechanisms or to unresolved questions in the field.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The statement "EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils" is ambiguous regarding whether both morphologies are observed for each construct or only across the two constructs collectively.
+  - **Required correction** Clarify whether both droplet-like and fibrillar morphologies are observed for each construct separately.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Technical soundness
+  - **Affected element** Abstract text
+  - **Evidence pointer** Abstract, location not provided
+  - **Issue** The abstract does not specify the temperature, buffer conditions, or time scales for the aggregation and NMR experiments, which are critical for reproducibility.
+  - **Required correction** Include key experimental conditions in the abstract or refer to methods sections with specific parameters.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3, R1-M4, R1-M5
+- **Assessment against Nature-style criteria** Originality: The combination of MAS solid-state NMR with MD simulations to study a multi-domain RNA-binding protein aggregate is potentially original, but the abstract does not clearly differentiate this work from prior NMR studies of TIA-1 or related proteins. Scientific importance: The disease relevance of TIA-1 is clear, but the abstract does not articulate a conceptual advance that would elevate the work beyond a descriptive characterization. Interdisciplinary readership: The work spans NMR, biophysics, cell biology, and computational biology, which could attract a broad audience, but the abstract is too technical and lacks context for nonspecialists. Technical soundness: The claims are not supported by sufficient methodological detail or quantitative data in the abstract, and several inferences appear underdetermined. Readability for nonspecialists: The abstract is dense and uses undefined acronyms, limiting accessibility.
+- **Recommendation posture** Currently not established from the provided evidence. The abstract presents interesting observations, but the central claims regarding concentration independence, rigid core composition, linker rigidity, RRM domain folding, and MD-based spatial organization require substantial additional evidence and methodological transparency. A supportive assessment would require access to the full manuscript with detailed experimental and computational methods, quantitative data, and appropriate controls.
+
+## Risk / unsupported claims
+- The claim of concentration-independent aggregation for RRM123-Q44 is unsupported without quantitative kinetic data.
+- The conclusion that the rigid core of RRM123-Q44 aggregates is similar to that of Q44 is unsupported without quantitative spectral comparison and assignment completeness.
+- The claim that the RRM1-RRM2 linker is immobilized and rigid is unsupported without details of the mutation strategy and comparative NMR data.
+- The inference that RRM domains remain folded in the aggregated state is unsupported without chemical shift or secondary structure evidence.
+- The MD simulation-based spatial model of RRM domains around the fibril core is unevaluable without simulation parameters and validation.
+- The statement that both droplet-like and fibrillar morphologies are observed is ambiguous and cannot be assessed for each construct separately.

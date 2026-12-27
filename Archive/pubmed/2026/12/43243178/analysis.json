@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43243178",
+  "title": "Nuclear Nanoreactors: Can Biomolecular Condensates Shape Metabolic Control of the Epigenome.",
+  "authors": "Elkhouly, Mohammed; Ismail, Jomana; Elsafty, Rewan; Bahgat, Gehad; Estfanous, Shady; Eladl, Omar",
+  "journal": "Progress in biophysics and molecular biology",
+  "published_date": "2026-12-26",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 7,
+  "one_liner_zh": "该文探讨核内无膜凝聚体（相分离）通过招募代谢酶形成核纳米反应器、以动力学漏斗机制调控表观遗传代谢的定量框架，对象为凝聚体/相分离，涉及代谢酶与染色质修饰酶间的空间互作机制，但方法上以概念与定量框架整合为主，缺乏AI或物理模拟的实质建模。",
+  "abstract": "Inside the cell nucleus, thousands of proteins must rapidly locate their molecular targets within a crowded environment, yet classical models based on diffusion and binding affinity cannot fully explain the efficiency and specificity of this process. Recent studies have revealed that nuclear organization involves diverse membraneless biomolecular condensates, some formed through liquid-liquid phase separation (LLPS) and others through alternative multivalent interactions. These dynamic compartments selectively concentrate proteins and nucleic acids, contributing to the organization of transcription, chromatin regulation, and RNA processing. Recent findings also show that condensates recruit metabolic enzymes, suggesting that nuclear metabolism may be spatially organized rather than uniformly distributed. These observations motivate investigation of kinetic funneling, a proposed mechanism in which spatially organized metabolic enzymes may increase local metabolite capture and utilization before diffusive escape. Whether this mechanism can sustain metabolite gradients sufficient to influence chromatin-modifying reactions under physiological conditions remains unresolved. We assess what would have to be measured for kinetic funneling to be evaluated as a physical mechanism, and define the parameter regimes in which it could operate. Specifically, we distinguish metabolite accumulation from preferential local utilization, examine how production, consumption, partitioning, and exchange constrain possible outcomes, and identify the measurements required to test condensate-dependent nuclear metabolic regulation. We integrate existing evidence into a conceptual and quantitative framework linking biomolecular condensates, phase separation, metabolism, and epigenetic regulation in nuclear nanoreactors.",
+  "abstract_zh": "在细胞核内，数千种蛋白质必须在拥挤的环境中迅速定位其分子靶标，然而基于扩散和结合亲和力的经典模型无法完全解释这一过程的效率和特异性。近期研究揭示，核组织涉及多种无膜生物分子凝聚体，其中一些通过液-液相分离（LLPS）形成，另一些则通过替代性多价相互作用形成。这些动态区室选择性地浓缩蛋白质和核酸，有助于转录、染色质调控和RNA加工的组织化。最新发现还表明，凝聚体招募代谢酶，提示核代谢可能呈空间组织化而非均匀分布。这些观察激发了对动力学漏斗效应（kinetic funneling）的研究，这是一种提出的机制，其中空间组织的代谢酶可能在扩散逃逸前增加局部代谢物的捕获和利用。在生理条件下，这一机制是否能维持足以影响染色质修饰反应的代谢物梯度仍悬而未决。我们评估了为将动力学漏斗效应作为物理机制进行评估所需测量的内容，并定义了其可能运行的参数范围。具体而言，我们区分代谢物积累与优先局部利用，考察生产、消耗、分配和交换如何约束可能的结果，并确定测试凝聚体依赖性核代谢调控所需的测量方法。我们将现有证据整合到一个概念性和定量框架中，该框架连接生物分子凝聚体、相分离、代谢和核纳米反应器中的表观遗传调控。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43243178/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43243178/",
+  "paper_page_path": "papers/pubmed/43243178/index.html"
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43229383",
+  "title": "Electrostatic Gap Fields Guide the Design of Polyampholyte Peptides That Partition into and Promote Biomolecular Condensates.",
+  "authors": "Karvounis, Ilias G; Daskalakis, Vangelis",
+  "journal": "Journal of chemical information and modeling",
+  "published_date": "2026-12-23",
+  "window": {
+    "start": "2026-12-20",
+    "end": "2026-12-26"
+  },
+  "score": 9,
+  "one_liner_zh": "该文用粗粒化模拟构建静电间隙场，从IDR凝聚体相行为轨迹逆向设计可富集并促进凝聚体的多聚两性电解质肽，直接以无序蛋白相分离中的PPI/凝聚体为对象，方法为物理模拟+梯度优化，机制建模深度强。",
+  "abstract": "Biomolecular condensates formed by proteins containing intrinsically disordered regions (IDRs) organize cellular processes and are implicated in disease, yet the rational design of molecules that partition into and modulate them remains difficult. We present a computational framework that derives condensate-partitioning peptides directly from coarse-grained simulations. From Langevin dynamics of seven IDR-containing proteins with RNA and free l-arginine we construct an electrostatic charge-density gap field, Deltaphi, defined as the difference between the averaged coarse-grained charge densities of condensed and noncondensed systems. Gradient-based optimization of a charge pattern whose induced field reproduces this target, followed by discretization to physical residues, returns a 64-residue net-neutral polyampholyte, p64, with intermediate charge patterning (kappa = 0.615). Designs built from label-shuffled or spatially permuted fields resemble p64 less than the sequence the framework returns when given no field at all, indicating that the spatial information in Deltaphi is necessary rather than incidental. The sign pattern of Deltaphi governs where a peptide goes: p64 is enriched 26-fold in the dense phase, its charge-inverted counterpart is 2-fold less, and an Arg-free charge-inverted variant is excluded. Charge patterning also sets the size of the condensation effect; p64 extends the coexistence region of the FUS low-complexity domain from three of six temperature rungs to six and raises the dense-to-dilute density ratio 1.68-fold (95% CI, 1.57-1.79) over a degenerate block-polyampholyte control of matched composition. The approach offers a transferable framework from phase-behavior trajectories to sequences that target the condensed phase, especially where electrostatics drive liquid-liquid phase separation.",
+  "abstract_zh": "由含有内在无序区域（IDRs）的蛋白质形成的生物分子凝聚体组织细胞过程，并与疾病相关，然而，能够分配进入并调节这些凝聚体的分子的合理设计仍然困难。我们提出一个计算框架，直接从粗粒化模拟中推导出凝聚体分配肽。通过对七种含IDR蛋白质与RNA和游离L-精氨酸的朗之万动力学，我们构建了一个静电电荷密度间隙场Deltaphi，定义为凝聚和非凝聚系统平均粗粒化电荷密度之差。基于梯度的优化，使诱导场重现该目标的电荷模式，随后离散化为物理残基，返回一个64残基净中性多聚两性电解质p64，具有中间电荷模式（kappa = 0.615）。由标签洗牌或空间置换场构建的设计，与框架在无场输入时返回的序列相比，与p64的相似度更低，表明Deltaphi中的空间信息是必要的而非偶然。Deltaphi的符号模式决定肽的去向：p64在稠密相中富集26倍，其电荷反转对应物少2倍，而无精氨酸的电荷反转变体被排除。电荷模式还设定凝聚效应的大小；p64将FUS低复杂度域的共存区域从六个温度梯级中的三个扩展到六个，并将稠密-稀释密度比提高1.68倍（95%置信区间，1.57-1.79），相对于匹配组成的简并嵌段多聚两性电解质对照。该方法提供了一个从相行为轨迹到靶向凝聚相序列的可转移框架，尤其在静电驱动液-液相分离的情况下。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43229383/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229383/",
+  "paper_page_path": "papers/pubmed/43229383/index.html"
+}

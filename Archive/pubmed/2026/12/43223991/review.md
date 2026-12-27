@@ -1,0 +1,87 @@
+## Review setup
+- **Input scope** Full manuscript text including abstract, introduction, results, discussion, methods, and figure legends
+- **Assessment boundary** Scientific content, experimental design, data interpretation, and claims as presented in the provided manuscript
+- **Shared manuscript claim summary** The authors propose that the ANXA2–S100A10 complex (AIIt) forms cell-surface condensates through HSPG-mediated and Ca2+-dependent multivalent interactions, that Tyr24 phosphorylation modulates condensate properties and dynamics, and that these condensates potentiate ERK signaling and endothelial migration, implicating cell-surface phase separation in extracellular signaling organization.
+- **Visible evidence base** In vitro LLPS assays with recombinant proteins, mutagenesis studies, cell-surface imaging in CHO and HUVEC lines, FRAP analysis, immunoblotting for phosphorylation and ERK signaling, wound-healing assays, and immunofluorescence colocalization
+- **Missing materials affecting confidence** Original uncropped blots (only referenced as Fig. S7), raw image data, statistical source data, detailed gating/quantification parameters for image analysis, and validation of antibody specificity for cell-surface ANXA2 detection
+
+## Reviewer
+- **Overall assessment** This manuscript presents a conceptually interesting extension of phase separation biology to the extracellular cell surface, with a plausible molecular model involving ANXA2, S100A10, HSPGs, and Ca2+. The in vitro data supporting LLPS are reasonably convincing, and the mutagenesis approach to dissect molecular determinants is commendable. However, several technical concerns and interpretive gaps weaken the central claims, particularly regarding the physiological relevance of the condensates, the specificity of the phosphorylation effects, and the causal link between condensation and signaling output. The manuscript would benefit from additional controls and more rigorous quantitative analyses before the conclusions can be fully supported.
+- **Who would be interested in the results, and why** Researchers in the fields of phase separation, cell surface biology, extracellular matrix signaling, angiogenesis, and inflammatory responses would find this work of interest. The concept of extracellular condensates organizing signaling is novel and could stimulate further investigation into similar phenomena. Clinically oriented researchers studying vascular biology or tumor microenvironments may also find relevance given the proposed roles in angiogenesis and inflammation.
+- **Major strengths** 1) The study addresses an underexplored area, namely phase separation at the extracellular leaflet, which is conceptually novel. 2) The combination of in vitro biochemistry, cell-based assays, and functional readouts provides a multi-layered approach. 3) The identification of Lys324 as a critical residue for HSPG-dependent condensation adds mechanistic depth. 4) The use of phosphomimetic and phosphodeficient mutants to probe Tyr24 function is a thoughtful strategy.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence quality and controls
+  - **Claim pointer** The authors claim that ANXA2–S100A10 forms cell-surface condensates in living cells, supported by punctate fluorescence patterns.
+  - **Evidence pointer** Figure 4B, D, E, F, G; Figure 5A, C, D, E
+  - **Concern** The identification of cell-surface condensates relies heavily on fluorescence microscopy of exogenously added recombinant proteins. The authors do not adequately exclude the possibility that the observed puncta represent aggregated protein, receptor-mediated uptake followed by recycling, or non-specific adhesion to the cell surface. The FRAP data in cells (Fig. 4C) show only partial recovery, which could be consistent with aggregated states rather than dynamic condensates. Additionally, the distinction between surface-associated and internalized puncta at 37°C is not rigorously established; the 4°C experiment (Fig. 4E) is helpful but does not fully rule out temperature-dependent artifacts.
+  - **Why it matters** The central claim of the paper is that these structures are bona fide liquid-like condensates at the cell surface. If the puncta are aggregates or internalized material, the entire conceptual framework collapses. This is a foundational issue that must be resolved.
+  - **Resolution test** Provide super-resolution or electron microscopy images showing the ultrastructure of the puncta. Perform fluorescence recovery after photobleaching with appropriate controls (e.g., immobile aggregates as a negative control). Use a surface-impermeable quencher (e.g., trypan blue or anti-GFP antibody) to confirm the extracellular localization of the fluorescent signal. Conduct co-localization with established cell-surface markers and exclude endosomal/lysosomal markers.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Causal link between condensation and function
+  - **Claim pointer** The authors claim that AIIt condensates potentiate ERK signaling and endothelial migration, implying a functional role for condensation.
+  - **Evidence pointer** Figure 6F, G
+  - **Concern** The functional experiments compare Y24E and Y24F mutants, which differ in condensation propensity, and show differences in ERK phosphorylation and migration. However, the authors do not demonstrate that the enhanced signaling is specifically due to condensation rather than other effects of the mutations (e.g., altered protein stability, membrane binding, or interactions with other partners). The heparin competition experiment (Fig. 6E, G) is suggestive but does not directly prove that disrupting condensates abolishes signaling. A more direct approach would be to use an optogenetic or chemical dimerization system to induce or disrupt condensation independently of other protein functions.
+  - **Why it matters** The paper's title and abstract emphasize a functional role for condensation in signaling. Without a direct causal link, the conclusion that condensation is functionally important is overstated. The observed effects could be due to the mutations affecting other properties of ANXA2.
+  - **Resolution test** Use a rapamycin-inducible dimerization system to artificially cluster ANXA2 and test whether this is sufficient to enhance ERK signaling. Alternatively, use a small molecule or peptide that specifically disrupts ANXA2–HSPG interactions and show that this abolishes both condensation and signaling. Perform structure-function analysis with mutants that separate condensation from other ANXA2 functions.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Quantitative rigor and reproducibility
+  - **Claim pointer** The authors make quantitative claims about condensate number, area, and FRAP recovery, and statistical comparisons between conditions.
+  - **Evidence pointer** Figures 1C, D, 2B, 3C, 4A, B, 5A, B, D, 6C, E, F, G
+  - **Concern** The statistical analyses are described in the figure legends, but the number of replicates for many experiments is low (n = 3 for most biochemical assays). For image-based quantification, the authors do not report how many fields of view were analyzed per condition, whether the analysis was blinded, or how representative images were selected. The thresholding approach for puncta detection (fixed intensity threshold of 45) is described, but no sensitivity analysis is provided to show that the results are robust to threshold choice. Additionally, the authors do not report effect sizes or confidence intervals, making it difficult to assess the magnitude of the reported differences.
+  - **Why it matters** The conclusions rely on quantitative comparisons between conditions. If the quantification is not rigorous or reproducible, the conclusions may not be robust. This is particularly important for a paper proposing a new biological mechanism.
+  - **Resolution test** Provide a detailed description of the image analysis pipeline, including the number of fields, cells, and puncta analyzed. Perform a sensitivity analysis for the thresholding parameter. Report effect sizes and confidence intervals for key comparisons. Increase the number of biological replicates for critical experiments. Consider depositing raw data in a public repository.
+  - **Concern ID** R1-M4
+  - **Severity** Major
+  - **Blocking** No
+  - **Axis** Specificity of phosphorylation effects
+  - **Claim pointer** The authors claim that Tyr24 phosphorylation modulates condensate properties and dynamics, based on experiments with Y24E and Y24F mutants.
+  - **Evidence pointer** Figure 6B, C, D, E, F, G
+  - **Concern** The use of phosphomimetic (Y24E) and phosphodeficient (Y24F) mutants is a standard approach, but the authors do not confirm that these mutations specifically mimic or block phosphorylation without affecting other aspects of ANXA2 function. The Y24E mutation introduces a negative charge that could affect protein folding, stability, or interactions beyond mimicking phosphorylation. The authors also do not show that endogenous ANXA2 is phosphorylated at Tyr24 under the conditions tested, nor do they identify the kinase responsible. The H2O2 treatment used to induce phosphorylation (Fig. 6A) is a broad oxidative stress stimulus that could have many off-target effects.
+  - **Why it matters** The claim that phosphorylation regulates condensation is a key part of the model. If the mutants do not faithfully mimic phosphorylation, or if the phosphorylation is not physiologically relevant, this part of the model is weakened.
+  - **Resolution test** Perform mass spectrometry to confirm Tyr24 phosphorylation in cells. Use a specific kinase inhibitor or siRNA to knock down the putative kinase and show that this phenocopies the Y24F mutant. Generate a phospho-specific antibody to Tyr24 and use it to correlate phosphorylation levels with condensation in cells. Show that the Y24E and Y24F mutants have similar protein stability and membrane binding as wild-type.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity of presentation
+  - **Affected element** Figure 1C, D
+  - **Evidence pointer** Figure 1C, D
+  - **Issue** The quantification of droplet number and area is presented as mean ± SEM, but the number of replicates is only stated in the legend. It would be helpful to show individual data points or a distribution plot to better visualize the variability.
+  - **Required correction** Consider using violin plots or scatter plots with overlaid means to show the data distribution.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Completeness of methods
+  - **Affected element** FRAP analysis
+  - **Evidence pointer** Methods section, FRAP subsection
+  - **Issue** The FRAP methodology is described briefly. It is unclear how many condensates were bleached per condition, what the bleach spot size was, and how the recovery curves were normalized and fitted.
+  - **Required correction** Provide more details on the FRAP acquisition parameters, the number of replicates, and the fitting procedure. Consider including a schematic of the FRAP workflow.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Interpretation of results
+  - **Affected element** Figure 5E
+  - **Evidence pointer** Figure 5E
+  - **Issue** The colocalization of AIIt condensates with integrin β1 is interpreted as a spatial association. However, the resolution of confocal microscopy may not be sufficient to distinguish true colocalization from proximity. The authors should acknowledge this limitation.
+  - **Required correction** Add a sentence in the discussion acknowledging the resolution limits and suggesting super-resolution imaging as a future approach.
+  - **Concern ID** R1-m4
+  - **Severity** Minor
+  - **Axis** Statistical reporting
+  - **Affected element** Figure 6F, G
+  - **Evidence pointer** Figure 6F, G
+  - **Issue** The statistical tests used for the ERK signaling and wound-healing assays are not specified in the figure legend.
+  - **Required correction** Clearly state the statistical test used for each comparison and report the exact p-values.
+- **Technical failings that need to be addressed before the case is established** R1-M1 (cell-surface condensate identity), R1-M2 (causal link between condensation and function)
+- **Assessment against Nature-style criteria** Originality: The concept of extracellular condensates is novel and represents a creative extension of phase separation biology. However, the originality is somewhat tempered by the fact that the core components (ANXA2, S100A10, HSPGs) were already known to interact; the novelty lies in the proposed mechanism of condensation. Scientific importance: If the claims are substantiated, this work could have broad implications for understanding cell surface signaling organization and could open new avenues for therapeutic intervention in angiogenesis and inflammation. However, the importance is currently limited by the lack of direct causal evidence linking condensation to function. Interdisciplinary readership: The topic bridges cell biology, biophysics, and vascular biology, and would likely attract readers from these communities. The writing is generally accessible, though some biophysical concepts may be challenging for non-specialists. Technical soundness: The in vitro experiments are generally well-executed, but the cell-based assays lack critical controls and rigorous quantification. The reliance on overexpression and exogenous protein addition raises questions about physiological relevance. Readability for non-specialists: The abstract and introduction are clear, but the results section is dense and would benefit from more explanatory text. Overall, the manuscript has potential but requires substantial revision to meet the standards of a high-impact journal.
+- **Recommendation posture** Supportive if technical concerns are resolved. The core concept is interesting and the in vitro data are promising, but the cell-based evidence for condensate formation and function needs to be substantially strengthened. The authors should address the concerns about condensate identity, provide direct evidence for the causal role of condensation in signaling, and improve the quantitative rigor of their image analysis.
+
+## Risk / unsupported claims
+- The claim that AIIt forms liquid-like condensates at the cell surface is not fully supported by the current data; the puncta could be aggregates or internalized material.
+- The claim that Tyr24 phosphorylation modulates condensate properties in a physiologically relevant manner is not fully established, as the mutants may have effects beyond mimicking phosphorylation.
+- The claim that condensates potentiate ERK signaling and migration is correlative; a direct causal link is not demonstrated.
+- The claim that IFN-γ enhances condensation by increasing HS availability is plausible but not directly tested with mechanistic experiments (e.g., HS degradation or knockdown of HS biosynthetic enzymes).
+- The physiological relevance of the condensates in vivo is not addressed; all experiments are in vitro or in cultured cells.
